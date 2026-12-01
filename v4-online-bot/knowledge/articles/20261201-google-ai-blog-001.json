@@ -1,0 +1,22 @@
+{
+  "id": "20261201-google-ai-blog-001",
+  "title": "How agents are reshaping software engineering",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "summary": "这是 Google 官方博客的一篇文章，由 Google Antigravity 项目负责人 Varun Mohan 撰写，探讨自主智能体（autonomous agents）与 Gemini 4 如何重塑日常软件工程实践。文章从开发者工具与工作流的角度出发，说明智能体不再只是代码补全工具，而是能够自主规划、执行多步骤任务、调用工具并验证结果的协作伙伴，从而改变需求理解、编码、调试、测试与代码审查等环节的分工方式。文中结合 Google Antigravity 的实践，讨论了人机协作的新范式、开发者角色从逐行编写代码转向意图表达与结果审校、以及随之而来的工程规范、安全与可观测性挑战。该内容适合软件工程师、技术负责人、DevOps 与 AI 工具链建设者阅读，用于理解智能体时代研发流程的演进方向。",
+  "abstract": "Google Antigravity 负责人撰文阐述自主智能体与 Gemini 4 如何改变日常软件工程：开发者从逐行编码转向意图表达与结果审校，智能体承担规划、执行与验证等多步骤任务。",
+  "tags": [
+    "自主智能体",
+    "软件工程",
+    "Gemini",
+    "开发者工具",
+    "人机协作"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "<name>Lindsay Schneider</name><title>Contributor</title><department/><company/>",
+  "published_at": "2026-11-30T17:00:00+00:00",
+  "fetched_at": "2026-12-01T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 4.1
+}

@@ -5634,7 +5634,24 @@
       "abstract": "OpenAI 客户案例：Clay 通过集成 ChatGPT 与 Codex，让销售团队用 GPT-6 模型进行交易研究并生成 go-to-market 策略，展示 LLM 在企业销售场景的落地价值。",
       "quality_score": 3.9,
       "status": "reviewed"
+    },
+    {
+      "id": "20261201-google-ai-blog-001",
+      "title": "How agents are reshaping software engineering",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "category": "agent",
+      "tags": [
+        "自主智能体",
+        "软件工程",
+        "Gemini",
+        "开发者工具",
+        "人机协作"
+      ],
+      "abstract": "Google Antigravity 负责人撰文阐述自主智能体与 Gemini 4 如何改变日常软件工程：开发者从逐行编码转向意图表达与结果审校，智能体承担规划、执行与验证等多步骤任务。",
+      "quality_score": 4.1,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-11-26 08:04:12"
+  "updated_at": "2026-12-01 08:03:52"
 }
