@@ -1,0 +1,22 @@
+{
+  "id": "20261202-theverge-ai-007",
+  "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+  "summary": "该内容是一篇来自 The Verge 的科技新闻报道，并非开源代码仓库。报道援引 Business Insider 的消息称，Google 计划对搜索业务进行“根本性转变”，将其从传统关键词检索升级为“个人知识代理”（personal knowledge agent）。根据一份面向 2027 年及以后的内部路线图，Google 搜索负责人 Liz Reid 希望改变用户对搜索的认知，让搜索系统能够理解用户兴趣、记住个人上下文，并主动代替用户执行操作。这标志着搜索产品从“信息检索工具”向“具备记忆与行动能力的 AI Agent”演进，与当前 LLM 驱动的智能助手趋势高度一致。该报道适合关注 AI 搜索、Agent 产品形态、Google 战略动向的从业者、产品经理和投资人阅读，可作为理解大模型如何重塑搜索入口的参考素材。内容为新闻摘要性质，不含技术实现细节或代码。",
+  "abstract": "Google 计划将搜索升级为懂你兴趣、能替你行动的“个人知识代理”，从信息检索转向 AI Agent，预计 2027 年后落地。",
+  "tags": [
+    "AI搜索",
+    "智能代理",
+    "Google",
+    "产品战略",
+    "LLM应用"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Emma Roth",
+  "published_at": "2026-12-01T15:45:10-05:00",
+  "fetched_at": "2026-12-02T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

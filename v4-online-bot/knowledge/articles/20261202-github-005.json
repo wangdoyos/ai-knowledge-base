@@ -1,0 +1,22 @@
+{
+  "id": "20261202-github-005",
+  "title": "patchy631/ai-engineering-hub",
+  "source": "github",
+  "source_url": "https://github.com/patchy631/ai-engineering-hub",
+  "summary": "ai-engineering-hub 是一个面向 AI 工程实践的开源教程与示例集合仓库，聚焦大语言模型（LLM）、检索增强生成（RAG）以及真实场景下的 AI Agent 应用。项目以“深度教程 + 可运行代码”的形式组织内容，覆盖从基础概念到工程落地的完整链路，例如提示工程、向量检索、文档切分与嵌入、Agent 工具调用与多步推理等。每个主题通常配有 Jupyter Notebook 或脚本示例，便于读者边学边改、快速复现。仓库结构按主题分目录，内容持续更新，适合希望把 LLM 能力真正集成进产品的开发者、数据科学家和 AI 工程师，也适合作为团队内部培训或技术选型参考。其价值在于把分散的论文、博客与工程经验整理成体系化、可执行的实践指南，降低从原型到生产的门槛。",
+  "abstract": "系统整理 LLM、RAG 与 AI Agent 实战教程的开源知识库，配有可运行示例代码，帮助开发者快速把大模型能力落地到真实应用。",
+  "tags": [
+    "RAG",
+    "LLM",
+    "AI Agent",
+    "教程",
+    "工程实践"
+  ],
+  "category": "rag",
+  "language": "en",
+  "author": "patchy631",
+  "published_at": "2024-10-21T10:43:24+00:00",
+  "fetched_at": "2026-12-02T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 4.5
+}

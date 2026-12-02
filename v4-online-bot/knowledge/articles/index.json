@@ -5651,7 +5651,160 @@
       "abstract": "Google Antigravity 负责人撰文阐述自主智能体与 Gemini 4 如何改变日常软件工程：开发者从逐行编码转向意图表达与结果审校，智能体承担规划、执行与验证等多步骤任务。",
       "quality_score": 4.1,
       "status": "reviewed"
+    },
+    {
+      "id": "20261202-github-001",
+      "title": "khoj-ai/khoj",
+      "source": "github",
+      "source_url": "https://github.com/khoj-ai/khoj",
+      "category": "agent",
+      "tags": [
+        "AI第二大脑",
+        "自托管",
+        "智能体",
+        "知识管理",
+        "LLM集成"
+      ],
+      "abstract": "Khoj 是一个可自托管的 AI 第二大脑，支持从文档和网络获取答案，构建自定义智能体，并集成多种 LLM，实现个人知识管理和自动化。",
+      "quality_score": 4.8,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261202-github-002",
+      "title": "deepset-ai/haystack",
+      "source": "github",
+      "source_url": "https://github.com/deepset-ai/haystack",
+      "category": "llm",
+      "tags": [
+        "LLM 编排",
+        "RAG",
+        "代理工作流",
+        "语义搜索",
+        "开源框架"
+      ],
+      "abstract": "Haystack 是一个开源 AI 编排框架，用于构建生产就绪的 LLM 应用，支持模块化管道和代理工作流，提供对检索、路由、内存和生成的显式控制。",
+      "quality_score": 4.8,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261202-github-003",
+      "title": "mlflow/mlflow",
+      "source": "github",
+      "source_url": "https://github.com/mlflow/mlflow",
+      "category": "llm",
+      "tags": [
+        "MLOps",
+        "LLM 评估",
+        "实验追踪",
+        "模型管理",
+        "可观测性"
+      ],
+      "abstract": "MLflow 是开源 AI 工程平台，统一支持 Agent、LLM 与 ML 模型的实验追踪、评估、监控和成本治理，帮助团队高效构建生产级 AI 应用。",
+      "quality_score": 4.7,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261202-github-004",
+      "title": "TencentCloud/TencentDB-Agent-Memory",
+      "source": "github",
+      "source_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "category": "agent",
+      "tags": [
+        "记忆管理",
+        "多Agent协作",
+        "知识图谱",
+        "腾讯云",
+        "开源"
+      ],
+      "abstract": "腾讯云开源的团队级 AI Agent 记忆中枢，将对话、文档和代码转化为四种可复用记忆资产，实现跨 Agent 的治理与共享。",
+      "quality_score": 4.6,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261202-github-005",
+      "title": "patchy631/ai-engineering-hub",
+      "source": "github",
+      "source_url": "https://github.com/patchy631/ai-engineering-hub",
+      "category": "rag",
+      "tags": [
+        "RAG",
+        "LLM",
+        "AI Agent",
+        "教程",
+        "工程实践"
+      ],
+      "abstract": "系统整理 LLM、RAG 与 AI Agent 实战教程的开源知识库，配有可运行示例代码，帮助开发者快速把大模型能力落地到真实应用。",
+      "quality_score": 4.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261202-openai-blog-006",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "category": "agent",
+      "tags": [
+        "企业智能体",
+        "客户体验",
+        "OpenAI",
+        "个性化",
+        "案例研究"
+      ],
+      "abstract": "OpenAI 企业案例：Netomi 基于 OpenAI 前沿模型打造智能体数字体验工作室，为品牌构建可动态适配每位客户的 agentic web 体验。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261202-theverge-ai-007",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "category": "agent",
+      "tags": [
+        "AI搜索",
+        "智能代理",
+        "Google",
+        "产品战略",
+        "LLM应用"
+      ],
+      "abstract": "Google 计划将搜索升级为懂你兴趣、能替你行动的“个人知识代理”，从信息检索转向 AI Agent，预计 2027 年后落地。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261202-openai-blog-008",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "category": "agent",
+      "tags": [
+        "AI助手",
+        "小企业",
+        "任务管理",
+        "客户案例",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 客户案例：Smart Biz iT 用 AI 助手 dots 协调任务与跟进、自动发现问题，让小团队兼顾客户服务与产品研发。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261202-google-ai-blog-009",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "category": "llm",
+      "tags": [
+        "Gemini",
+        "Google Search",
+        "生成式搜索",
+        "产品公告",
+        "LLM 应用"
+      ],
+      "abstract": "Google 官方宣布 Gemini 4 Hydrogen 全球接入 Google Search，提供更直观、更视觉化的搜索结果，是搜索 AI 化的重要产品升级公告。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-01 08:03:52"
+  "updated_at": "2026-12-02 08:04:53"
 }

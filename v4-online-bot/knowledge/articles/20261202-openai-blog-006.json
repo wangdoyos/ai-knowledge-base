@@ -1,0 +1,21 @@
+{
+  "id": "20261202-openai-blog-006",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+  "summary": "该内容为 OpenAI 官方发布的企业客户案例，介绍 Netomi 如何借助 OpenAI 的前沿模型能力构建“Agentic Digital Experience Studio”（智能体数字体验工作室），为企业客户打造面向“智能体化网络（agentic web）”的解决方案。Netomi 的核心思路是：当每位客户在品牌数字世界中探索时，系统能够动态感知其意图与上下文，实时塑造和调整数字体验，而非依赖静态页面或固定流程。该方案主要解决企业在客服、营销与销售场景中难以规模化提供个性化、对话式体验的问题，通过智能体自动理解需求、编排交互并执行任务，提升转化率与客户满意度。内容属于企业级应用案例，适合关注 AI Agent 落地、企业数字化转型、智能客服与个性化体验的产品经理、技术负责人及企业决策者参考。需注意该页面为营销性质案例，技术细节与架构说明有限，更多价值在于了解前沿模型在企业场景中的实际应用模式与商业收益。",
+  "abstract": "OpenAI 企业案例：Netomi 基于 OpenAI 前沿模型打造智能体数字体验工作室，为品牌构建可动态适配每位客户的 agentic web 体验。",
+  "tags": [
+    "企业智能体",
+    "客户体验",
+    "OpenAI",
+    "个性化",
+    "案例研究"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-11-30T08:00:00+00:00",
+  "fetched_at": "2026-12-02T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261202-github-001",
+  "title": "khoj-ai/khoj",
+  "source": "github",
+  "source_url": "https://github.com/khoj-ai/khoj",
+  "summary": "Khoj 是一个可自托管的 AI 第二大脑，旨在帮助用户从网络或本地文档中获取答案，并构建自定义智能体、安排自动化任务和进行深度研究。它支持多种在线和本地 LLM（如 GPT、Claude、Gemini、Llama、Qwen、Mistral），用户可以将任何 LLM 转化为个人自主 AI。核心特性包括：语义搜索文档和网络内容、基于上下文的问答、创建自定义智能体、定时自动化任务、深度研究功能，以及支持多种文件格式和来源（如 PDF、Markdown、GitHub、Notion 等）。Khoj 适合个人用户、开发者和团队，用于知识管理、信息检索和自动化工作流，强调隐私和自托管，可完全控制数据。项目在 GitHub 上拥有超过 38k 星标，社区活跃，文档完善。",
+  "abstract": "Khoj 是一个可自托管的 AI 第二大脑，支持从文档和网络获取答案，构建自定义智能体，并集成多种 LLM，实现个人知识管理和自动化。",
+  "tags": [
+    "AI第二大脑",
+    "自托管",
+    "智能体",
+    "知识管理",
+    "LLM集成"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "khoj-ai",
+  "published_at": "2021-08-16T01:48:44+00:00",
+  "fetched_at": "2026-12-02T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 4.8
+}

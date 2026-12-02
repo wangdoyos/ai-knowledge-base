@@ -1,0 +1,22 @@
+{
+  "id": "20261202-google-ai-blog-009",
+  "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+  "summary": "这是 Google 官方博客发布的产品公告，宣布将 Gemini 4 Hydrogen 模型引入 Google Search 并在全球范围上线。该升级旨在让搜索返回更有帮助、更视觉化、更直观的响应，属于 Google 搜索在生成式 AI 方向上的重要迭代。公告内容主要面向普通用户与开发者生态，说明新模型如何改善搜索体验，但博客正文以产品宣传为主，未披露模型架构、训练细节、评测数据或 API 接入方式等技术信息。对于关注 LLM 落地应用、搜索增强生成（RAG）与 AI 产品动态的读者，可作为了解 Google 搜索 AI 化路线的一手信号；但若需要复现或集成，则信息不足。整体价值在于产品方向参考，而非技术实现细节。",
+  "abstract": "Google 官方宣布 Gemini 4 Hydrogen 全球接入 Google Search，提供更直观、更视觉化的搜索结果，是搜索 AI 化的重要产品升级公告。",
+  "tags": [
+    "Gemini",
+    "Google Search",
+    "生成式搜索",
+    "产品公告",
+    "LLM 应用"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "<name>Robby Stein</name><title>VP of Product, Google Search</title><department/><company/>",
+  "published_at": "2026-11-12T18:00:00+00:00",
+  "fetched_at": "2026-12-02T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

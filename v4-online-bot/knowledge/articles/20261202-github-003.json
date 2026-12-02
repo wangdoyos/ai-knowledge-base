@@ -1,0 +1,22 @@
+{
+  "id": "20261202-github-003",
+  "title": "mlflow/mlflow",
+  "source": "github",
+  "source_url": "https://github.com/mlflow/mlflow",
+  "summary": "MLflow 是一个开源 AI 工程平台，面向 Agent、LLM 和传统机器学习模型的全生命周期管理。它解决的核心问题是：团队在构建和运营生产级 AI 应用时，缺乏统一的实验追踪、模型评估、部署监控与成本治理能力。平台提供实验跟踪与指标记录、模型注册与版本管理、Prompt 与 Agent 调试、LLM 评估（含自动评分与人工反馈）、生产环境监控与可观测性，以及模型与数据访问权限控制。MLflow 支持主流框架与多种部署环境，可与现有数据栈集成，帮助从原型到生产的平滑过渡。它适合数据科学家、ML 工程师、AI 应用开发者以及需要治理多团队模型资产的平台团队，尤其适合希望以较低成本建立标准化 AI 工程流程的中小型团队和大型企业。",
+  "abstract": "MLflow 是开源 AI 工程平台，统一支持 Agent、LLM 与 ML 模型的实验追踪、评估、监控和成本治理，帮助团队高效构建生产级 AI 应用。",
+  "tags": [
+    "MLOps",
+    "LLM 评估",
+    "实验追踪",
+    "模型管理",
+    "可观测性"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "mlflow",
+  "published_at": "2018-06-05T16:05:58+00:00",
+  "fetched_at": "2026-12-02T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 4.7
+}

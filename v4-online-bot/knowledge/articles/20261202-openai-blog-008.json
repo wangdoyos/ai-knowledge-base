@@ -1,0 +1,21 @@
+{
+  "id": "20261202-openai-blog-008",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "summary": "这是 OpenAI 官方发布的一篇企业客户案例，介绍小型 IT 服务公司 Smart Biz iT 的创始人 Shawn Thornton 如何借助 OpenAI 的 AI 能力构建名为「dots」的智能助手，充当小企业的「网络教练」。dots 的核心作用是对任务和后续跟进进行统一协调，自动捕捉潜在问题，从而帮助这个人数很少的团队在服务客户的同时推进自有安全导航产品 SecuriNav 的研发。该案例展示了小企业如何用 AI 代理弥补人力不足、提升运营效率，属于典型的 AI 落地应用故事，而非开源代码仓库。内容适合中小企业主、IT 服务商、AI 应用决策者阅读，用于了解 AI 助手在任务管理、客户服务和产品研发并行场景中的实际价值。",
+  "abstract": "OpenAI 客户案例：Smart Biz iT 用 AI 助手 dots 协调任务与跟进、自动发现问题，让小团队兼顾客户服务与产品研发。",
+  "tags": [
+    "AI助手",
+    "小企业",
+    "任务管理",
+    "客户案例",
+    "OpenAI"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "fetched_at": "2026-12-02T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

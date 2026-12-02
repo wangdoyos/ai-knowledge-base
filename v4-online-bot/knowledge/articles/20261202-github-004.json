@@ -1,0 +1,22 @@
+{
+  "id": "20261202-github-004",
+  "title": "TencentCloud/TencentDB-Agent-Memory",
+  "source": "github",
+  "source_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+  "summary": "TencentDB Agent Memory 是腾讯云推出的团队级 AI Agent 记忆中枢，旨在解决多 Agent 协作中记忆无法复用、共享和治理的问题。它将对话、文档和代码转化为四种可复用的记忆资产：Chat Memory（对话记忆）、Skill（技能）、LLM-Wiki（知识库）和 Code-Graph（代码图谱），并提供统一的治理、共享和装备机制，使不同 Agent 和框架能够高效利用这些记忆。项目适合构建多 Agent 系统的开发团队、需要长期记忆和知识沉淀的 AI 应用开发者，以及希望统一管理 Agent 记忆资产的企业。核心特性包括多源记忆提取、结构化资产分类、跨 Agent 共享和框架无关的集成方式。",
+  "abstract": "腾讯云开源的团队级 AI Agent 记忆中枢，将对话、文档和代码转化为四种可复用记忆资产，实现跨 Agent 的治理与共享。",
+  "tags": [
+    "记忆管理",
+    "多Agent协作",
+    "知识图谱",
+    "腾讯云",
+    "开源"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "TencentCloud",
+  "published_at": "2026-04-07T06:34:26+00:00",
+  "fetched_at": "2026-12-02T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 4.6
+}

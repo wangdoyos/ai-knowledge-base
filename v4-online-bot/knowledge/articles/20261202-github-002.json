@@ -1,0 +1,22 @@
+{
+  "id": "20261202-github-002",
+  "title": "deepset-ai/haystack",
+  "source": "github",
+  "source_url": "https://github.com/deepset-ai/haystack",
+  "summary": "Haystack 是由 deepset-ai 开发的开源 AI 编排框架，旨在帮助开发者构建生产就绪的 LLM 应用。它通过模块化的管道和代理工作流，提供对检索、路由、内存和生成的显式控制，适用于构建可扩展的代理、RAG、多模态应用、语义搜索和对话系统。该框架强调上下文工程，允许开发者灵活组合组件，实现复杂的 AI 工作流。Haystack 适合 AI 工程师、数据科学家和开发者，用于快速原型设计和部署基于 LLM 的应用程序。其核心特性包括模块化设计、显式控制流、支持多种 LLM 和检索器，以及丰富的集成生态。项目在 GitHub 上拥有超过 27k 星标，社区活跃，文档完善。",
+  "abstract": "Haystack 是一个开源 AI 编排框架，用于构建生产就绪的 LLM 应用，支持模块化管道和代理工作流，提供对检索、路由、内存和生成的显式控制。",
+  "tags": [
+    "LLM 编排",
+    "RAG",
+    "代理工作流",
+    "语义搜索",
+    "开源框架"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "deepset-ai",
+  "published_at": "2019-11-14T09:05:28+00:00",
+  "fetched_at": "2026-12-02T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 4.8
+}

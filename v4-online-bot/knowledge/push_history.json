@@ -30,6 +30,7 @@
     "https://blog.google/products-and-platforms/products/gemini/google-gemini-pixel-football-club-partnerships/",
     "https://blog.google/products-and-platforms/products/search/back-to-school-study-tools/",
     "https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/",
+    "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
     "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
     "https://blog.google/products-and-platforms/products/workspace/google-pics/",
     "https://blog.google/products-and-platforms/products/workspace/sheets-canvas-for-google-sheets-spreadsheets/",
@@ -50,10 +51,15 @@
     "https://github.com/CherryHQ/cherry-studio",
     "https://github.com/SenteLabsAI/OpenExecutive",
     "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "https://github.com/TencentCloud/TencentDB-Agent-Memory",
     "https://github.com/aaif-goose/goose",
+    "https://github.com/deepset-ai/haystack",
     "https://github.com/earendil-works/pi",
     "https://github.com/enactic/OpenArm",
     "https://github.com/headroomlabs-ai/headroom",
+    "https://github.com/khoj-ai/khoj",
+    "https://github.com/mlflow/mlflow",
+    "https://github.com/patchy631/ai-engineering-hub",
     "https://github.com/stemdeckapp/stemdeck",
     "https://github.com/todotge/canonical-basis",
     "https://github.com/unclecode/crawl4ai",
@@ -78,7 +84,9 @@
     "https://openai.com/business/customer-stories/holidays-extras-codex",
     "https://openai.com/business/customer-stories/ifood",
     "https://openai.com/business/customer-stories/intentful-dots",
+    "https://openai.com/business/customer-stories/netomi-2026",
     "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "https://openai.com/business/customer-stories/smart-biz-it-dots",
     "https://openai.com/index/a-thousand-fewer-paths-to-root",
     "https://openai.com/index/ai-native-company-workflows",
     "https://openai.com/index/ai-policy-window",
@@ -307,6 +315,7 @@
     "https://www.theverge.com/tech/1025694/apple-siri-ai-third-party-apps",
     "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
     "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
+    "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
     "https://www.theverge.com/tech/981269/google-home-gemini-pet-memory-nest-camera-review",
     "https://www.theverge.com/tech/982270/meta-ai-mac-app",
     "https://www.theverge.com/tech/982628/slack-code-vibe-coding-channels-launch",
@@ -328,5 +337,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-01 08:03:53"
+  "updated_at": "2026-12-02 08:04:53"
 }
