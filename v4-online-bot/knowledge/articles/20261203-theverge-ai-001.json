@@ -1,0 +1,22 @@
+{
+  "id": "20261203-theverge-ai-001",
+  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "summary": "该内容是一篇来自 The Verge 的科技新闻报道，介绍 Google 发布新一代语音 AI 模型 Gemini 4 Live。报道指出，该模型相比上一代响应速度提升三倍，并面向开发者推出“主动视频”（proactive video）功能，使 AI 聊天机器人能够分析实时摄像头画面或屏幕内容。文章属于媒体资讯，而非开源代码仓库，核心价值在于传递 Google 在实时多模态语音交互方面的最新进展。适合关注语音 AI、多模态交互和 Google AI 生态的开发者、产品经理及科技爱好者阅读。内容信息完整度中等，主要聚焦产品发布与功能概述，未涉及技术细节或开源实现。",
+  "abstract": "Google 发布 Gemini 4 Live 语音模型，响应速度提升三倍，并推出可分析实时摄像头与屏幕的“主动视频”功能，面向开发者开放。",
+  "tags": [
+    "Gemini",
+    "语音AI",
+    "多模态",
+    "Google",
+    "实时交互"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "Emma Roth",
+  "published_at": "2026-12-02T14:01:43-05:00",
+  "fetched_at": "2026-12-03T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.6
+}

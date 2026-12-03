@@ -1,0 +1,21 @@
+{
+  "id": "20261203-openai-blog-004",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "summary": "这是 OpenAI 官方发布的一篇企业合作公告，宣布 OpenAI 与 Salesforce 扩大合作伙伴关系。核心内容是将 Salesforce 的销售、营销和收入运营（RevOps）工作流通过更新后的插件接入 ChatGPT 以及 OpenAI 的 dots 产品，使用户可以在对话式界面中直接调用 Salesforce 的业务流程与数据。该合作解决的是企业用户需要在多个系统间切换、手动搬运 CRM 数据的问题，目标是让 AI 助手成为业务工作流的统一入口。适合关注企业级 AI 落地、CRM 与 LLM 集成、Agent 工作流自动化的开发者、产品经理和企业决策者阅读。需要注意，该页面是公司博客性质的公告，偏重合作意义与场景描述，不包含技术实现细节、API 文档或代码示例，信息完整度有限，对工程实践的参考价值低于技术文档。",
+  "abstract": "OpenAI 与 Salesforce 扩大合作，通过更新插件把销售、营销和收入运营工作流接入 ChatGPT 和 dots，让 AI 助手直接驱动企业 CRM 业务流程。",
+  "tags": [
+    "企业集成",
+    "CRM",
+    "工作流自动化",
+    "插件",
+    "ChatGPT"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-02T01:05:00+00:00",
+  "fetched_at": "2026-12-03T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

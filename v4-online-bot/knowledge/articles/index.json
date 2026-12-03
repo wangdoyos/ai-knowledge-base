@@ -5804,7 +5804,160 @@
       "abstract": "Google 官方宣布 Gemini 4 Hydrogen 全球接入 Google Search，提供更直观、更视觉化的搜索结果，是搜索 AI 化的重要产品升级公告。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261203-theverge-ai-001",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "category": "llm",
+      "tags": [
+        "Gemini",
+        "语音AI",
+        "多模态",
+        "Google",
+        "实时交互"
+      ],
+      "abstract": "Google 发布 Gemini 4 Live 语音模型，响应速度提升三倍，并推出可分析实时摄像头与屏幕的“主动视频”功能，面向开发者开放。",
+      "quality_score": 3.6,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261203-openai-blog-002",
+      "title": "Bringing dots to more people in ChatGPT",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "category": "agent",
+      "tags": [
+        "ChatGPT",
+        "主动式助手",
+        "AI Agent",
+        "跨应用集成",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 宣布 ChatGPT Plus 全球用户可用 Dots 主动式助手，可跨应用处理日常任务，标志 ChatGPT 向主动式个人助理演进。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261203-openai-blog-003",
+      "title": "The demand for frontier intelligence",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "category": "llm",
+      "tags": [
+        "OpenAI",
+        "推理模型",
+        "企业应用",
+        "AI 经济研究",
+        "使用趋势"
+      ],
+      "abstract": "OpenAI 经济研究博客，分析企业对前沿推理模型的需求增长，以及不同岗位与能力维度上的使用差异。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261203-openai-blog-004",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "category": "agent",
+      "tags": [
+        "企业集成",
+        "CRM",
+        "工作流自动化",
+        "插件",
+        "ChatGPT"
+      ],
+      "abstract": "OpenAI 与 Salesforce 扩大合作，通过更新插件把销售、营销和收入运营工作流接入 ChatGPT 和 dots，让 AI 助手直接驱动企业 CRM 业务流程。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261203-openai-blog-005",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "other",
+      "tags": [
+        "OpenAI",
+        "AWS",
+        "企业AI",
+        "云安全",
+        "AI落地"
+      ],
+      "abstract": "OpenAI 与 AWS 在 re:Invent 宣布扩大合作，结合双方模型与云安全能力，帮助企业强化网络防御并推动 AI 进入生产环境。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261203-openai-blog-006",
+      "title": "People must remain in control of the future",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "category": "other",
+      "tags": [
+        "AI安全",
+        "AI治理",
+        "政策倡议",
+        "OpenAI",
+        "标准制定"
+      ],
+      "abstract": "OpenAI 官方博客倡议为 AI 安全建立共享标准，确保 AI 能力提升过程中人类始终掌握控制权，适合关注 AI 治理与安全政策的读者。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261203-google-ai-blog-007",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "category": "llm",
+      "tags": [
+        "Gemini",
+        "生成式AI",
+        "企业应用",
+        "体育科技",
+        "球迷体验"
+      ],
+      "abstract": "Google 官方博客案例：Gemini 与金州勇士、女武神队及大通中心合作，用生成式 AI 提升球迷体验并优化球队与场馆的商业运营。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261203-google-ai-blog-008",
+      "title": "New Ask Maps features to help with holiday travel and prep",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+      "category": "agent",
+      "tags": [
+        "Google Maps",
+        "AI 助手",
+        "行程规划",
+        "对话式搜索",
+        "产品公告"
+      ],
+      "abstract": "Google 博客介绍 Ask Maps 面向假日出行推出的新功能，支持对话式行程规划、路线建议、本地预约查找和收藏列表搜索，展示了生成式 AI 在地图场景的落地。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261203-theverge-ai-009",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "category": "agent",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "AI Agent",
+        "订阅定价",
+        "产品动态"
+      ],
+      "abstract": "OpenAI 将 Dots AI 智能体功能下放至每月 20 美元的 ChatGPT Plus 层级，较此前 100 美元的 Pro 门槛大幅降低，并扩展至欧洲经济区。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-02 08:04:53"
+  "updated_at": "2026-12-03 08:04:16"
 }

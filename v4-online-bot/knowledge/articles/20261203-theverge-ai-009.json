@@ -1,0 +1,22 @@
+{
+  "id": "20261203-theverge-ai-009",
+  "title": "OpenAI just dropped the cost of Dots by $80 a month",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+  "summary": "该内容是一篇来自 The Verge 的新闻报道，而非开源代码仓库。报道指出 OpenAI 宣布其 Dots AI 智能体功能正式向 ChatGPT Plus 订阅层级（每月 20 美元）开放，此前该功能仅面向每月 100 美元起的 Pro 层级以及 Business Premium 和 Enterprise 用户。Dots 最初于 9 月发布，此次调整将使用门槛从每月 100 美元降至 20 美元，相当于每月为用户节省约 80 美元成本。同时，Dots 也将扩展至欧洲经济区（EEA）市场，并伴随 ChatGPT 移动端的界面改版。该新闻反映了 OpenAI 正在降低其 AI Agent 能力的付费门槛，以扩大用户覆盖范围并应对市场竞争。适合关注 AI 产品定价策略、ChatGPT 功能演进及 AI Agent 商业化动态的开发者、产品经理和行业观察者阅读。内容为新闻资讯，不涉及技术实现细节或代码。",
+  "abstract": "OpenAI 将 Dots AI 智能体功能下放至每月 20 美元的 ChatGPT Plus 层级，较此前 100 美元的 Pro 门槛大幅降低，并扩展至欧洲经济区。",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "AI Agent",
+    "订阅定价",
+    "产品动态"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Jay Peters",
+  "published_at": "2026-12-02T09:30:00-05:00",
+  "fetched_at": "2026-12-03T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

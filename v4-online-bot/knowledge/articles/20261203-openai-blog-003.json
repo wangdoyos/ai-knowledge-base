@@ -1,0 +1,21 @@
+{
+  "id": "20261203-openai-blog-003",
+  "title": "The demand for frontier intelligence",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "summary": "这是 OpenAI 经济研究团队发布的一篇公司博客，主题是「前沿智能的需求」，聚焦于企业如何采用前沿推理模型（frontier reasoning models）。文章基于 OpenAI 的经济研究数据，考察企业侧对前沿推理模型的使用增长趋势，并分析不同岗位角色（roles）和不同能力维度（capabilities）上的使用差异。核心价值在于提供来自模型提供方的一手使用数据与经济学视角，帮助理解推理模型在企业中的真实渗透路径：哪些职能最先采用、使用强度如何变化、能力需求如何分布。适合企业 AI 决策者、产品经理、AI 经济与政策研究者，以及关注 LLM 商业化落地趋势的开发者阅读。该内容为博客文章而非代码仓库，不含可运行工具或框架，信息以定性分析与数据观察为主。",
+  "abstract": "OpenAI 经济研究博客，分析企业对前沿推理模型的需求增长，以及不同岗位与能力维度上的使用差异。",
+  "tags": [
+    "OpenAI",
+    "推理模型",
+    "企业应用",
+    "AI 经济研究",
+    "使用趋势"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-12-02T20:00:00+00:00",
+  "fetched_at": "2026-12-03T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

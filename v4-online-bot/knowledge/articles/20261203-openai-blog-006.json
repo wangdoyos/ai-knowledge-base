@@ -1,0 +1,21 @@
+{
+  "id": "20261203-openai-blog-006",
+  "title": "People must remain in control of the future",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "summary": "这是 OpenAI 官方发布的一篇公司博客文章，主题是呼吁为 AI 安全建立共享标准，以确保随着 AI 能力提升，人类始终保有对 AI 的控制权。文章并非开源代码仓库，而是一份政策与治理层面的倡议文档，提出了一套 AI 安全标准的起点框架，供行业、政府与社会共同讨论和采纳。核心内容包括：强调人类对 AI 系统的最终控制权、推动跨机构的安全标准协同、以及在模型能力快速演进背景下建立可验证的安全实践。该内容适合 AI 政策研究者、AI 安全从业者、企业合规与治理团队、以及关注 AI 监管走向的开发者阅读，用于理解头部 AI 公司对安全治理的立场与建议方向。由于是博客性质，文章偏重原则性倡议而非具体技术实现，信息完整度中等，但对把握 AI 安全治理趋势具有参考价值。",
+  "abstract": "OpenAI 官方博客倡议为 AI 安全建立共享标准，确保 AI 能力提升过程中人类始终掌握控制权，适合关注 AI 治理与安全政策的读者。",
+  "tags": [
+    "AI安全",
+    "AI治理",
+    "政策倡议",
+    "OpenAI",
+    "标准制定"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "fetched_at": "2026-12-03T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

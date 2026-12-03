@@ -1,0 +1,21 @@
+{
+  "id": "20261203-google-ai-blog-007",
+  "title": "How Gemini is changing the game for Golden State's organization and fans.",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+  "summary": "这是 Google 官方博客发布的一篇案例文章，介绍 Google Gemini 与金州勇士队（Golden State Warriors）、WNBA 金州女武神队（Valkyries）以及大通中心（Chase Center）达成的合作。文章说明 Gemini 如何被用于提升球迷体验和优化球队及场馆的商业运营，属于企业级 AI 落地案例，而非开源代码仓库。核心内容包括：利用 Gemini 的生成式 AI 能力为球迷提供个性化内容与互动体验，同时在票务、运营、营销等业务环节提升效率。文章面向关注 AI 商业化落地、体育娱乐行业数字化转型的读者，以及希望了解 Gemini 企业应用场景的技术与业务决策者。由于是公司博客的新闻稿性质内容，技术细节和实现方案披露有限，主要价值在于展示 Gemini 在真实大型组织中的应用方向与效果，对 AI/LLM 主题有一定相关性，但信息完整度一般。",
+  "abstract": "Google 官方博客案例：Gemini 与金州勇士、女武神队及大通中心合作，用生成式 AI 提升球迷体验并优化球队与场馆的商业运营。",
+  "tags": [
+    "Gemini",
+    "生成式AI",
+    "企业应用",
+    "体育科技",
+    "球迷体验"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-11-24T16:00:00+00:00",
+  "fetched_at": "2026-12-03T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

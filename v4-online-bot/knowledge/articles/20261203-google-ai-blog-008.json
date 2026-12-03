@@ -1,0 +1,22 @@
+{
+  "id": "20261203-google-ai-blog-008",
+  "title": "New Ask Maps features to help with holiday travel and prep",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+  "summary": "这是 Google 官方博客发布的一篇产品公告，介绍 Google Maps 中 Ask Maps 功能针对假日出行场景推出的新特性。文章说明用户可以利用 Ask Maps 规划假日公路旅行、获取路线建议、查找本地服务预约，并直接搜索自己保存的地点列表。该功能本质上是将生成式 AI 对话式搜索能力嵌入地图产品，让用户用自然语言提问即可获得行程规划与本地信息整合结果，而无需手动逐项筛选。核心特性包括：基于对话的行程规划、路线与出行提示、本地预约信息查找、以及对用户收藏列表的语义检索。文章面向普通消费者，尤其是需要在节假日集中安排出行、预订和本地服务的用户，同时也为关注 AI 助手落地消费级产品形态的从业者提供了参考案例。内容以产品功能介绍为主，未涉及技术实现细节或开源代码。",
+  "abstract": "Google 博客介绍 Ask Maps 面向假日出行推出的新功能，支持对话式行程规划、路线建议、本地预约查找和收藏列表搜索，展示了生成式 AI 在地图场景的落地。",
+  "tags": [
+    "Google Maps",
+    "AI 助手",
+    "行程规划",
+    "对话式搜索",
+    "产品公告"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "<name>Maz Khorasani</name><title>Product Director, Google Maps</title><department/><company/>",
+  "published_at": "2026-11-16T14:00:00+00:00",
+  "fetched_at": "2026-12-03T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

@@ -1,0 +1,21 @@
+{
+  "id": "20261203-openai-blog-002",
+  "title": "Bringing dots to more people in ChatGPT",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "summary": "这是 OpenAI 官方发布的一篇产品公告，宣布 ChatGPT Plus 用户在全球范围内可以使用「Dots」功能。Dots 是一个主动式 AI 助手，能够主动处理日常任务、跨多个应用协同工作，并在家庭和工作场景中提供帮助。该公告的核心价值在于展示 ChatGPT 从被动问答工具向主动式个人助理的演进方向：用户无需每次手动发起请求，助手可以感知上下文、主动提醒并执行跨应用操作。适合关注 AI 助手产品形态、Agent 主动性与多应用集成能力的开发者、产品经理和 AI 爱好者阅读。内容为官方博客，篇幅较短，偏产品发布说明，技术实现细节有限。",
+  "abstract": "OpenAI 宣布 ChatGPT Plus 全球用户可用 Dots 主动式助手，可跨应用处理日常任务，标志 ChatGPT 向主动式个人助理演进。",
+  "tags": [
+    "ChatGPT",
+    "主动式助手",
+    "AI Agent",
+    "跨应用集成",
+    "OpenAI"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "fetched_at": "2026-12-03T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}
