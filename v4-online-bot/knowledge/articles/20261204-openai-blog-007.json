@@ -1,0 +1,21 @@
+{
+  "id": "20261204-openai-blog-007",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/leave-a-nest",
+  "summary": "这是 OpenAI 官方发布的一篇企业客户案例（customer story），讲述日本科技教育公司 Leave a Nest 的首席信息官（CIO）George Yoshida 如何使用一款名为“dot”的 AI 助手（基于 OpenAI 技术）来提升工作效率。文章的核心场景是：在研讨会前一天，dot 主动发现并提醒了一份过时的幻灯片，避免了演示事故；此外，dot 还帮助 Yoshida 在 Slack 中自动处理 IT 请求，减轻了 IT 团队的日常负担。该案例展示了 AI 助手在企业内部知识管理、日程提醒和 IT 服务台自动化方面的实际价值，适合企业 IT 管理者、CIO、以及关注 AI 办公助手落地的读者参考。内容以叙事为主，技术细节较少，属于营销性质的客户故事。",
+  "abstract": "OpenAI 客户案例：Leave a Nest 的 CIO 用 AI 助手 dot 在研讨会前发现过时幻灯片，并在 Slack 中自动处理 IT 请求，展示 AI 办公助手的落地价值。",
+  "tags": [
+    "AI助手",
+    "企业案例",
+    "IT自动化",
+    "Slack集成",
+    "OpenAI"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-02T20:00:00+00:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

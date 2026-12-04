@@ -1,0 +1,22 @@
+{
+  "id": "20261204-theverge-ai-005",
+  "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+  "summary": "这是一篇来自 The Verge 的新闻报道，内容关于美国主要科技公司联合呼吁组织迅速采用先进加密标准。亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文等公司发表联合声明，支持美国政府关于加强加密保护的指导，以应对 AI 带来的不断演变的威胁。该声明紧随 CISA（网络安全和基础设施安全局）的警告，强调在 AI 时代升级加密技术的紧迫性。文章面向技术决策者、安全专家和 AI 从业者，提供了行业动态和权威观点，但并非技术教程或开源项目。",
+  "abstract": "多家科技巨头联合呼吁组织迅速采用先进加密标准，以应对 AI 带来的安全威胁，并支持美国政府指导。",
+  "tags": [
+    "加密标准",
+    "AI安全",
+    "科技巨头",
+    "网络安全",
+    "政策指导"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Jess Weatherbed",
+  "published_at": "2026-12-03T05:28:30-05:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.4
+}

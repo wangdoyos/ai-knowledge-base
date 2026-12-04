@@ -1,0 +1,21 @@
+{
+  "id": "20261204-openai-blog-001",
+  "title": "How we measure alignment",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/how-we-measure-alignment",
+  "summary": "这是 OpenAI 官方发布的一篇技术博客，系统阐述了其衡量 AI 对齐（alignment）的方法论框架。文章将对齐评估拆解为三个互补的层面：静态评估（static evals），即在训练前后用固定基准测试模型行为；训练与部署期间的监控（monitoring），实时观察模型在真实使用中的表现；以及对抗性审计（adversarial auditing），通过红队测试主动寻找模型失效、越狱或有害输出的边界。博客不仅说明每种方法能揭示什么问题，也坦诚讨论其局限，例如静态评估难以覆盖开放场景、监控存在漏报、对抗审计成本高且难以穷尽。该内容适合 AI 安全研究者、模型开发者、对齐工程师以及关注 AI 治理与风险管理的从业者阅读，可作为构建模型评估体系与安全发布流程的参考框架。",
+  "abstract": "OpenAI 官方博客，介绍其通过静态评估、训练与部署监控、对抗性审计三层手段衡量 AI 对齐，并分析各方法的可见性与局限。",
+  "tags": [
+    "AI对齐",
+    "模型评估",
+    "AI安全",
+    "红队测试",
+    "部署监控"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 4.3
+}

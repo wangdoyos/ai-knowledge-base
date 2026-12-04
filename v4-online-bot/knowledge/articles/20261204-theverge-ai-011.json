@@ -1,0 +1,22 @@
+{
+  "id": "20261204-theverge-ai-011",
+  "title": "My AI shopping agent failed me on Black Friday",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+  "summary": "这是一篇来自 The Verge 的科技报道，而非开源代码仓库。文章记录了记者在黑色星期五至网络星期一购物季期间，对多家科技公司推出的消费级 AI 购物智能体（shopping agent）进行的实测体验。这些智能体被宣传为能够读取用户邮件、浏览网页、在零售网站搜索商品、走完结账流程，并在用户批准后自主完成购买。记者通过真实购物场景测试了这些产品的实际表现，发现它们在商品搜索准确性、结账流程兼容性、授权与支付环节等方面频繁失败，暴露出当前 agentic AI 在真实电商环境中落地时的可靠性短板。文章的价值在于提供了来自一线用户的实证反馈，揭示了厂商宣传与真实体验之间的差距，适合关注 AI Agent 落地、电商自动化、人机交互与产品可靠性评估的开发者、产品经理和研究者阅读，帮助理解自主智能体在开放网络环境下面临的工程与信任挑战。",
+  "abstract": "The Verge 记者实测多款消费级 AI 购物智能体在黑色星期五期间的表现，发现其在搜索、结账与自主购买环节频繁失败，揭示了 agentic AI 落地电商的现实差距。",
+  "tags": [
+    "AI购物智能体",
+    "Agent实测",
+    "电商自动化",
+    "产品可靠性",
+    "行业观察"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Mia Sato",
+  "published_at": "2026-12-03T12:42:52-05:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

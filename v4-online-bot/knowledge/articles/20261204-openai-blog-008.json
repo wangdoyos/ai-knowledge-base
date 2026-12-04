@@ -1,0 +1,21 @@
+{
+  "id": "20261204-openai-blog-008",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "summary": "这是一份由 OpenAI 官网发布的联合声明，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 等科技公司共同支持美国政府加快采用 NIST 后量子密码学（PQC）标准的呼吁。声明聚焦于量子计算对现有公钥密码体系（如 RSA、ECC）的潜在威胁，强调“先收集、后解密”风险，主张尽早迁移到 NIST 已标准化的抗量子算法。核心内容包括：支持政策层面加速 PQC 部署、推动行业协同与互操作性、呼吁制定迁移时间表并加强供应链安全。该声明面向政策制定者、企业安全负责人、密码学与基础设施工程师，以及关注 AI 与安全交叉议题的从业者。其价值在于以行业联合姿态推动后量子迁移从研究议题进入工程与合规议程，为开源与商业系统规划密码敏捷性提供方向性参考。",
+  "abstract": "八大科技公司联合支持美国加快采用 NIST 后量子密码标准，呼吁行业尽早迁移以应对量子计算对现有加密体系的威胁。",
+  "tags": [
+    "后量子密码",
+    "密码学",
+    "安全合规",
+    "行业声明",
+    "NIST标准"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-02T08:00:00+00:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

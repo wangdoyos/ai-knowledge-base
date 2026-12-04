@@ -1,0 +1,22 @@
+{
+  "id": "20261204-theverge-ai-010",
+  "title": "Rumors of the encryption AI apocalypse keep coming",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+  "summary": "这是一篇来自 The Verge 的科技媒体报道，聚焦近期科技圈流传的\"AI 破解加密\"恐慌。文章梳理了 Cloudflare CEO Matthew Prince 等业内人士在 X 平台上的警告言论，包括\"不要忽视\"\"比特币可能完了\"等说法，以及多家科技巨头呼吁尽快采用更高级加密标准的表态。报道的核心价值在于对这些传闻进行事实核查与冷静分析，指出目前所谓\"AI 攻破现代加密体系\"的说法多为夸大或缺乏实证，同时讨论量子计算与 AI 结合对现有加密标准（如 RSA、ECC）的潜在长期威胁，以及后量子加密迁移的现实紧迫性。文章面向关注 AI 安全、密码学、区块链与网络安全政策的读者，帮助技术从业者和普通公众区分炒作与真实风险，理解加密技术演进的时间窗口与产业应对策略。",
+  "abstract": "The Verge 报道并审视近期科技圈\"AI 破解加密\"的恐慌传闻，梳理业内警告与科技巨头表态，辨析炒作与真实风险，讨论后量子加密迁移的紧迫性。",
+  "tags": [
+    "AI安全",
+    "加密技术",
+    "后量子密码",
+    "科技媒体",
+    "网络安全"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Yael Grauer",
+  "published_at": "2026-12-03T17:59:14-05:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

@@ -1,0 +1,21 @@
+{
+  "id": "20261204-openai-blog-006",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/pillsbury",
+  "summary": "这是一篇 OpenAI 官方发布的客户案例文章，介绍美国知名律所 Pillsbury 如何利用 AI 重构其集体法律知识的访问方式。文章由该律所首席 AI 官 Oz Benamram 讲述，核心在于让律师能够便捷地调用律所过往积累的案例、文书与经验知识，同时确保最终的法律判断仍由律师本人掌握，避免 AI 越俎代庖。该项目本质上属于企业级知识检索与辅助决策场景，涉及对海量非结构化法律文档的语义检索与知识复用，可视为 RAG 思路在专业服务行业的落地实践。文章重点讨论了人机协作边界、专业判断的保留以及知识资产的价值释放，适合法律行业从业者、企业 AI 负责人、知识管理团队以及关注 LLM 在垂直专业领域落地的读者参考。内容以业务视角为主，技术实现细节较少。",
+  "abstract": "OpenAI 客户案例：Pillsbury 律所利用 AI 让律师高效复用律所积累的法律知识，同时把最终法律判断权保留在律师手中。",
+  "tags": [
+    "法律科技",
+    "知识管理",
+    "企业AI",
+    "人机协作",
+    "案例研究"
+  ],
+  "category": "rag",
+  "language": "en",
+  "published_at": "2026-12-03T08:00:00+00:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261204-theverge-ai-003",
+  "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+  "summary": "该内容介绍 Google 新推出的实验性 AI 游戏制作工具 Pillowfort，其核心定位是“与 AI 共同创作”。Pillowfort 由 Gemini 4 模型系列驱动，允许用户构建、迭代并发布 2D 和 3D 游戏，降低游戏开发门槛，让非专业开发者也能借助自然语言与 AI 协作完成游戏原型与成品。文中提到 Ustwo 等工作室参与（Ustwo 与《纪念碑谷》开发商为不同实体），说明该工具已获得一定行业关注。该工具解决的是传统游戏开发周期长、技术门槛高、创意到原型转化慢的问题，通过 AI 辅助生成与迭代，加速从想法到可玩版本的流程。适合独立开发者、游戏设计爱好者、教育场景以及希望快速验证创意的游戏工作室使用。整体来看，这是 Google 在生成式 AI 与游戏创作交叉领域的一次重要实验，体现了 AI 从内容生成向交互式创作工具演进的趋势。",
+  "abstract": "Google 推出实验性 AI 游戏制作工具 Pillowfort，基于 Gemini 4 模型，支持用户与 AI 协作构建、迭代并发布 2D/3D 游戏，降低游戏创作门槛。",
+  "tags": [
+    "AI游戏生成",
+    "Gemini",
+    "共创工具",
+    "Google",
+    "游戏开发"
+  ],
+  "category": "tool",
+  "language": "en",
+  "author": "Jay Peters",
+  "published_at": "2026-12-03T13:00:00-05:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

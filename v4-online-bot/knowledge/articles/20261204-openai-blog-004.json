@@ -1,0 +1,21 @@
+{
+  "id": "20261204-openai-blog-004",
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/godaddy",
+  "summary": "这是 OpenAI 官方发布的一篇企业客户案例博客，介绍域名注册与托管服务商 GoDaddy 如何将 OpenAI 的 Daybreak 能力引入日常安全运营工作。文章聚焦三个核心场景：一是利用 AI 加速代码审查，在合并前自动识别潜在安全缺陷；二是辅助漏洞分级与研判（vulnerability triage），缩短从告警到处置的周期；三是强化红队演练（red teaming），借助模型生成攻击思路与测试用例，并把安全测试前移到产品研发流程中。该案例的价值在于展示大模型在 DevSecOps 与安全运营中的落地方式，而非提供开源代码或工具。适合安全工程师、DevSecOps 团队、CISO 及希望评估 AI 安全应用的企业技术决策者阅读，用于参考 AI 辅助安全测试的实践路径与收益。",
+  "abstract": "OpenAI 客户案例：GoDaddy 借助 OpenAI Daybreak 加速代码审查与漏洞研判、强化红队演练，并将安全测试嵌入产品研发流程。",
+  "tags": [
+    "AI 安全",
+    "DevSecOps",
+    "代码审查",
+    "漏洞管理",
+    "企业案例"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

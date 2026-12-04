@@ -1,0 +1,21 @@
+{
+  "id": "20261204-openai-blog-009",
+  "title": "Momentic builds software tests that adapt as products change",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/momentic",
+  "summary": "该内容为 OpenAI 官方发布的企业客户案例，介绍软件测试公司 Momentic 如何利用 GPT-6.2 Sol 与 GPT-6 Luna 构建自适应软件测试方案。Momentic 的核心思路是让 AI 智能体代替传统脆弱的脚本化测试：智能体能够自主执行端到端工作流测试、对应用进行 bug-bash 式探索性测试、自动诊断失败原因并定位问题，从而在产品频繁迭代时保持测试用例的有效性，减少因 UI 或流程变更导致的测试维护成本。该方案面向软件研发团队、QA 工程师和 DevOps 组织，帮助其将重复性的测试编写与维护工作交给 AI，让工程师专注于功能开发。内容属于客户故事/商业案例，侧重展示 LLM 在自动化测试与智能体工作流中的落地价值，而非开源代码或技术实现细节，因此技术深度有限，但对理解 AI Agent 在软件质量保障领域的应用场景具有参考意义。",
+  "abstract": "OpenAI 客户案例：Momentic 使用 GPT-6.2 Sol 与 GPT-6 Luna 驱动 AI 智能体进行自适应软件测试、bug-bash 与故障诊断，减少测试维护负担。",
+  "tags": [
+    "AI测试",
+    "智能体",
+    "自动化测试",
+    "软件质量",
+    "OpenAI"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "fetched_at": "2026-12-04T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
