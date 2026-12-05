@@ -1,0 +1,21 @@
+{
+  "id": "20261205-openai-blog-002",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "summary": "这是 OpenAI 官方发布的一篇企业客户案例（company-blog），讲述 AI 客服公司 Sierra 如何借助 OpenAI Codex 构建并扩展内部 AI 平台。该平台面向 Sierra 员工，提供知识问答、会议准备、代码交付等日常支持，帮助员工快速找到答案、准备会议并完成代码开发。案例的核心亮点是效率提升：Sierra 借助 Codex 在 2 天内完成了原本约 3 个月的工作量，体现了 AI 编程助手在企业内部工具建设中的加速作用。内容属于经验分享与产品背书性质，介绍了 Codex 在真实企业场景中的落地方式与收益，适合关注 AI 编程工具、企业 AI 平台建设、内部效率工具的技术管理者、开发者及 AI 产品从业者参考。",
+  "abstract": "OpenAI 客户案例：Sierra 借助 Codex 在 2 天内完成原本约 3 个月的工作，构建内部 AI 平台，支持员工问答、会议准备与代码交付。",
+  "tags": [
+    "Codex",
+    "企业AI平台",
+    "AI编程助手",
+    "效率提升",
+    "客户案例"
+  ],
+  "category": "tool",
+  "language": "en",
+  "published_at": "2026-12-04T00:00:00+00:00",
+  "fetched_at": "2026-12-05T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

@@ -15,12 +15,14 @@
     "https://bart.degoe.de/rag-with-a-small-language-model-in-the-browser/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
     "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
     "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/",
     "https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week/",
     "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/",
     "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
@@ -93,6 +95,7 @@
     "https://openai.com/business/customer-stories/netomi-2026",
     "https://openai.com/business/customer-stories/pillsbury",
     "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "https://openai.com/business/customer-stories/smart-biz-it-dots",
     "https://openai.com/index/a-thousand-fewer-paths-to-root",
     "https://openai.com/index/ai-native-company-workflows",
@@ -335,6 +338,7 @@
     "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
     "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
     "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
     "https://www.theverge.com/tech/981269/google-home-gemini-pet-memory-nest-camera-review",
     "https://www.theverge.com/tech/982270/meta-ai-mac-app",
     "https://www.theverge.com/tech/982628/slack-code-vibe-coding-channels-launch",
@@ -356,5 +360,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-04 08:04:53"
+  "updated_at": "2026-12-05 08:04:12"
 }

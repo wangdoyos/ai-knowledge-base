@@ -1,0 +1,22 @@
+{
+  "id": "20261205-google-ai-blog-001",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "summary": "这是 Google 官方博客发布的一篇技术公告，介绍 Gemini API 新增的“对话中途指令”（mid-conversation instructions）能力。该功能允许开发者在多轮对话进行过程中动态更新系统指令（system instructions）和可用工具（tools），而无需重新开始会话，同时仍能保留已有的提示缓存（prompt cache），从而避免因指令变更导致缓存失效、延迟上升和成本增加。它解决的核心问题是：传统 API 中系统提示和工具集通常在会话开始时固定，若中途修改往往需要重建上下文，既浪费 token 又破坏缓存命中。新机制让 Agent 可以在对话中根据用户意图切换角色、调整约束或挂载新工具，适合构建多阶段任务、动态工具编排、长会话 Agent 的开发者使用。博客属于官方文档性质，信息完整但偏公告，未提供完整代码细节。",
+  "abstract": "Google 官方博客介绍 Gemini API 的对话中途指令功能：可在多轮对话中动态更新系统指令与工具，同时保留提示缓存，降低延迟与成本，便于构建动态 Agent。",
+  "tags": [
+    "Gemini API",
+    "系统指令",
+    "提示缓存",
+    "Agent 开发",
+    "工具调用"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "<name>Trey Nguyen</name><title>Product Manager</title><department>Gemini API</department><company/>",
+  "published_at": "2026-12-03T18:00:00+00:00",
+  "fetched_at": "2026-12-05T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 4.1
+}

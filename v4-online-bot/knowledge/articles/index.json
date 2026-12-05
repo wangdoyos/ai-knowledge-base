@@ -6144,7 +6144,75 @@
       "abstract": "The Verge 记者实测多款消费级 AI 购物智能体在黑色星期五期间的表现，发现其在搜索、结账与自主购买环节频繁失败，揭示了 agentic AI 落地电商的现实差距。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261205-google-ai-blog-001",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "category": "agent",
+      "tags": [
+        "Gemini API",
+        "系统指令",
+        "提示缓存",
+        "Agent 开发",
+        "工具调用"
+      ],
+      "abstract": "Google 官方博客介绍 Gemini API 的对话中途指令功能：可在多轮对话中动态更新系统指令与工具，同时保留提示缓存，降低延迟与成本，便于构建动态 Agent。",
+      "quality_score": 4.1,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261205-openai-blog-002",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "category": "tool",
+      "tags": [
+        "Codex",
+        "企业AI平台",
+        "AI编程助手",
+        "效率提升",
+        "客户案例"
+      ],
+      "abstract": "OpenAI 客户案例：Sierra 借助 Codex 在 2 天内完成原本约 3 个月的工作，构建内部 AI 平台，支持员工问答、会议准备与代码交付。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261205-google-ai-blog-003",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "category": "llm",
+      "tags": [
+        "Gemini",
+        "提示词",
+        "假日趋势",
+        "AI助手",
+        "生活场景"
+      ],
+      "abstract": "Google 博客总结 Gemini 在 2026 假日季的三大使用趋势——礼品购物、旅行规划和厨房替换，并附上可直接尝试的提示词，展示 AI 助手在日常生活中的实用价值。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261205-theverge-ai-004",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "category": "other",
+      "tags": [
+        "AI视频生成",
+        "深度伪造",
+        "媒体真实性",
+        "计算机视觉",
+        "科技报道"
+      ],
+      "abstract": "The Verge 报道 2026 年 AI 视频新趋势：以真实素材为锚点生成虚假机位的视频，让真假更难分辨，并介绍 World Labs、Higgsfield 等工具带来的真实性挑战。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-04 08:04:52"
+  "updated_at": "2026-12-05 08:04:12"
 }

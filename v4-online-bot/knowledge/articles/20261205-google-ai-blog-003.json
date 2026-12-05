@@ -1,0 +1,22 @@
+{
+  "id": "20261205-google-ai-blog-003",
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "summary": "这是 Google 官方博客发布的一篇关于 Gemini 应用在 2026 年假日季使用趋势的文章。文章基于 Gemini 的用户数据，总结了三大假日相关趋势：假日礼品购物、旅行规划以及厨房替代方案（如食材替换、菜谱调整）。针对每个趋势，文章还提供了可直接尝试的提示词（prompts），帮助用户利用 Gemini 进行礼物推荐、行程安排和烹饪创意。该内容属于产品应用指南与趋势洞察，而非开源代码或技术框架。适合普通消费者、Gemini 用户以及对 AI 助手实际应用场景感兴趣的人群阅读，可快速了解如何用自然语言提示词提升假日生活效率。",
+  "abstract": "Google 博客总结 Gemini 在 2026 假日季的三大使用趋势——礼品购物、旅行规划和厨房替换，并附上可直接尝试的提示词，展示 AI 助手在日常生活中的实用价值。",
+  "tags": [
+    "Gemini",
+    "提示词",
+    "假日趋势",
+    "AI助手",
+    "生活场景"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "<name>Sarah Armstrong</name><title>Contributor</title><department/><company/>",
+  "published_at": "2026-12-03T14:00:00+00:00",
+  "fetched_at": "2026-12-05T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

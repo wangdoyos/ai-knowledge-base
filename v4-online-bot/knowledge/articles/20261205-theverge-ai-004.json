@@ -1,0 +1,22 @@
+{
+  "id": "20261205-theverge-ai-004",
+  "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "summary": "这是一篇来自 The Verge 的科技报道，聚焦 2026 年 AI 视频生成领域的新趋势：以真实拍摄的素材为锚点，生成看似真实但包含虚假机位、虚假视角的视频内容。文章介绍了 World Labs、Atlas、Higgsfield、Seedance、The Reids、Gaussian Splat 等工具与团队，说明这些技术如何利用现实世界拍摄的镜头作为基础，再通过 AI 重构出原本不存在的摄像机角度和画面，从而让观众更难分辨视频的真伪。报道的核心问题在于：AI 生成视频不再只是凭空捏造，而是以真实人物和真实场景为素材进行“现实重构”，这使传统的真实性判断方式失效，也带来了新的信息可信度与媒体伦理挑战。文章面向关注 AI 视频、深度伪造、媒体素养与内容真实性的读者，属于行业观察与趋势解读类内容，而非开源代码或技术文档。",
+  "abstract": "The Verge 报道 2026 年 AI 视频新趋势：以真实素材为锚点生成虚假机位的视频，让真假更难分辨，并介绍 World Labs、Higgsfield 等工具带来的真实性挑战。",
+  "tags": [
+    "AI视频生成",
+    "深度伪造",
+    "媒体真实性",
+    "计算机视觉",
+    "科技报道"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Bo Moore",
+  "published_at": "2026-12-04T07:00:00-05:00",
+  "fetched_at": "2026-12-05T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
