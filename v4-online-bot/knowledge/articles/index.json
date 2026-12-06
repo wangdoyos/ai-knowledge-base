@@ -6212,7 +6212,41 @@
       "abstract": "The Verge 报道 2026 年 AI 视频新趋势：以真实素材为锚点生成虚假机位的视频，让真假更难分辨，并介绍 World Labs、Higgsfield 等工具带来的真实性挑战。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261206-theverge-ai-001",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "category": "other",
+      "tags": [
+        "世界模型",
+        "机器人",
+        "自动驾驶",
+        "AI 访谈",
+        "播客"
+      ],
+      "abstract": "Odyssey CEO Oliver Cameron 在 Decoder 播客中探讨如何用世界模型训练机器人，分享从自动驾驶到机器人控制的经验与愿景。",
+      "quality_score": 3.6,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261206-openai-blog-002",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "category": "other",
+      "tags": [
+        "后量子密码",
+        "密码学",
+        "AI安全",
+        "NIST标准",
+        "行业声明"
+      ],
+      "abstract": "OpenAI 与 Anthropic 联合声明：现有部分在线密码学存在弱点，呼吁加速采用不受影响的后量子密码标准，以应对量子计算带来的长期安全风险。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-05 08:04:12"
+  "updated_at": "2026-12-06 08:03:34"
 }

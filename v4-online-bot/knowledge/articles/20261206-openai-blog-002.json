@@ -1,0 +1,21 @@
+{
+  "id": "20261206-openai-blog-002",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "summary": "这是 OpenAI 与 Anthropic 联合发布的一份声明，聚焦近期密码学领域的进展，特别是量子计算对现有公钥密码体系的潜在威胁。声明指出，当前互联网广泛使用的一些密码学算法存在弱点，可能在未来被量子计算机攻破，因此两家公司支持加速采用 NIST 已发布的后量子密码标准（PQC），并强调这些新标准本身不受已知攻击影响。该声明属于企业博客性质的行业倡议，而非开源代码或工具，核心价值在于推动产业界、开发者与政策制定者关注密码学迁移的紧迫性，并为 AI 公司参与安全基础设施建设提供立场参考。适合安全工程师、密码学研究者、AI 基础设施开发者以及关注长期数据安全与合规的决策者阅读。",
+  "abstract": "OpenAI 与 Anthropic 联合声明：现有部分在线密码学存在弱点，呼吁加速采用不受影响的后量子密码标准，以应对量子计算带来的长期安全风险。",
+  "tags": [
+    "后量子密码",
+    "密码学",
+    "AI安全",
+    "NIST标准",
+    "行业声明"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-05T09:00:00+00:00",
+  "fetched_at": "2026-12-06T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

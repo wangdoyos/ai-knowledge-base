@@ -1,0 +1,22 @@
+{
+  "id": "20261206-theverge-ai-001",
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "summary": "本文是 The Verge 播客节目 Decoder 在 AWS re:Invent 大会现场录制的一期访谈，嘉宾为 Odyssey 公司 CEO Oliver Cameron。Odyssey 是一家致力于构建“世界模型”的 AI 公司，其技术旨在控制现实世界中的机器人和其他机械装置。Oliver Cameron 曾多年从事自动驾驶研发，访谈中他分享了从自动驾驶到机器人领域的经验迁移，探讨了世界模型如何让机器人理解物理世界并执行复杂任务，以及该技术面临的挑战与未来前景。内容适合对 AI 机器人、世界模型、自动驾驶及自动化技术感兴趣的听众和从业者，提供了行业前沿视角和创业洞察。",
+  "abstract": "Odyssey CEO Oliver Cameron 在 Decoder 播客中探讨如何用世界模型训练机器人，分享从自动驾驶到机器人控制的经验与愿景。",
+  "tags": [
+    "世界模型",
+    "机器人",
+    "自动驾驶",
+    "AI 访谈",
+    "播客"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Nilay Patel",
+  "published_at": "2026-12-05T10:00:00-05:00",
+  "fetched_at": "2026-12-06T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.6
+}
