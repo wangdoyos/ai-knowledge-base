@@ -1,0 +1,22 @@
+{
+  "id": "20261207-theverge-ai-002",
+  "title": "YouTube is demonetizing AI music",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "summary": "该内容来自 The Verge 的报道，介绍 YouTube 正在其平台上对 AI 生成音乐进行去货币化（demonetizing），即不再让完全由 AI 生成的音乐进入其广告分成体系。此前，Tidal、Deezer 等流媒体平台已采取措施，将大部分完全 AI 生成的音乐从其版税池中移除。与此同时，YouTube 还推出了一项新的“肖像检测”（likeness detection）工具，用于标记那些盗用艺术家声音的 AI 模仿者；YouTube 此前已针对视频提供肖像检测功能，此次将该能力扩展到声音/音乐领域。该报道属于 AI 与内容平台治理、版权与创作者权益交叉领域的行业动态，核心议题包括：AI 生成内容的商业化边界、平台如何识别与处置 AI 仿冒声音、以及流媒体版税分配机制如何应对 AI 音乐泛滥。适合关注 AI 内容治理、音乐产业、平台政策与创作者权益的读者阅读。",
+  "abstract": "YouTube 开始对 AI 生成音乐去货币化，并推出声音肖像检测工具打击盗用艺术家声音的 AI 模仿者，反映流媒体平台正收紧 AI 音乐的商业化与版税通道。",
+  "tags": [
+    "AI音乐",
+    "内容治理",
+    "版权与肖像权",
+    "流媒体平台",
+    "平台政策"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Terrence O’Brien",
+  "published_at": "2026-12-06T11:21:15-05:00",
+  "fetched_at": "2026-12-07T08:00:03+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

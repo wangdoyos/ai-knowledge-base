@@ -1,0 +1,22 @@
+{
+  "id": "20261207-theverge-ai-003",
+  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "summary": "这是一篇来自 The Verge 的科技新闻报道，而非开源代码仓库。报道称 OpenAI 与 Anthropic 分别独立发现了支撑互联网安全的密码学体系中存在的“弱点”，这些缺陷根植于当前密码系统的数学基础之中。两家公司表示已第一时间向美国政府披露相关发现，并承认自己就是声明中所指的“前沿 SI 公司”。该消息涉及 AI 安全、密码学与国家安全交叉领域，核心价值在于揭示前沿 AI 实验室在密码分析能力上的进展及其对现有互联网信任体系的潜在冲击。适合关注 AI 安全、密码学、网络安全政策与前沿模型能力边界的读者阅读。由于是新闻转述，原文未提供具体技术细节、漏洞类型或数学证明，信息完整度有限，需结合官方声明与后续技术披露进一步判断。",
+  "abstract": "OpenAI 与 Anthropic 称分别发现互联网密码学底层弱点，已向美国政府披露，引发对 AI 密码分析能力与网络安全的关注。",
+  "tags": [
+    "AI安全",
+    "密码学",
+    "网络安全",
+    "前沿模型",
+    "科技新闻"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Terrence O’Brien",
+  "published_at": "2026-12-05T14:49:32-05:00",
+  "fetched_at": "2026-12-07T08:00:03+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
