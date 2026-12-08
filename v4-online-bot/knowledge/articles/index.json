@@ -6297,7 +6297,41 @@
       "abstract": "OpenAI 与 Anthropic 称分别发现互联网密码学底层弱点，已向美国政府披露，引发对 AI 密码分析能力与网络安全的关注。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261208-theverge-ai-001",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "互操作性",
+        "行业标准",
+        "多智能体",
+        "生态合作"
+      ],
+      "abstract": "Nvidia、Microsoft、OpenAI、Notion 等联合推动“互操作上下文”标准，让不同平台的 AI Agent 共享技能、插件与指令，推动 Agent 生态走向开放互通。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261208-google-ai-blog-002",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "category": "llm",
+      "tags": [
+        "AI评估",
+        "课程",
+        "Google",
+        "Kaggle",
+        "模型质量"
+      ],
+      "abstract": "Google 与 Kaggle 联合推出为期 5 天的 AI Evaluation Intensive 强化课程并开放报名，聚焦 AI 模型评估方法与实践，适合希望系统掌握 AI 评估体系的开发者与数据科学家。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-07 08:03:33"
+  "updated_at": "2026-12-08 08:03:29"
 }

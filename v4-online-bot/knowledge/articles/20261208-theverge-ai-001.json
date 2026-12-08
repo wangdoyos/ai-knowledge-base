@@ -1,0 +1,22 @@
+{
+  "id": "20261208-theverge-ai-001",
+  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "summary": "这是一篇来自 The Verge 的新闻报道，介绍 Nvidia、Microsoft、OpenAI、Notion 等公司联合发起的一项新倡议，旨在解决当前 AI Agent 生态碎片化、不同平台 Agent 之间无法互通的问题。该倡议的核心是推动采用新的和现有的“互操作上下文”（Interoperable Context）标准，使不同 AI Agent 之间能够共享技能（skills）、插件（plugins）和指令（instructions）。这意味着未来用户可能在不同厂商的 Agent 产品之间实现能力复用与协同，降低集成成本，提升 Agent 生态的开放性与可组合性。该报道属于行业动态类内容，信息量有限，未涉及具体技术规范细节或实现方案，但对关注 AI Agent 标准化、多 Agent 协作与平台互操作性的开发者和产品经理具有参考价值，适合作为了解 Agent 生态走向的资讯来源。",
+  "abstract": "Nvidia、Microsoft、OpenAI、Notion 等联合推动“互操作上下文”标准，让不同平台的 AI Agent 共享技能、插件与指令，推动 Agent 生态走向开放互通。",
+  "tags": [
+    "AI Agent",
+    "互操作性",
+    "行业标准",
+    "多智能体",
+    "生态合作"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Emma Roth",
+  "published_at": "2026-12-07T13:26:12-05:00",
+  "fetched_at": "2026-12-08T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

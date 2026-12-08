@@ -1,0 +1,22 @@
+{
+  "id": "20261208-google-ai-blog-002",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "summary": "这是 Google 官方博客发布的一则课程公告，宣布 Google 与 Kaggle 联合推出名为「AI Evaluation Intensive」的为期 5 天的强化课程，并已开放报名。该课程聚焦 AI 模型评估这一关键环节，面向希望系统学习如何衡量、验证和提升 AI 系统质量的开发者、数据科学家和机器学习从业者。内容属于教育培训类信息，而非可直接使用的开源代码或工具。其核心价值在于提供由 Google 和 Kaggle 背书的体系化学习路径，帮助学习者掌握评估方法论、指标设计与实践技巧，从而更可靠地构建和迭代 AI 应用。适合正在从事 LLM 应用开发、模型微调或 AI 产品落地的技术人员，以及需要建立评估体系以保障模型效果的团队。由于是课程公告，仓库本身不包含技术实现细节，信息完整度有限，但对关注 AI 评估领域动态的从业者仍具有参考价值。",
+  "abstract": "Google 与 Kaggle 联合推出为期 5 天的 AI Evaluation Intensive 强化课程并开放报名，聚焦 AI 模型评估方法与实践，适合希望系统掌握 AI 评估体系的开发者与数据科学家。",
+  "tags": [
+    "AI评估",
+    "课程",
+    "Google",
+    "Kaggle",
+    "模型质量"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "<name>Anant Nawalgaria</name><title>Group Product Manager, Founder of GenAI Intensive</title><department/><company/>",
+  "published_at": "2026-12-07T18:00:00+00:00",
+  "fetched_at": "2026-12-08T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
