@@ -1,0 +1,21 @@
+{
+  "id": "20261209-openai-blog-005",
+  "title": "Expanding AI access for California’s public servants",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+  "summary": "这是 OpenAI 官方发布的一篇企业合作公告，介绍面向加利福尼亚州政府雇员扩大 AI 使用权限的计划。符合条件的加州州级和地方机构可以以零月度平台费（按用户计）获得 ChatGPT Enterprise，并享受 50% 的使用费折扣，文中还说明了如何申请报价。该内容并非开源软件仓库，而是一则商业与政策类公告，核心价值在于展示 OpenAI 在公共部门（政府机构）推广企业级大模型服务的定价与准入策略。它适合关注 AI 政府采购、公共部门数字化转型、企业级 LLM 落地成本以及 OpenAI 商业化动向的政策制定者、政府 IT 负责人和企业决策者参考。由于内容为公告性质，技术细节有限，与 AI/LLM 主题相关但信息完整度一般。",
+  "abstract": "OpenAI 宣布为符合条件的加州州与地方机构提供 ChatGPT Enterprise，免收每用户月度平台费，使用费五折，并开放报价申请。",
+  "tags": [
+    "ChatGPT Enterprise",
+    "公共部门",
+    "OpenAI",
+    "企业定价",
+    "政府数字化"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-12-04T16:00:00+00:00",
+  "fetched_at": "2026-12-09T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

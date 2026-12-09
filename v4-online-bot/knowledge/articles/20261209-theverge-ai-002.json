@@ -1,0 +1,22 @@
+{
+  "id": "20261209-theverge-ai-002",
+  "title": "Canva’s new AI agent can design across its entire platform",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "summary": "该内容来自 The Verge 的科技报道，介绍 Canva 推出的全新 AI 智能体 Cora。Cora 深度集成于 Canva 平台，能够理解其各类格式与工具，从而更高效地生成演示文稿、文档、表格、网站、社交媒体帖子和视频等多种设计内容。与通用聊天机器人不同，Cora 直接调用 Canva 的创意套件完成实际设计任务，用户可通过自然语言指令驱动整个创作流程。这标志着设计工具从辅助编辑向自主智能体演进，降低了专业设计门槛，适合设计师、市场运营、内容创作者及企业团队快速产出多形态视觉内容。报道属于产品新闻，技术细节有限，但与 AI Agent 主题高度相关。",
+  "abstract": "Canva 推出 AI 智能体 Cora，深度集成平台工具，可自动生成演示、文档、网站、视频等多种设计内容，推动设计工具向自主智能体演进。",
+  "tags": [
+    "AI Agent",
+    "设计工具",
+    "Canva",
+    "内容生成",
+    "多模态"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Emma Roth",
+  "published_at": "2026-12-08T13:00:00-05:00",
+  "fetched_at": "2026-12-09T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

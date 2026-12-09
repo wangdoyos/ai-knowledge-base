@@ -6331,7 +6331,125 @@
       "abstract": "Google 与 Kaggle 联合推出为期 5 天的 AI Evaluation Intensive 强化课程并开放报名，聚焦 AI 模型评估方法与实践，适合希望系统掌握 AI 评估体系的开发者与数据科学家。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261209-openai-blog-001",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "category": "agent",
+      "tags": [
+        "漏洞响应",
+        "Codex",
+        "安全运营",
+        "AI 编程助手",
+        "风险评估"
+      ],
+      "abstract": "OpenAI 官方博客，介绍如何用 Codex 协调关键漏洞响应：快速评估跨产品风险，并在补丁发布前测试防御措施，展示 AI 辅助安全运营的实践。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261209-theverge-ai-002",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "设计工具",
+        "Canva",
+        "内容生成",
+        "多模态"
+      ],
+      "abstract": "Canva 推出 AI 智能体 Cora，深度集成平台工具，可自动生成演示、文档、网站、视频等多种设计内容，推动设计工具向自主智能体演进。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261209-theverge-ai-003",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "category": "llm",
+      "tags": [
+        "版权诉讼",
+        "AI训练数据",
+        "Grok",
+        "新闻版权",
+        "法律纠纷"
+      ],
+      "abstract": "《纽约时报》起诉SpaceX，指控其未经授权使用新闻文章训练AI聊天机器人Grok，侵犯版权。",
+      "quality_score": 3.6,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261209-openai-blog-004",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "category": "llm",
+      "tags": [
+        "AI搜索",
+        "Codex",
+        "企业案例",
+        "代码智能体",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 客户案例：Perplexity 用户借助 GPT-6 Astra/Sol 完成复杂任务，工程团队则用 Codex 与 Daybreak 开发并保障 AI 搜索产品。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261209-openai-blog-005",
+      "title": "Expanding AI access for California’s public servants",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "category": "llm",
+      "tags": [
+        "ChatGPT Enterprise",
+        "公共部门",
+        "OpenAI",
+        "企业定价",
+        "政府数字化"
+      ],
+      "abstract": "OpenAI 宣布为符合条件的加州州与地方机构提供 ChatGPT Enterprise，免收每用户月度平台费，使用费五折，并开放报价申请。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261209-theverge-ai-006",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "category": "other",
+      "tags": [
+        "AI安全",
+        "使用政策",
+        "密码学",
+        "网络安全",
+        "Anthropic"
+      ],
+      "abstract": "Anthropic 更新 Claude 使用政策，禁止其协助开发或改进密码学破解方法，以应对 AI 模型发现加密弱点的双用途风险。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261209-theverge-ai-007",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "category": "other",
+      "tags": [
+        "图像生成",
+        "Google Gemini",
+        "AI 设计工具",
+        "产品发布"
+      ],
+      "abstract": "The Verge 报道 Google 发布 Nano Banana 3 图像模型，并在 Gemini 应用中带来自定义风格与轻量编辑能力，让普通用户也能完成以往需专业软件处理的图像调整。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-08 08:03:29"
+  "updated_at": "2026-12-09 08:03:21"
 }

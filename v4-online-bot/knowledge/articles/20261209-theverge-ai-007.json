@@ -1,0 +1,21 @@
+{
+  "id": "20261209-theverge-ai-007",
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "summary": "该内容来自 The Verge 的科技报道，介绍 Google 发布的 Nano Banana 3 图像生成模型，以及 Gemini 应用中同步升级的图像生成体验。核心变化包括：用户可以创建并复用“自定义风格”（custom style），让生成图像匹配个人或品牌的视觉调性；同时提供更细粒度的编辑能力，可完成过去需要在 Photoshop、Canva 等专业编辑器中才能实现的简单调整。文章属于产品发布类新闻，面向关注 AI 图像生成、Gemini 生态、创意设计工具与 Google AI 产品动态的读者，帮助其快速了解新模型的能力边界与使用入口。内容以英文撰写，篇幅较短，偏资讯而非技术文档，未涉及模型架构、训练细节或基准评测，因此对 AI/LLM/Agent 主题的相关性中等，信息完整度一般。",
+  "abstract": "The Verge 报道 Google 发布 Nano Banana 3 图像模型，并在 Gemini 应用中带来自定义风格与轻量编辑能力，让普通用户也能完成以往需专业软件处理的图像调整。",
+  "tags": [
+    "图像生成",
+    "Google Gemini",
+    "AI 设计工具",
+    "产品发布"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Jay Peters",
+  "published_at": "2026-12-08T12:00:00-05:00",
+  "fetched_at": "2026-12-09T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261209-theverge-ai-003",
+  "title": "New York Times sues SpaceX over Grok copyright infringement",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+  "summary": "该内容是一篇新闻报道，而非开源仓库。报道指出《纽约时报》在旧金山联邦法院起诉埃隆·马斯克的SpaceX公司，指控其未经授权使用《纽约时报》的新闻文章来训练和运行AI聊天机器人Grok，构成版权侵权。诉讼称SpaceX将Grok宣传为新闻来源，且该聊天机器人会复述或紧密改写《纽约时报》的内容。此案是新闻机构与AI公司之间关于版权内容用于AI训练的系列法律纠纷之一，反映了生成式AI时代内容版权保护与技术创新之间的紧张关系。适合关注AI版权、法律合规及新闻行业动态的读者了解。",
+  "abstract": "《纽约时报》起诉SpaceX，指控其未经授权使用新闻文章训练AI聊天机器人Grok，侵犯版权。",
+  "tags": [
+    "版权诉讼",
+    "AI训练数据",
+    "Grok",
+    "新闻版权",
+    "法律纠纷"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "Robert Hart",
+  "published_at": "2026-12-08T06:35:34-05:00",
+  "fetched_at": "2026-12-09T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.6
+}

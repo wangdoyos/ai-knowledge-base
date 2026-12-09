@@ -1,0 +1,21 @@
+{
+  "id": "20261209-openai-blog-001",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+  "summary": "这是 OpenAI 官方发布的一篇公司博客，介绍 OpenAI 如何利用其代码智能体 Codex 来协调关键软件漏洞的响应流程。文章的核心在于展示 AI 在安全运营中的实际应用：当发现严重漏洞时，团队借助 Codex 快速评估漏洞对多个软件产品的影响范围、分析风险等级，并在官方补丁尚未发布之前，通过 AI 辅助生成和测试防御措施与缓解方案。这解决的是传统漏洞响应中人工排查耗时长、跨产品风险评估困难、补丁空窗期缺乏有效防护的问题。核心特性包括：用 AI 加速漏洞影响面分析、自动化风险研判、以及在补丁可用前进行防御验证。该内容适合安全工程师、DevSecOps 团队、平台工程负责人以及对 AI 辅助安全运营感兴趣的开发者阅读，可作为将 LLM/Agent 引入安全响应工作流的参考案例。",
+  "abstract": "OpenAI 官方博客，介绍如何用 Codex 协调关键漏洞响应：快速评估跨产品风险，并在补丁发布前测试防御措施，展示 AI 辅助安全运营的实践。",
+  "tags": [
+    "漏洞响应",
+    "Codex",
+    "安全运营",
+    "AI 编程助手",
+    "风险评估"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-08T18:00:00+00:00",
+  "fetched_at": "2026-12-09T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

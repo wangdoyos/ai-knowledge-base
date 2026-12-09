@@ -94,6 +94,7 @@
     "https://openai.com/business/customer-stories/leave-a-nest",
     "https://openai.com/business/customer-stories/momentic",
     "https://openai.com/business/customer-stories/netomi-2026",
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "https://openai.com/business/customer-stories/pillsbury",
     "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -129,6 +130,7 @@
     "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
     "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
     "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
+    "https://openai.com/index/expanding-ai-access-california-government",
     "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
     "https://openai.com/index/expanding-our-salesforce-partnership",
     "https://openai.com/index/fyxer",
@@ -223,6 +225,7 @@
     "https://openai.com/index/updated-model-spec",
     "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
     "https://openai.com/index/v7",
+    "https://openai.com/index/vulnerability-response-with-ai",
     "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
     "https://p0ly.com/ml_strummer.html",
     "https://projectzero.google/2026/10/fuzzing-v-AI.html",
@@ -283,6 +286,8 @@
     "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
     "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
     "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
     "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
     "https://www.theverge.com/ai-artificial-intelligence/980869/anthropic-claude-watermarks-synthid-text-system",
     "https://www.theverge.com/ai-artificial-intelligence/981283/mozilla-firefox-smart-window-ai-features",
@@ -346,6 +351,8 @@
     "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
     "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
     "https://www.theverge.com/tech/981269/google-home-gemini-pet-memory-nest-camera-review",
     "https://www.theverge.com/tech/982270/meta-ai-mac-app",
     "https://www.theverge.com/tech/982628/slack-code-vibe-coding-channels-launch",
@@ -367,5 +374,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-08 08:03:30"
+  "updated_at": "2026-12-09 08:03:21"
 }

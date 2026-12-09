@@ -1,0 +1,22 @@
+{
+  "id": "20261209-theverge-ai-006",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "summary": "这是一篇来自 The Verge 的科技新闻报道，而非开源代码仓库。报道指出，Anthropic 更新了 Claude 的使用政策，禁止用户利用 Claude 开发新的或改进的密码学破解方法。背景是近期其 AI 模型在密码学研究中发现了某些弱点，促使公司出于安全考虑加入防护措施。该政策旨在防止 Claude 被用于研究攻破加密体系（互联网安全的基础），同时可能保留合法的防御性安全研究空间。文章讨论了 AI 能力提升带来的双用途风险，以及模型厂商如何在开放研究与安全管控之间取得平衡。适合关注 AI 安全治理、模型使用政策、网络安全与加密技术的开发者、安全研究员和政策制定者阅读。",
+  "abstract": "Anthropic 更新 Claude 使用政策，禁止其协助开发或改进密码学破解方法，以应对 AI 模型发现加密弱点的双用途风险。",
+  "tags": [
+    "AI安全",
+    "使用政策",
+    "密码学",
+    "网络安全",
+    "Anthropic"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Emma Roth",
+  "published_at": "2026-12-08T16:31:00-05:00",
+  "fetched_at": "2026-12-09T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
