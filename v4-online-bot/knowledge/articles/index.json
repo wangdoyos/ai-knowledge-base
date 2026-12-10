@@ -6449,7 +6449,160 @@
       "abstract": "The Verge 报道 Google 发布 Nano Banana 3 图像模型，并在 Gemini 应用中带来自定义风格与轻量编辑能力，让普通用户也能完成以往需专业软件处理的图像调整。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261210-theverge-ai-001",
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "category": "agent",
+      "tags": [
+        "Gemini",
+        "AI Agent",
+        "Google Workspace",
+        "办公自动化",
+        "Slack"
+      ],
+      "abstract": "Google 全球推出面向工作的 Gemini AI Agent，可在 Workspace 和 Slack 等连接服务中自动执行任务，并支持创建个人或团队专用的 Minis Agent。",
+      "quality_score": 4.3,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261210-theverge-ai-002",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "category": "llm",
+      "tags": [
+        "AI安全",
+        "内容审核",
+        "ChatGPT",
+        "风险干预",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 为 ChatGPT 新增安全干预措施，针对涉及暴力风险的对话进行警告、终止或暂停账户，测试中风险消息减少 43%。",
+      "quality_score": 4.0,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261210-openai-blog-003",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "category": "llm",
+      "tags": [
+        "AI 安全",
+        "ChatGPT",
+        "暴力预防",
+        "内容审核",
+        "风险干预"
+      ],
+      "abstract": "OpenAI 与 Moonshot 合作，在 ChatGPT 中引入对话内警告和临时账户暂停等更早的干预机制，以预防暴力相关伤害，展示了 AI 安全从被动响应转向主动预防的产品实践。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261210-google-ai-blog-004",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "category": "agent",
+      "tags": [
+        "Google AI Ultra",
+        "Gemini 4",
+        "编码代理",
+        "订阅集成",
+        "开发者工具"
+      ],
+      "abstract": "Google 官方博客介绍 AI Ultra 订阅计划可在 Amp、Vercel fx、OpenCode 等七款第三方编码代理中直接使用 Gemini 4，打通订阅权益与编码工具生态。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261210-openai-blog-005",
+      "title": "How much water and electricity does AI use?",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "category": "llm",
+      "tags": [
+        "AI 能耗",
+        "碳排放",
+        "环境影响",
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 官方研究博客，估算 ChatGPT 与 Codex 单次查询的能耗、用水与碳排放，并公开方法论与局限，为 AI 环境成本讨论提供一手数据。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261210-google-ai-blog-006",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "category": "agent",
+      "tags": [
+        "AI 政策助手",
+        "公共政策",
+        "共同设计",
+        "Google Research",
+        "AI 治理"
+      ],
+      "abstract": "Google 与南非合作共同设计 Policy Compass，一款帮助政策制定者在政策出台前测试草案的 AI 研究助手，体现 AI 在公共政策领域的本地化落地。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261210-openai-blog-007",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "汽车设计",
+        "仿真优化",
+        "OpenAI",
+        "工程应用"
+      ],
+      "abstract": "OpenAI 案例博客：马自达用 AI 智能体结合仿真做汽车碰撞件与空气动力学设计探索，展示智能体在工程研发中的落地思路。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261210-google-ai-blog-008",
+      "title": "The latest AI news we announced in November 2026",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "category": "llm",
+      "tags": [
+        "Google",
+        "AI资讯",
+        "Gemini",
+        "行业动态",
+        "产品更新"
+      ],
+      "abstract": "Google 官方发布的 2026 年 11 月 AI 动态汇总，集中呈现 Gemini 模型升级、产品 AI 集成与开发者平台更新，是追踪 Google AI 生态进展的月度资讯入口。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261210-google-ai-blog-009",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "category": "llm",
+      "tags": [
+        "数据隐私",
+        "AI训练",
+        "用户授权",
+        "Google搜索",
+        "模型治理"
+      ],
+      "abstract": "Google 推出新的模型训练控制设置，用户可选择退出 AI 训练，同时保留搜索、地图和购物历史记录，实现数据留存与训练授权的解耦。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-09 08:03:21"
+  "updated_at": "2026-12-10 08:03:14"
 }

@@ -1,0 +1,22 @@
+{
+  "id": "20261210-theverge-ai-001",
+  "title": "Google is rolling out its Gemini AI agent for work",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+  "summary": "该内容来自 The Verge 的科技报道，介绍 Google 正在全球范围推出面向工作场景的 Gemini AI Agent。该 Agent 可在 Google Workspace 系列产品以及 Slack 等已连接服务中自动执行任务，运行于云端，因此用户无需保持本地设备在线即可持续处理工作。Google 同时宣布用户能够创建名为 Minis 的专用 AI Agent，供个人或团队使用，用于定制化、重复性的工作流程。该项目解决的核心问题是把 AI 从对话助手升级为可跨应用执行任务的自动化工作代理，减少在多个办公工具之间切换和手动操作的成本。核心特性包括：跨 Workspace 与第三方服务（如 Slack）的任务执行能力、云端常驻运行、以及可自定义的 Minis 专用 Agent。适合企业团队、知识工作者、希望用 AI 自动化日常办公流程的个人用户，以及对 Google 生态内 Agent 能力感兴趣的开发者和 IT 管理者。",
+  "abstract": "Google 全球推出面向工作的 Gemini AI Agent，可在 Workspace 和 Slack 等连接服务中自动执行任务，并支持创建个人或团队专用的 Minis Agent。",
+  "tags": [
+    "Gemini",
+    "AI Agent",
+    "Google Workspace",
+    "办公自动化",
+    "Slack"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Jay Peters",
+  "published_at": "2026-12-09T09:30:00-05:00",
+  "fetched_at": "2026-12-10T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 4.3
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261210-google-ai-blog-004",
+  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "summary": "这是 Google 官方博客发布的一篇产品公告，介绍 Google AI Ultra 订阅计划如何与第三方编程智能体（coding agents）集成使用。文章说明用户可以在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等外部编码代理工具中，直接调用 Google AI Ultra 计划所包含的 Gemini 4 模型能力。其核心价值在于打通订阅权益与生态工具链：用户无需单独为每个代理工具配置 API 密钥或额外付费，即可在多种主流开源/商业编码代理中复用同一份 AI Ultra 订阅额度。文章面向已订阅 Google AI Ultra 的开发者、以及正在选型 AI 编程助手的工程团队，帮助他们了解哪些代理工具已获得官方支持、如何接入以及可用的模型版本。内容属于生态合作与使用指南性质，技术深度有限，但对关注 Gemini 编程生态和 AI 编码代理选型的读者具有较高的信息参考价值。",
+  "abstract": "Google 官方博客介绍 AI Ultra 订阅计划可在 Amp、Vercel fx、OpenCode 等七款第三方编码代理中直接使用 Gemini 4，打通订阅权益与编码工具生态。",
+  "tags": [
+    "Google AI Ultra",
+    "Gemini 4",
+    "编码代理",
+    "订阅集成",
+    "开发者工具"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "<name>Seth Odoom</name><title>Member of Technical Staff, Google DeepMind</title><department/><company/>",
+  "published_at": "2026-12-09T22:30:00+00:00",
+  "fetched_at": "2026-12-10T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

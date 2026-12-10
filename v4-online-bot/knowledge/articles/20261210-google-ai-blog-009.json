@@ -1,0 +1,21 @@
+{
+  "id": "20261210-google-ai-blog-009",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "summary": "这是 Google 官方博客发布的一篇产品公告，介绍 Google 为搜索服务历史记录推出的新模型训练控制设置。该功能允许用户选择退出（opt out）Google 使用其搜索、地图和购物历史数据来训练 AI 模型，同时仍可保留这些历史记录以享受个性化服务。核心价值在于将「数据留存」与「AI 训练授权」解耦，让用户在不牺牲搜索、地图、购物等产品便利性的前提下，自主决定个人数据是否用于模型训练。文章说明了设置入口、适用范围和更新方式，属于面向普通用户的数据隐私与 AI 治理说明。适合关注数据隐私、AI 训练数据合规、Google 产品使用习惯的用户，以及研究大模型数据来源与用户授权机制的产品和合规从业者阅读。",
+  "abstract": "Google 推出新的模型训练控制设置，用户可选择退出 AI 训练，同时保留搜索、地图和购物历史记录，实现数据留存与训练授权的解耦。",
+  "tags": [
+    "数据隐私",
+    "AI训练",
+    "用户授权",
+    "Google搜索",
+    "模型治理"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-11-30T15:00:00+00:00",
+  "fetched_at": "2026-12-10T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

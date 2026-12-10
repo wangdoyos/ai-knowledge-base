@@ -1,0 +1,21 @@
+{
+  "id": "20261210-openai-blog-007",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "summary": "这是 OpenAI 官方发布的一篇企业案例博客，介绍马自达（Mazda）与 OpenAI 合作，利用 AI 智能体（AI agents）辅助汽车设计。文章的核心在于展示如何将 AI 智能体与仿真工具结合，用于碰撞安全部件的测试、空气动力学优化，并为未来研究提供方向。该项目（文中提及 Astra）并非开源软件，而是一个探索性应用案例，重点说明 AI 在工程仿真流程中的角色：智能体可以理解设计目标、调用仿真环境、分析结果并迭代方案，从而减少人工试错成本。文章适合汽车工程、CAE 仿真、AI Agent 应用方向的技术人员与产品决策者阅读，帮助他们理解大模型智能体在传统制造业研发中的落地方式与边界。由于是博客性质，内容偏概念与流程介绍，缺少具体技术实现细节和可复现代码。",
+  "abstract": "OpenAI 案例博客：马自达用 AI 智能体结合仿真做汽车碰撞件与空气动力学设计探索，展示智能体在工程研发中的落地思路。",
+  "tags": [
+    "AI Agent",
+    "汽车设计",
+    "仿真优化",
+    "OpenAI",
+    "工程应用"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-09T16:00:00+00:00",
+  "fetched_at": "2026-12-10T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

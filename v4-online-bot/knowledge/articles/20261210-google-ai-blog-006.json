@@ -1,0 +1,21 @@
+{
+  "id": "20261210-google-ai-blog-006",
+  "title": "We’re co-designing an AI research assistant for policymakers.",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "summary": "该内容来自 Google 官方博客，介绍 Google 正在与南非合作共同设计一款名为 Policy Compass 的 AI 研究助手，面向政策制定者。项目旨在帮助政策制定者在正式出台前对政策草案进行测试与评估，借助 AI 能力提升政策研究的效率与质量。核心特性包括：以政策研究场景为切入点，强调与当地利益相关方共同设计（co-design），而非直接交付成品；聚焦南非这一具体区域的政策需求，体现本地化适配；通过 AI 辅助政策草案的模拟与检验，降低政策试错成本。该内容属于产品/项目介绍类博客，信息以理念与合作为主，未披露具体技术架构或模型细节。适合政策研究者、政府数字化部门、关注 AI 公共治理与 AI for Social Good 的从业者阅读，也可为构建垂直领域 AI 助手（尤其是政策、法律、研究类 RAG/Agent 应用）的团队提供场景参考。",
+  "abstract": "Google 与南非合作共同设计 Policy Compass，一款帮助政策制定者在政策出台前测试草案的 AI 研究助手，体现 AI 在公共政策领域的本地化落地。",
+  "tags": [
+    "AI 政策助手",
+    "公共政策",
+    "共同设计",
+    "Google Research",
+    "AI 治理"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-09T17:00:00+00:00",
+  "fetched_at": "2026-12-10T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}
