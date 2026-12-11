@@ -6602,7 +6602,75 @@
       "abstract": "Google 推出新的模型训练控制设置，用户可选择退出 AI 训练，同时保留搜索、地图和购物历史记录，实现数据留存与训练授权的解耦。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261211-openai-blog-001",
+      "title": "Reconstructing molecular structures with AI",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "category": "other",
+      "tags": [
+        "冷冻电镜",
+        "结构生物学",
+        "基准测试",
+        "AI for Science",
+        "GPT"
+      ],
+      "abstract": "OpenAI 与 Ligo Biosciences 推出 CryoAnalysisBench，评估 AI 在 100 个冷冻电镜任务上的表现，GPT-6.2 Astra 在部分简单结构上达到专家水平。",
+      "quality_score": 4.0,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261211-google-ai-blog-002",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "category": "tool",
+      "tags": [
+        "无代码开发",
+        "AI 游戏生成",
+        "Google",
+        "多语言支持",
+        "浏览器游戏"
+      ],
+      "abstract": "Google Playground 无代码 AI 游戏创作平台扩展至 30 多个国家和 40 多种语言，用户可用自然语言在浏览器中构建并分享小游戏。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261211-theverge-ai-003",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "category": "other",
+      "tags": [
+        "AI治理",
+        "公司结构",
+        "Anthropic",
+        "播客",
+        "科技伦理"
+      ],
+      "abstract": "访谈揭秘 Anthropic 独特的公司治理结构：长期利益信托可任免多数董事，创始人持有一股特殊股票，旨在确保 AI 安全使命优先于商业利益。",
+      "quality_score": 3.4,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261211-google-ai-blog-004",
+      "title": "New updates to SynthID Detector",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "category": "other",
+      "tags": [
+        "AI 内容检测",
+        "SynthID",
+        "C2PA",
+        "内容溯源",
+        "Google"
+      ],
+      "abstract": "Google 更新 SynthID Detector，新增对 C2PA 内容凭证的校验，并推出 Verify AI API，让开发者可集成 AI 生成内容检测能力。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-10 08:03:14"
+  "updated_at": "2026-12-11 08:03:07"
 }

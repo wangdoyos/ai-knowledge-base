@@ -23,6 +23,8 @@
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week/",
     "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/",
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
     "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -202,6 +204,7 @@
     "https://openai.com/index/proaction",
     "https://openai.com/index/put-data-to-work",
     "https://openai.com/index/qodo-codex-plugin",
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "https://openai.com/index/reimagining-advertising-with-ai",
     "https://openai.com/index/replit",
     "https://openai.com/index/research-acceleration-jagged-frontier",
@@ -341,6 +344,7 @@
     "https://www.theverge.com/news/1010365/shopify-opens-its-catalog-up-to-more-ai-agents",
     "https://www.theverge.com/news/994566/microsoft-humanist-ai-code-of-conduct",
     "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
     "https://www.theverge.com/podcast/982434/ai-math-openai-astra-existential-crisis",
     "https://www.theverge.com/policy/990267/microsoft-openai-new-york-times-authors-lawsuit",
     "https://www.theverge.com/policy/997516/california-governor-newsom-ai-kill-switch",
@@ -383,5 +387,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-10 08:03:14"
+  "updated_at": "2026-12-11 08:03:08"
 }

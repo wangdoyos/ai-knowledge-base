@@ -1,0 +1,21 @@
+{
+  "id": "20261211-openai-blog-001",
+  "title": "Reconstructing molecular structures with AI",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "summary": "OpenAI 与 Ligo Biosciences 合作构建了 CryoAnalysisBench，这是一个用于评估 AI 在冷冻电镜（cryo-EM）分子结构解析任务上表现的基准测试，包含 100 个任务。他们使用 GPT-6.2 Astra 模型进行测试，结果显示该模型在部分较简单的分子结构解析任务上能够达到专家水平。该项目旨在探索 AI 在结构生物学中的应用潜力，特别是自动化处理冷冻电镜数据，从而加速药物发现和基础生物学研究。核心特性包括标准化的评估流程、多样化的任务集以及公开的基准结果。适合结构生物学家、计算生物学家以及 AI 在科学发现领域的研究者使用，以了解当前 AI 的能力边界并推动相关工具的开发。",
+  "abstract": "OpenAI 与 Ligo Biosciences 推出 CryoAnalysisBench，评估 AI 在 100 个冷冻电镜任务上的表现，GPT-6.2 Astra 在部分简单结构上达到专家水平。",
+  "tags": [
+    "冷冻电镜",
+    "结构生物学",
+    "基准测试",
+    "AI for Science",
+    "GPT"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-10T08:00:00+00:00",
+  "fetched_at": "2026-12-11T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 4.0
+}

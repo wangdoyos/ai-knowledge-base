@@ -1,0 +1,21 @@
+{
+  "id": "20261211-google-ai-blog-004",
+  "title": "New updates to SynthID Detector",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "summary": "这是 Google 官方博客发布的一篇产品更新公告，介绍 SynthID Detector 的最新能力升级。SynthID 是 Google DeepMind 推出的 AI 生成内容水印与检测技术，可为图像、音频、文本等内容嵌入不可见水印，用于判断内容是否由 AI 生成。本次更新主要有两点：一是 SynthID Detector 现在支持校验 C2PA Content Credentials（内容凭证），从而将水印检测与行业内容溯源标准打通，提升跨平台内容来源验证能力；二是推出 Verify AI API，让开发者可以将 AI 内容检测能力集成到自己的应用与工作流中。该更新面向内容平台、媒体机构、开发者以及需要甄别 AI 生成内容的普通用户，有助于应对深度伪造与虚假信息问题。需要注意，该链接为博客公告，本身不包含开源代码，属于 AI 内容溯源与安全领域的产品动态。",
+  "abstract": "Google 更新 SynthID Detector，新增对 C2PA 内容凭证的校验，并推出 Verify AI API，让开发者可集成 AI 生成内容检测能力。",
+  "tags": [
+    "AI 内容检测",
+    "SynthID",
+    "C2PA",
+    "内容溯源",
+    "Google"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-10T17:00:00+00:00",
+  "fetched_at": "2026-12-11T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

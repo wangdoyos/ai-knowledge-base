@@ -1,0 +1,21 @@
+{
+  "id": "20261211-google-ai-blog-002",
+  "title": "Playground is expanding to more countries and languages around the world.",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "summary": "这是 Google 官方博客的一篇公告，介绍 Google Playground（AI 驱动的无代码游戏创作平台）扩展至 30 多个新国家和 40 多种语言。Playground 允许用户无需编写代码，通过自然语言描述和 AI 生成能力在浏览器中构建、分享小游戏，降低游戏创作门槛。此次更新重点在于全球化覆盖与多语言支持，让更多地区的创作者能用母语参与创作与分享。该内容属于产品发布公告，技术细节有限，主要面向对 AI 辅助创作、无代码开发、游戏原型设计感兴趣的用户与教育场景。与 LLM/Agent 主题相关性中等，信息完整度一般，价值评分中等偏上。",
+  "abstract": "Google Playground 无代码 AI 游戏创作平台扩展至 30 多个国家和 40 多种语言，用户可用自然语言在浏览器中构建并分享小游戏。",
+  "tags": [
+    "无代码开发",
+    "AI 游戏生成",
+    "Google",
+    "多语言支持",
+    "浏览器游戏"
+  ],
+  "category": "tool",
+  "language": "en",
+  "published_at": "2026-12-10T17:00:00+00:00",
+  "fetched_at": "2026-12-11T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

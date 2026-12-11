@@ -1,0 +1,22 @@
+{
+  "id": "20261211-theverge-ai-003",
+  "title": "Meet the man who designed Anthropic’s wild corporate structure",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+  "summary": "本文是 The Verge 播客对哈佛法学院教授 Noah Feldman 的访谈，他参与设计了 Anthropic 极为特殊的公司治理结构。该结构包含长期利益信托（LTBT），有权任免多数董事会成员；七位创始人通过 LLC 持有一股特殊股票；以及一个失效保护机制。访谈探讨了这种设计如何平衡公司使命与商业利益，确保 AI 安全发展，并讨论了 IPO 控制权等话题。适合对 AI 治理、公司结构创新和科技伦理感兴趣的读者。",
+  "abstract": "访谈揭秘 Anthropic 独特的公司治理结构：长期利益信托可任免多数董事，创始人持有一股特殊股票，旨在确保 AI 安全使命优先于商业利益。",
+  "tags": [
+    "AI治理",
+    "公司结构",
+    "Anthropic",
+    "播客",
+    "科技伦理"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Nilay Patel",
+  "published_at": "2026-12-10T10:00:00-05:00",
+  "fetched_at": "2026-12-11T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.4
+}
