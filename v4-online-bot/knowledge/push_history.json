@@ -99,6 +99,7 @@
     "https://openai.com/business/customer-stories/intuit",
     "https://openai.com/business/customer-stories/leave-a-nest",
     "https://openai.com/business/customer-stories/momentic",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://openai.com/business/customer-stories/netomi-2026",
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "https://openai.com/business/customer-stories/pillsbury",
@@ -167,6 +168,7 @@
     "https://openai.com/index/introducing-dots",
     "https://openai.com/index/introducing-gpt-6-1-sol",
     "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://openai.com/index/introducing-gpt-6-cyber",
     "https://openai.com/index/introducing-gpt-6-sol-and-luna",
     "https://openai.com/index/introducing-medchembench",
@@ -299,6 +301,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
     "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
     "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
     "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
     "https://www.theverge.com/ai-artificial-intelligence/980869/anthropic-claude-watermarks-synthid-text-system",
     "https://www.theverge.com/ai-artificial-intelligence/981283/mozilla-firefox-smart-window-ai-features",
@@ -342,6 +345,7 @@
     "https://www.theverge.com/entertainment/985866/h4rris-nihil-young-edm-suno-ai",
     "https://www.theverge.com/news/1009465/microsoft-maia-300-chip-improvements-rollout",
     "https://www.theverge.com/news/1010365/shopify-opens-its-catalog-up-to-more-ai-agents",
+    "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
     "https://www.theverge.com/news/994566/microsoft-humanist-ai-code-of-conduct",
     "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
     "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
@@ -387,5 +391,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-11 08:03:08"
+  "updated_at": "2026-12-12 08:03:19"
 }

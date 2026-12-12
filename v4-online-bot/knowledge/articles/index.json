@@ -6670,7 +6670,75 @@
       "abstract": "Google 更新 SynthID Detector，新增对 C2PA 内容凭证的校验，并推出 Verify AI API，让开发者可集成 AI 生成内容检测能力。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261212-openai-blog-001",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": "llm",
+      "tags": [
+        "AI 安全审计",
+        "漏洞挖掘",
+        "Firefox",
+        "GPT-6 Cyber",
+        "代码安全"
+      ],
+      "abstract": "OpenAI 客户案例：Mozilla 用 GPT-6 Cyber 在三周内发现 146 个 Firefox 漏洞，由工程师复核修复，展示了 LLM 辅助大规模代码安全审计的实战价值。",
+      "quality_score": 4.3,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261212-openai-blog-002",
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "category": "llm",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "旗舰模型",
+        "模型发布",
+        "官方博客"
+      ],
+      "abstract": "OpenAI 发布新一代旗舰模型 GPT‑6.3 Astra，面向最困难的任务场景，是官方模型能力升级的重要信号。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261212-theverge-ai-003",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "category": "other",
+      "tags": [
+        "AI水印",
+        "内容溯源",
+        "C2PA",
+        "媒体鉴伪",
+        "Google"
+      ],
+      "abstract": "Google SynthID Detector 新增 C2PA 内容凭证检测，可识别更多 AI 生成或编辑的图片视频并追溯制作方式，扩大 AI 内容鉴伪覆盖面。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261212-theverge-ai-004",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "category": "other",
+      "tags": [
+        "语音转写",
+        "Gemini",
+        "Google",
+        "AI 模型",
+        "产品发布"
+      ],
+      "abstract": "Google 推出 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款音频转写模型，集成于 Gemini 应用，主打更高准确率并支持最多 1000 个自定义术语。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-11 08:03:07"
+  "updated_at": "2026-12-12 08:03:19"
 }

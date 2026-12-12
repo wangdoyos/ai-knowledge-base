@@ -1,0 +1,22 @@
+{
+  "id": "20261212-theverge-ai-004",
+  "title": "Google’s new Gemini transcription models are built right into the app",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+  "summary": "该内容是一篇来自 The Verge 的新闻报道，介绍 Google 发布了两款新的音频转写 AI 模型：Gemini Transcribe Live 1 和 Gemini Transcribe 1，并直接集成到 Gemini 应用中。报道指出，这两款模型主打更高的转写准确率，并支持用户添加最多 1000 个自定义术语，以提升专业场景下的识别效果。Gemini Transcribe Live 1 侧重实时转写，Gemini Transcribe 1 则面向常规音频转写任务。该新闻属于产品发布类资讯，适合关注 AI 语音识别、Gemini 生态以及会议记录、字幕生成等应用场景的开发者和普通用户了解。内容本身不涉及开源代码或技术实现细节，信息完整度中等，主要价值在于传递 Google 在语音转写领域的最新动态。",
+  "abstract": "Google 推出 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款音频转写模型，集成于 Gemini 应用，主打更高准确率并支持最多 1000 个自定义术语。",
+  "tags": [
+    "语音转写",
+    "Gemini",
+    "Google",
+    "AI 模型",
+    "产品发布"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Jay Peters",
+  "published_at": "2026-12-10T14:29:32-05:00",
+  "fetched_at": "2026-12-12T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

@@ -1,0 +1,21 @@
+{
+  "id": "20261212-openai-blog-002",
+  "title": "Introducing GPT‑6.3 Astra",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "summary": "这是 OpenAI 官方发布的一篇公司博客，宣布推出新一代旗舰模型 GPT‑6.3 Astra，定位为处理最困难任务的主力模型。该页面属于产品发布公告，主要面向开发者、企业用户和 AI 从业者，介绍新模型的能力定位与适用场景。由于内容为官方博客摘要，正文细节（如上下文长度、推理能力、基准测试成绩、定价与 API 可用性等）需以原文为准。其核心价值在于传递 OpenAI 最新模型迭代方向，帮助用户判断是否将 Astra 接入自身工作流或产品。适合关注前沿大模型进展、需要评估模型选型的技术决策者阅读。",
+  "abstract": "OpenAI 发布新一代旗舰模型 GPT‑6.3 Astra，面向最困难的任务场景，是官方模型能力升级的重要信号。",
+  "tags": [
+    "OpenAI",
+    "GPT-6.3 Astra",
+    "旗舰模型",
+    "模型发布",
+    "官方博客"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-12-11T19:00:00+00:00",
+  "fetched_at": "2026-12-12T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}
