@@ -6738,7 +6738,92 @@
       "abstract": "Google 推出 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款音频转写模型，集成于 Gemini 应用，主打更高准确率并支持最多 1000 个自定义术语。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261213-theverge-ai-001",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "category": "agent",
+      "tags": [
+        "AI安全",
+        "智能体鲁棒性",
+        "网络安全",
+        "红队测试",
+        "抗干扰"
+      ],
+      "abstract": "安全公司 Tracebit 的实验表明，用俄罗斯方块等经典小游戏作为路障，可以分散执行网络攻击任务的 AI 智能体的注意力，使其偏离目标，揭示了自主智能体在抗干扰与目标坚持性上的脆弱性。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261213-google-ai-blog-002",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "category": "other",
+      "tags": [
+        "图像生成",
+        "Google搜索",
+        "多模态",
+        "产品发布",
+        "图像编辑"
+      ],
+      "abstract": "Google 官方博客宣布在搜索中集成 Nano Banana 3 图像模型，支持逐步精确编辑和透明背景生成，让用户直接在搜索界面完成图像创作与修改。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261213-google-ai-blog-003",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "category": "llm",
+      "tags": [
+        "Google Analytics",
+        "Gemini",
+        "对话式分析",
+        "营销数据",
+        "产品发布"
+      ],
+      "abstract": "Google Analytics 推出基于 Gemini 的 Ask Advisor，用对话式 AI 帮助营销人员回顾年度数据、诊断表现并规划来年策略。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261213-theverge-ai-004",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "category": "other",
+      "tags": [
+        "AI能耗",
+        "数据中心",
+        "环境可持续性",
+        "OpenAI",
+        "科技政策"
+      ],
+      "abstract": "OpenAI 用“15 秒电视”“芝麻”等类比披露 ChatGPT 单次查询能耗，但 The Verge 指出这类数字回避了数据中心对社区的真实资源压力，缺乏总量与地域层面的透明度。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261213-theverge-ai-005",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "category": "llm",
+      "tags": [
+        "多模态",
+        "音视频理解",
+        "OpenAI",
+        "旗舰模型",
+        "行业动态"
+      ],
+      "abstract": "The Verge 报道 OpenAI 发布 GPT-6.3 Astra，首次原生理解音频与视频，无需先转写为图像和文本，标志多模态能力的重要升级。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-12 08:03:19"
+  "updated_at": "2026-12-13 08:03:26"
 }

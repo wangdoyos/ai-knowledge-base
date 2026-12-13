@@ -42,10 +42,12 @@
     "https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/",
     "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
     "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
     "https://blog.google/products-and-platforms/products/workspace/google-pics/",
     "https://blog.google/products-and-platforms/products/workspace/sheets-canvas-for-google-sheets-spreadsheets/",
     "https://blog.google/products/ads-commerce/google-ads-analytics-ai-updates/",
+    "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "https://blog.janestreet.com/a-study-of-sequence-weighting-at-scale/",
     "https://cactuscompute.com/blog/whistle",
     "https://darioamodei.com/post/we-must-pace-the-frontier",
@@ -301,7 +303,9 @@
     "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
     "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
     "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
     "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
     "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
     "https://www.theverge.com/ai-artificial-intelligence/980869/anthropic-claude-watermarks-synthid-text-system",
     "https://www.theverge.com/ai-artificial-intelligence/981283/mozilla-firefox-smart-window-ai-features",
@@ -354,6 +358,7 @@
     "https://www.theverge.com/policy/997516/california-governor-newsom-ai-kill-switch",
     "https://www.theverge.com/policy/997573/virginia-governor-spanberger-data-center-ai-task-force",
     "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
     "https://www.theverge.com/tech/1002980/google-gemini-4-argon",
     "https://www.theverge.com/tech/1008254/instinct-agent-ai-hands-on-muse-dots",
     "https://www.theverge.com/tech/1012374/bluesky-ai-attie-small-social-games-apps",
@@ -391,5 +396,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-12 08:03:19"
+  "updated_at": "2026-12-13 08:03:26"
 }

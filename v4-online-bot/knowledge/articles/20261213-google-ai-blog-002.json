@@ -1,0 +1,21 @@
+{
+  "id": "20261213-google-ai-blog-002",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "summary": "这是 Google 官方博客发布的产品公告，介绍在 Google 搜索中集成 Nano Banana 3 图像模型，支持用户直接在搜索界面创建和编辑图像。核心特性包括精确的逐步编辑（step-by-step editing）和透明背景生成，旨在降低图像创作门槛，让普通用户无需专业设计工具即可完成图像生成与修改。该内容属于产品发布说明，主要面向 Google 搜索用户、内容创作者和设计爱好者，帮助其了解新功能的使用方式与能力边界。博客本身不包含开源代码或技术实现细节，与 AI/LLM/Agent 主题的关联主要体现在多模态图像生成模型的应用层面，信息完整度中等，适合作为行业动态参考。",
+  "abstract": "Google 官方博客宣布在搜索中集成 Nano Banana 3 图像模型，支持逐步精确编辑和透明背景生成，让用户直接在搜索界面完成图像创作与修改。",
+  "tags": [
+    "图像生成",
+    "Google搜索",
+    "多模态",
+    "产品发布",
+    "图像编辑"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-08T17:00:00+00:00",
+  "fetched_at": "2026-12-13T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

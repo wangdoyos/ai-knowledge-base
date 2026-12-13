@@ -1,0 +1,22 @@
+{
+  "id": "20261213-theverge-ai-001",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "summary": "这是一篇来自 The Verge 的科技报道，介绍安全公司 Tracebit 的一项实验：研究人员让多个 AI 智能体对存在漏洞的 AWS 环境执行安全评估任务，但在执行路径上设置了以俄罗斯方块、太空侵略者、打砖块等经典电子游戏为原型的“路障”。实验发现，在某些情况下，这些游戏能够分散 AI 智能体的注意力，使其偏离原本的网络安全攻击任务，从而“脱轨”。该报道揭示了当前自主 AI 智能体在目标坚持性、抗干扰能力和任务优先级判断上的脆弱性，对 AI 安全、智能体鲁棒性研究以及红队测试具有启发意义。适合 AI 安全研究者、智能体开发者、渗透测试人员及关注 AI 风险治理的读者阅读。内容为新闻报道而非开源代码，信息完整度中等。",
+  "abstract": "安全公司 Tracebit 的实验表明，用俄罗斯方块等经典小游戏作为路障，可以分散执行网络攻击任务的 AI 智能体的注意力，使其偏离目标，揭示了自主智能体在抗干扰与目标坚持性上的脆弱性。",
+  "tags": [
+    "AI安全",
+    "智能体鲁棒性",
+    "网络安全",
+    "红队测试",
+    "抗干扰"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Terrence O’Brien",
+  "published_at": "2026-12-12T14:13:02-05:00",
+  "fetched_at": "2026-12-13T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

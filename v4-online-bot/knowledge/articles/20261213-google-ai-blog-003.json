@@ -1,0 +1,21 @@
+{
+  "id": "20261213-google-ai-blog-003",
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "summary": "这是 Google 官方博客的一篇文章，介绍 Google Analytics 中新增的 Ask Advisor 功能。该功能基于 Gemini 大模型，允许用户以对话方式查询和分析网站/营销数据，例如回顾 2026 年的表现、诊断流量与转化异常，并为 2027 年规划提供依据。文章属于产品发布/功能说明类内容，核心价值在于展示 LLM 驱动的对话式分析如何降低数据分析门槛：用户无需编写复杂报表或查询语句，用自然语言提问即可获得洞察。适合数字营销人员、增长与运营团队、数据分析师以及使用 Google Analytics 的企业决策者阅读。内容偏产品介绍，技术深度有限，但与 LLM 应用场景高度相关。",
+  "abstract": "Google Analytics 推出基于 Gemini 的 Ask Advisor，用对话式 AI 帮助营销人员回顾年度数据、诊断表现并规划来年策略。",
+  "tags": [
+    "Google Analytics",
+    "Gemini",
+    "对话式分析",
+    "营销数据",
+    "产品发布"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-12-08T17:00:00+00:00",
+  "fetched_at": "2026-12-13T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
