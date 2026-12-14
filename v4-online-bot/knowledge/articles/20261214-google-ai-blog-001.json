@@ -1,0 +1,22 @@
+{
+  "id": "20261214-google-ai-blog-001",
+  "title": "Search Live adds new visual responses for your voice conversations.",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "summary": "这是 Google 官方博客发布的一篇产品公告，介绍 Google 搜索的 Search Live 功能新增了视觉响应能力，用于配合语音对话场景。Search Live 是 Google 搜索中基于 Gemini 的实时语音交互功能，用户可以通过语音提问，系统以对话方式实时回答。本次更新让 Search Live 在语音回答之外，还能返回图像、图表等视觉内容，使信息呈现更直观，更贴近真实对话体验。该功能依托 Gemini 模型的多模态能力，将语音理解与视觉生成/检索结合，属于 AI 助手与搜索融合的典型应用。文章面向普通消费者和关注 Google AI 产品动态的开发者、产品经理，内容以产品功能介绍和体验说明为主。该公告对理解多模态搜索产品形态的演进具有参考意义，但作为博客公告，信息深度有限。",
+  "abstract": "Google 宣布 Search Live 新增视觉响应能力，在语音对话中同步返回图像等视觉内容，让基于 Gemini 的实时搜索对话更直观。",
+  "tags": [
+    "Google Search",
+    "语音交互",
+    "多模态搜索",
+    "Gemini",
+    "实时语音交互"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "<name>Tejas Mehta</name><title>Product Manager</title><department>Search</department><company/>",
+  "published_at": "2026-12-10T17:00:00+00:00",
+  "fetched_at": "2026-12-14T08:00:03+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
