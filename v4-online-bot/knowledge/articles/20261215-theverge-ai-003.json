@@ -1,0 +1,22 @@
+{
+  "id": "20261215-theverge-ai-003",
+  "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "summary": "这是一篇来自 The Verge 的科技媒体报道，介绍 OpenAI 对 ChatGPT macOS 桌面应用的一次重大升级。报道称，OpenAI 将这一更快的交互界面命名为 Skydive，并宣称它能够控制用户的电脑，以“远快于人类”的速度完成任务。Skydive 基于 OpenAI 新发布的 GPT-6.1 Terra 模型运行，可以自动点击并操作各类应用程序，从而完成跨应用的任务流程。该报道属于新闻资讯而非开源代码仓库，核心价值在于传递 OpenAI 在“计算机使用（computer use）”方向上的产品进展：ChatGPT 从对话助手进一步演进为可自主操作桌面环境的智能体。适合关注 AI Agent、桌面自动化、人机交互以及 OpenAI 产品路线图的开发者、产品经理和技术观察者阅读。需要注意的是，报道内容为媒体转述，具体能力边界、安全机制与可用范围仍需以官方文档为准。",
+  "abstract": "The Verge 报道 OpenAI 为 ChatGPT macOS 应用推出名为 Skydive 的升级界面，基于 GPT-6.1 Terra 模型，可自动控制电脑并操作应用，宣称速度远超人类。",
+  "tags": [
+    "ChatGPT",
+    "computer use",
+    "桌面自动化",
+    "AI Agent",
+    "OpenAI"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Emma Roth",
+  "published_at": "2026-12-14T14:00:00-05:00",
+  "fetched_at": "2026-12-15T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

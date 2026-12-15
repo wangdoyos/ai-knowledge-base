@@ -94,6 +94,7 @@
     "https://noaifridays.com/",
     "https://openai.com/business/customer-stories/amplitude",
     "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "https://openai.com/business/customer-stories/godaddy",
     "https://openai.com/business/customer-stories/hebbia",
     "https://openai.com/business/customer-stories/holidays-extras-codex",
@@ -177,6 +178,7 @@
     "https://openai.com/index/introducing-medchembench",
     "https://openai.com/index/introducing-the-agents-api",
     "https://openai.com/index/invideo-builds-with-gpt-6-astra",
+    "https://openai.com/index/is-insurance-the-answer",
     "https://openai.com/index/itau-generative-ai",
     "https://openai.com/index/jalapeno-first-results",
     "https://openai.com/index/joint-statement-post-quantum-cryptography",
@@ -191,6 +193,7 @@
     "https://openai.com/index/managing-frontier-ai-risk",
     "https://openai.com/index/mazda-openai-automotive-design-astra",
     "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+    "https://openai.com/index/meet-skydive",
     "https://openai.com/index/model-misalignment-reporting-framework",
     "https://openai.com/index/new-policy-ideas-for-the-intelligence-age",
     "https://openai.com/index/nvidia/chatgpt-work",
@@ -205,6 +208,7 @@
     "https://openai.com/index/perplexity-improving-accuracy-with-astra",
     "https://openai.com/index/playco-game-prototyping-with-astra",
     "https://openai.com/index/polimill",
+    "https://openai.com/index/preserving-human-understanding",
     "https://openai.com/index/previewing-ultrafast",
     "https://openai.com/index/proaction",
     "https://openai.com/index/put-data-to-work",
@@ -307,6 +311,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
     "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
     "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
     "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
     "https://www.theverge.com/ai-artificial-intelligence/980869/anthropic-claude-watermarks-synthid-text-system",
     "https://www.theverge.com/ai-artificial-intelligence/981283/mozilla-firefox-smart-window-ai-features",
@@ -376,6 +381,7 @@
     "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
     "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
     "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
     "https://www.theverge.com/tech/981269/google-home-gemini-pet-memory-nest-camera-review",
     "https://www.theverge.com/tech/982270/meta-ai-mac-app",
     "https://www.theverge.com/tech/982628/slack-code-vibe-coding-channels-launch",
@@ -397,5 +403,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-14 08:03:01"
+  "updated_at": "2026-12-15 08:03:24"
 }

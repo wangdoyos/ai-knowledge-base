@@ -1,0 +1,22 @@
+{
+  "id": "20261215-theverge-ai-006",
+  "title": "Gemini AI is getting a Muse-like agentic makeover",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+  "summary": "这是一篇来自 The Verge 的科技报道，介绍 Google 正在对 Gemini 进行大规模改版，使其外观与交互方式更接近 Meta 的 Muse 等热门 AI Agent 产品。文章指出 Google 在这一方向上略显追赶：尽管其年初推出的 Gemini Spark 在能力上颇具亮点，但最初仅面向 Google AI Ultra 订阅计划开放，限制了普及。报道围绕 Gemini 的 Agent 化改造展开，涉及界面形态、任务执行方式以及产品定位的调整，并讨论了 Google 与 Meta 在 AI Agent 赛道上的竞争态势。该内容适合关注 AI 产品动态、Agent 交互设计以及大厂 AI 战略布局的读者，可作为了解 Gemini 产品演进方向的参考，但属于新闻报道而非技术文档，缺乏实现细节与可复现信息。",
+  "abstract": "The Verge 报道 Google 对 Gemini 进行 Agent 化改版，使其形态与交互更接近 Meta Muse 等 AI Agent 产品，反映大厂在 Agent 赛道的竞争与追赶。",
+  "tags": [
+    "Gemini",
+    "AI Agent",
+    "Google",
+    "产品动态",
+    "行业新闻"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Jay Peters",
+  "published_at": "2026-12-14T12:00:00-05:00",
+  "fetched_at": "2026-12-15T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

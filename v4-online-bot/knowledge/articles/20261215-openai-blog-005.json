@@ -1,0 +1,21 @@
+{
+  "id": "20261215-openai-blog-005",
+  "title": "Is insurance the answer?",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/is-insurance-the-answer",
+  "summary": "这是 OpenAI 官方博客的一篇文章，作者 Dean Ball 探讨保险机制能否成为管理前沿 AI 风险的一种制度工具。文章聚焦于研究实验室内部的前沿 AI 智能体（frontier AI agents）失控风险，提出由独立第三方评估机构对实验室的安全状况进行独立评估，保险公司据此为这类风险定价并承保。核心思路是把保险作为市场化的风险治理手段：通过精算定价形成经济激励，促使实验室投资于安全措施，同时借助独立评估缓解信息不对称。文章属于政策与治理层面的观点性讨论，而非技术实现或开源工具，适合关注 AI 安全治理、前沿模型风险管理、AI 政策与监管设计的读者，以及保险与风险管理从业者参考。",
+  "abstract": "OpenAI 博客文章探讨保险机制如何用于管理前沿 AI 智能体失控风险：由独立评估机构对研究实验室进行安全评估，保险公司据此定价承保，以市场化激励推动 AI 安全投入。",
+  "tags": [
+    "AI安全",
+    "AI治理",
+    "风险管理",
+    "保险",
+    "前沿模型"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-14T18:00:00+00:00",
+  "fetched_at": "2026-12-15T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

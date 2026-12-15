@@ -1,0 +1,21 @@
+{
+  "id": "20261215-openai-blog-004",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/preserving-human-understanding",
+  "summary": "这是 OpenAI 官方博客文章，阐述其在“超级智能时代”如何保持人类对 AI 研究的掌控。文章核心观点是：OpenAI 计划让 AI 研究始终处于人类指导之下，并明确表示不会追求完全递归式自我改进（full recursive self-improvement），即不让系统在无人监督下持续自我迭代升级。文章讨论了随着模型能力增强，人类理解与监督的重要性，以及如何通过研究流程、评估机制和治理安排来保留人类判断空间。它面向 AI 研究者、政策制定者、安全与治理从业者，以及对 AGI 发展路径感兴趣的公众，属于立场与治理声明类内容，而非技术实现或开源工具。",
+  "abstract": "OpenAI 官方声明：将确保 AI 研究始终由人类主导，并明确不追求完全递归式自我改进，以在超级智能时代保留人类理解与监督。",
+  "tags": [
+    "AI治理",
+    "超级智能",
+    "AI安全",
+    "人类监督",
+    "OpenAI"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-14T12:00:00+00:00",
+  "fetched_at": "2026-12-15T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

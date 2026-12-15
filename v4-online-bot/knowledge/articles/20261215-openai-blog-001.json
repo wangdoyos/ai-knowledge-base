@@ -1,0 +1,21 @@
+{
+  "id": "20261215-openai-blog-001",
+  "title": "Meet Skydive",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/meet-skydive",
+  "summary": "Skydive 是 OpenAI 推出的 Mac 端实时操作能力，让 ChatGPT 能够“看见”并操作你的 Mac 桌面。用户可以通过打字或语音下达指令，并在 ChatGPT 执行任务的过程中实时引导、纠正或接管。它解决的是 AI 助手只能停留在对话层面、无法直接操作本地应用与文件的问题，把 ChatGPT 从问答工具扩展为可执行桌面任务的代理。核心特性包括：实时屏幕感知、键鼠与应用操作、语音与文本双通道输入、执行过程中的交互式引导。适合希望用自然语言自动化 Mac 上重复性工作、跨应用操作或辅助完成复杂流程的个人用户与开发者。",
+  "abstract": "Skydive 让 ChatGPT 实时看见并操作你的 Mac，支持语音或文字指令，并可在执行过程中随时引导，把对话式 AI 变成可落地的桌面代理。",
+  "tags": [
+    "桌面代理",
+    "Mac 自动化",
+    "语音交互",
+    "Computer Use",
+    "OpenAI"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-14T18:00:00+00:00",
+  "fetched_at": "2026-12-15T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 4.3
+}

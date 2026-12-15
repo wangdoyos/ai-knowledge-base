@@ -1,0 +1,21 @@
+{
+  "id": "20261215-openai-blog-002",
+  "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "summary": "这是一篇 OpenAI 官方客户案例文章，讲述 CodeRabbit 设计师 Isabella Wang 如何借助 Codex 将设计想法直接转化为生产级代码。文章从她提交第一个 Pull Request 讲起，展示她如何用 Codex 完成从设计稿到可上线动画等功能的完整实现，从而打破设计与工程之间的壁垒。核心价值在于呈现 AI 编程助手在真实企业场景中的落地方式：非工程背景的设计师也能独立完成代码编写、调试与交付，缩短设计到生产的链路，减少跨团队沟通成本。文章适合产品设计师、前端工程师、技术负责人以及正在评估 AI 编码工具落地价值的企业团队阅读，可作为 AI 辅助开发提升研发效率与协作模式的参考案例。",
+  "abstract": "OpenAI 客户案例：CodeRabbit 设计师借助 Codex 从设计稿一路做到生产代码，展示 AI 编程助手如何让非工程角色独立交付功能、缩短设计到上线的链路。",
+  "tags": [
+    "Codex",
+    "AI 编程",
+    "设计到代码",
+    "研发效率",
+    "客户案例"
+  ],
+  "category": "tool",
+  "language": "en",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "fetched_at": "2026-12-15T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

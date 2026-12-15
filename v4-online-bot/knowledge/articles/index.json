@@ -6840,7 +6840,109 @@
       "abstract": "Google 宣布 Search Live 新增视觉响应能力，在语音对话中同步返回图像等视觉内容，让基于 Gemini 的实时搜索对话更直观。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261215-openai-blog-001",
+      "title": "Meet Skydive",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/meet-skydive",
+      "category": "agent",
+      "tags": [
+        "桌面代理",
+        "Mac 自动化",
+        "语音交互",
+        "Computer Use",
+        "OpenAI"
+      ],
+      "abstract": "Skydive 让 ChatGPT 实时看见并操作你的 Mac，支持语音或文字指令，并可在执行过程中随时引导，把对话式 AI 变成可落地的桌面代理。",
+      "quality_score": 4.3,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261215-openai-blog-002",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "category": "tool",
+      "tags": [
+        "Codex",
+        "AI 编程",
+        "设计到代码",
+        "研发效率",
+        "客户案例"
+      ],
+      "abstract": "OpenAI 客户案例：CodeRabbit 设计师借助 Codex 从设计稿一路做到生产代码，展示 AI 编程助手如何让非工程角色独立交付功能、缩短设计到上线的链路。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261215-theverge-ai-003",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "category": "agent",
+      "tags": [
+        "ChatGPT",
+        "computer use",
+        "桌面自动化",
+        "AI Agent",
+        "OpenAI"
+      ],
+      "abstract": "The Verge 报道 OpenAI 为 ChatGPT macOS 应用推出名为 Skydive 的升级界面，基于 GPT-6.1 Terra 模型，可自动控制电脑并操作应用，宣称速度远超人类。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261215-openai-blog-004",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/preserving-human-understanding",
+      "category": "other",
+      "tags": [
+        "AI治理",
+        "超级智能",
+        "AI安全",
+        "人类监督",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 官方声明：将确保 AI 研究始终由人类主导，并明确不追求完全递归式自我改进，以在超级智能时代保留人类理解与监督。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261215-openai-blog-005",
+      "title": "Is insurance the answer?",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/is-insurance-the-answer",
+      "category": "other",
+      "tags": [
+        "AI安全",
+        "AI治理",
+        "风险管理",
+        "保险",
+        "前沿模型"
+      ],
+      "abstract": "OpenAI 博客文章探讨保险机制如何用于管理前沿 AI 智能体失控风险：由独立评估机构对研究实验室进行安全评估，保险公司据此定价承保，以市场化激励推动 AI 安全投入。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261215-theverge-ai-006",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "category": "agent",
+      "tags": [
+        "Gemini",
+        "AI Agent",
+        "Google",
+        "产品动态",
+        "行业新闻"
+      ],
+      "abstract": "The Verge 报道 Google 对 Gemini 进行 Agent 化改版，使其形态与交互更接近 Meta Muse 等 AI Agent 产品，反映大厂在 Agent 赛道的竞争与追赶。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-14 08:03:01"
+  "updated_at": "2026-12-15 08:03:24"
 }
