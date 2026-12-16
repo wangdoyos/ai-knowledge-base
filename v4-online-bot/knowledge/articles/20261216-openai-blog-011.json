@@ -1,0 +1,21 @@
+{
+  "id": "20261216-openai-blog-011",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+  "summary": "这是 OpenAI 官方发布的一篇企业 AI 趋势博客文章，主题为 2026 年企业 AI 使用情况与 2027 年智能体企业（agentic enterprise）展望。文章指出，2026 年企业级 AI 使用量增长超过一倍，AI Agent 已从试点走向跨行业规模化部署，同时前沿企业与落后企业之间的能力差距正在迅速拉大。内容围绕企业如何与 AI 协作、Agent 在业务流程中的渗透方式，以及企业为 2027 年智能体化转型需要做的准备展开，属于行业观察与战略建议类内容，而非开源代码或工具。适合企业决策者、AI 战略负责人、技术管理者以及关注 Agent 商业化落地的从业者阅读，用于判断行业趋势与规划自身 AI 路线。",
+  "abstract": "OpenAI 官方博客：2026 年企业 AI 使用量翻倍，Agent 跨行业普及，前沿企业与落后者差距持续扩大，并给出 2027 年智能体企业的准备建议。",
+  "tags": [
+    "企业AI",
+    "AI Agent",
+    "行业趋势",
+    "智能体企业",
+    "OpenAI"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-15T06:00:00+00:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

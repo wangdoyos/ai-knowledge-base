@@ -1,0 +1,21 @@
+{
+  "id": "20261216-openai-blog-002",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "summary": "这是 OpenAI 官方发布的客户案例，介绍印度电商平台 Meesho 如何用 GPT‑6.1 Sol 与 Codex SDK 构建自动化代码审查系统。该系统针对低风险 Pull Request 自动完成审查并放行，同时识别已证实的缺陷，并将高风险改动标记出来交由人工复核，从而在保证质量的前提下减少人工审查负担。核心特性包括：基于 Codex SDK 的工程化集成、风险分级策略（低风险自动处理、高风险转人工）、以“已证实 bug”为判定依据降低误报。适合希望将 LLM 引入研发流程的工程团队、平台工程与 DevEx 负责人，以及关注 AI 代码审查落地实践的开发者参考。",
+  "abstract": "Meesho 基于 GPT‑6.1 Sol 与 Codex SDK 打造 AI 代码审查系统，自动放行低风险 PR、标记高风险改动转人工复核，展示 LLM 在研发流程中的工程化落地。",
+  "tags": [
+    "代码审查",
+    "Codex SDK",
+    "AI 工程化",
+    "研发效能",
+    "案例研究"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-15T08:00:00+00:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

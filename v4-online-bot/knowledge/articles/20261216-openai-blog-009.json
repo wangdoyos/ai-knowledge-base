@@ -1,0 +1,21 @@
+{
+  "id": "20261216-openai-blog-009",
+  "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "summary": "Ollive AI 是一家为 AI 责任风险构建“保险层”的公司，其核心思路是在 AI Agent 执行动作前进行合规与风险拦截。该案例展示了 Ollive AI 如何结合 OpenAI 的 Decisions API 与 Codex 构建产品：Decisions API 用于在运行时标记 AI 代理可能产生的违规行为（如越权操作、政策违背、数据滥用等），Codex 则用于生成并测试修复方案，形成“检测—修复—验证”的闭环。项目面向需要部署自主 Agent 的企业与开发者，尤其是金融、保险、合规敏感行业，帮助其在享受 Agent 自动化能力的同时降低法律与业务风险。该内容属于企业客户案例，重点说明 AI 责任保险与 Agent 安全治理的落地方式，而非开源代码库，因此技术细节有限，但对理解 Agent 风险控制与合规基础设施具有参考价值。",
+  "abstract": "Ollive AI 用 Decisions API 实时标记 AI Agent 的潜在违规行为，并用 Codex 测试修复方案，为 AI 责任风险构建保险层，适合关注 Agent 合规与安全治理的团队参考。",
+  "tags": [
+    "AI 合规",
+    "Agent 安全",
+    "风险控制",
+    "Decisions API",
+    "Codex"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

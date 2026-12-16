@@ -1,0 +1,22 @@
+{
+  "id": "20261216-google-ai-blog-005",
+  "title": "3 things we learned from 60 million AI interactions",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "summary": "这是 Google 官方博客发布的一篇数据洞察文章，基于其 ATLAS 数据集对 6000 万次 AI 交互进行分析，揭示 AI 在真实世界中的使用模式。文章指出 AI 已触及近五分之四的职业，但约九成对话发生在工作场景之外，说明 AI 的主要价值更多体现在个人生活与日常任务中，而非仅是企业生产力工具。文章还总结了其他关键发现，例如用户提问的意图分布、任务类型偏好以及不同人群的使用差异。该内容适合 AI 产品经理、研究者、投资人和企业决策者参考，用于理解 AI 的真实需求分布、评估市场机会，并避免过度聚焦于工作场景而忽视更广泛的消费级应用。",
+  "abstract": "Google 基于 6000 万次 AI 交互的 ATLAS 数据分析：AI 已覆盖近 4/5 职业，但 9/10 对话发生在工作之外，揭示 AI 真实使用场景以个人日常为主。",
+  "tags": [
+    "AI 使用数据",
+    "用户行为分析",
+    "行业洞察",
+    "Google",
+    "AI 经济"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "<name>Zanna Iscenko</name><title>AI & Economy Research Program Co-Lead, Chief Economist’s Office</title><department/><company/>",
+  "published_at": "2026-12-15T14:00:00+00:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

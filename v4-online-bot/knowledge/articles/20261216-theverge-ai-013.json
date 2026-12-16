@@ -1,0 +1,22 @@
+{
+  "id": "20261216-theverge-ai-013",
+  "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+  "summary": "这是一篇 The Verge 的新闻报道，介绍前微软高管 Joe Belfiore 与其子 Alexander 共同推出的实验性 AI 聊天应用 Galileo。与 ChatGPT、Claude、Copilot、Gemini 等试图全面替代现有助手的做法不同，Galileo 的定位是“连接”而非“取代”：它把用户分散在各个 AI 平台上的对话内容汇聚起来，构建一个可检索、可复用的个人信息数据库，让用户能够从历史对话中提取和调用信息。文章指出该应用目前处于实验阶段，核心价值在于解决多平台 AI 聊天记录割裂、难以沉淀为个人知识的问题。适合关注 AI 应用形态创新、个人知识管理以及多助手协作场景的读者和产品从业者参考。",
+  "abstract": "前微软高管 Joe Belfiore 父子推出实验性 AI 应用 Galileo，不追求替代 ChatGPT 等助手，而是把分散在各平台的聊天记录汇聚成可检索的个人信息数据库。",
+  "tags": [
+    "AI 应用",
+    "聊天记录管理",
+    "个人知识库",
+    "产品新闻",
+    "多平台整合"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Emma Roth",
+  "published_at": "2026-12-15T11:30:00-05:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

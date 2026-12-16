@@ -1,0 +1,21 @@
+{
+  "id": "20261216-openai-blog-001",
+  "title": "Dynamic Weird Machine Programming",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "summary": "这是 OpenAI 发布的一篇技术博客，介绍其使用 GPT-6 Cyber 模型结合“动态怪异机器编程”（Dynamic Weird Machine Programming）方法，对 NGINX 的 HTTP/2 实现进行漏洞评估的实践。怪异机器编程是一种将程序执行中意外产生的状态组合视为可编程计算资源的安全研究思路，而动态版本强调在运行时动态发现并利用这些非预期状态。该工作针对 NGINX HTTP/2 模块中的漏洞展开分析，结论指出部分缺陷的可利用性可能比此前认为的更高，即安全社区对某些漏洞的实际风险存在低估。文章的价值在于展示了前沿 LLM 在漏洞挖掘与利用性评估这类高难度安全任务中的应用潜力，适合安全研究人员、漏洞分析工程师、AI 安全从业者以及对 LLM 赋能自动化安全测试感兴趣的读者参考。",
+  "abstract": "OpenAI 用 GPT-6 Cyber 与动态怪异机器编程评估 NGINX HTTP/2 漏洞，发现部分缺陷的可利用性可能被低估，展示了 LLM 在漏洞挖掘与利用性分析中的潜力。",
+  "tags": [
+    "漏洞挖掘",
+    "LLM 安全",
+    "NGINX",
+    "HTTP/2",
+    "自动化安全测试"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-15T18:00:00+00:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

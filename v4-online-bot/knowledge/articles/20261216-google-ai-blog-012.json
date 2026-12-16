@@ -1,0 +1,22 @@
+{
+  "id": "20261216-google-ai-blog-012",
+  "title": "How scientists really use AI, according to new data",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "summary": "这是 Google 官方博客发布的一篇研究解读文章，介绍 Google、Google DeepMind 与 MIT FutureTech 联合开展的一项关于科学家实际如何使用 AI 的调查研究。文章基于新收集的数据，展示了科研人员将 AI 用于节省时间、加速文献检索与信息整理、辅助数据分析以及提出和回答新研究问题等场景，并讨论了 AI 在科学研究中的采用程度、使用模式与潜在影响。内容属于公司博客性质的研究成果介绍，而非开源代码或工具，适合关注 AI for Science、科研生产力工具以及 AI 在学术领域落地情况的读者参考。",
+  "abstract": "Google、DeepMind 与 MIT FutureTech 的新研究数据揭示了科学家在真实科研工作中如何使用 AI：主要用于节省时间、加速信息处理并探索新问题，为理解 AI 在科学研究中的实际价值提供了一手证据。",
+  "tags": [
+    "AI for Science",
+    "科研应用",
+    "用户研究",
+    "Google DeepMind",
+    "生产力"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "<name>Mihai Codreanu</name><title>Senior Research Economist</title><department>Chief Economist’s Office</department><company/>",
+  "published_at": "2026-12-15T15:00:00+00:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

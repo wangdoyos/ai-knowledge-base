@@ -1,0 +1,21 @@
+{
+  "id": "20261216-openai-blog-008",
+  "title": "The judgement bubble",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/the-judgement-bubble",
+  "summary": "这是 OpenAI 官方博客的一篇文章，作者 Hemanth Asirvatham 与 Elliott Mokski 探讨“判断力泡沫”（The Judgement Bubble）这一概念。文章的核心论点是：即便未来出现超级智能 AI，获取建议的成本会趋近于零，但“采纳建议”本身仍存在不可消除的成本——包括验证建议、承担决策后果、在多个相互冲突的建议之间做取舍等。正因为建议的供给变得极其廉价，而判断与问责依然稀缺，人类判断力的价值反而会被放大，形成一种“判断力泡沫”。文章从经济学与决策理论视角分析了 AI 建议的边际成本、信任与验证成本、责任归属等机制，并讨论了这种变化对个人决策、组织治理和 AI 产品设计的启示。适合关注 AI 经济影响、人机协作决策、AI 治理与产品策略的读者阅读。",
+  "abstract": "OpenAI 博客文章提出“判断力泡沫”概念：当超级智能让建议成本趋近于零，验证、取舍与担责的判断成本依然稀缺，人类判断力的价值反而被放大。",
+  "tags": [
+    "AI 经济",
+    "人机协作",
+    "决策理论",
+    "AI 治理",
+    "OpenAI"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-15T18:00:00+00:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

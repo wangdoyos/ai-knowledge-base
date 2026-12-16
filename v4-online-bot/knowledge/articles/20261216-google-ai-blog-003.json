@@ -1,0 +1,22 @@
+{
+  "id": "20261216-google-ai-blog-003",
+  "title": "A more helpful creative agent in Google Flow",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "summary": "这是 Google 官方博客发布的一篇产品公告，介绍 Google Flow 中新增的创意 Agent 实验性预览版。Flow 是 Google 面向视频创作的 AI 工具，此次加入的 Agent 能够把用户给出的简短创意简报（brief）自动转化为完整的多镜头视频，并在同一个工作区内完成从构思、分镜到生成的全流程，减少在多个工具之间来回切换的成本。该功能目前以实验性预览形式向 AI Ultra 订阅用户开放，属于 Google Labs 的探索性项目。文章重点说明了 Agent 如何理解创作意图、规划镜头序列并保持多镜头之间的一致性，适合关注 AI 视频生成、多模态 Agent 与创意工作流自动化的开发者、创作者和产品经理参考。",
+  "abstract": "Google Flow 推出创意 Agent 实验预览，可将简短创意简报自动转化为完整的多镜头视频，并在单一工作区内完成全流程创作，目前面向 AI Ultra 用户开放。",
+  "tags": [
+    "AI 视频生成",
+    "创意 Agent",
+    "Google Flow",
+    "多镜头视频",
+    "多模态"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "<name>Anika Ahluwalia</name><title>Product Manager, Google Labs</title><department/><company/>",
+  "published_at": "2026-12-15T18:00:00+00:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

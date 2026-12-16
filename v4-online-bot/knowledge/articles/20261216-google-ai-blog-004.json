@@ -1,0 +1,22 @@
+{
+  "id": "20261216-google-ai-blog-004",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "summary": "这是 Google 官方博客文章，介绍 Gemini 4 与 Google Antigravity 如何帮助科学家加速科研发现。文章聚焦量子物理、蛋白质生物学和科学模拟三大领域，展示 Gemini 4 在复杂科学推理、代码生成与实验设计辅助方面的能力，以及 Antigravity 作为智能体式开发环境如何让研究者自动化构建和运行科学计算流程。内容属于产品能力与案例展示，适合科研人员、AI 应用开发者以及关注大模型在科学发现中落地的读者了解 Gemini 4 的实际应用场景与潜在价值。",
+  "abstract": "Google 官方博客展示 Gemini 4 与 Google Antigravity 在量子物理、蛋白质生物学和科学模拟中的科研加速应用，体现大模型与智能体工具在科学发现中的落地价值。",
+  "tags": [
+    "Gemini 4",
+    "科学计算",
+    "AI for Science",
+    "智能体",
+    "Google DeepMind"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "<name>Google DeepMind Science team</name><title/><department/><company/>",
+  "published_at": "2026-12-15T17:30:00+00:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

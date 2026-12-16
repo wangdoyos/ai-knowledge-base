@@ -1,0 +1,22 @@
+{
+  "id": "20261216-theverge-ai-010",
+  "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+  "summary": "该内容是一篇关于 Google 最新音乐生成模型 Lyria 4 的科技媒体报道。Lyria 4 的核心创新在于“先规划、后生成”的两阶段工作流：模型会先生成一份带时间戳的歌曲结构大纲，明确 intro、build-up、verse、chorus、bridge、outro 等段落，并同时给出 BPM、乐器编制、风格设定与歌词，然后再据此生成完整音频。由于各段落带有时间戳，用户可以针对特定段落、乐器或歌词提出修改要求，而不必重新生成整首歌曲，从而显著提升可控性与迭代效率。这一设计把音乐生成从“一次性黑盒输出”转向可编辑、可局部修订的结构化创作流程，适合音乐创作者、内容制作方以及需要定制化配乐的开发者与产品团队参考。",
+  "abstract": "Google Lyria 4 采用“先生成带时间戳的歌曲结构大纲，再生成音频”的两阶段流程，支持按段落、乐器与歌词局部修改，让 AI 音乐创作更可控、更易迭代。",
+  "tags": [
+    "AI音乐生成",
+    "Lyria",
+    "Google",
+    "可控生成",
+    "多模态"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Stevie Bonifield",
+  "published_at": "2026-12-15T13:12:17-05:00",
+  "fetched_at": "2026-12-16T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}
