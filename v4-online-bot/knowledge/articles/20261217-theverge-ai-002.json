@@ -1,0 +1,22 @@
+{
+  "id": "20261217-theverge-ai-002",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "summary": "这是一篇来自 The Verge 的科技报道，内容是对 OpenAI 产品负责人 Thibault Sottiaux 的访谈，主题是 OpenAI 认为 AI Agent 需要变得更简单。文章回顾了行业对 AI Agent 逐年演进的叙事：从概念构想、实验探索、部署落地，到如今真正能够处理现实世界任务。Sottiaux 在访谈中阐述了 OpenAI 对 Agent 产品形态的看法，强调降低复杂度、让 Agent 更易用、更可靠地完成真实任务，而非堆砌复杂能力。文章讨论了 Agent 从演示走向生产环境所面临的挑战，包括可靠性、用户信任与交互设计，并涉及 ChatGPT 中 Agent 能力的演进方向。该内容适合关注 AI Agent 产品化路径、OpenAI 战略动向以及 Agent 交互设计趋势的开发者、产品经理和技术观察者阅读。",
+  "abstract": "The Verge 对 OpenAI 产品负责人 Thibault Sottiaux 的访谈报道，核心观点是 AI Agent 需要变得更简单、更可靠，才能真正处理现实世界任务，反映了 OpenAI 对 Agent 产品化路径的判断。",
+  "tags": [
+    "AI Agent",
+    "OpenAI",
+    "产品设计",
+    "行业访谈",
+    "ChatGPT"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Hayden Field",
+  "published_at": "2026-12-16T11:33:19-05:00",
+  "fetched_at": "2026-12-17T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

@@ -7163,7 +7163,109 @@
       "abstract": "前微软高管 Joe Belfiore 父子推出实验性 AI 应用 Galileo，不追求替代 ChatGPT 等助手，而是把分散在各平台的聊天记录汇聚成可检索的个人信息数据库。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261217-openai-blog-001",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "category": "llm",
+      "tags": [
+        "实时翻译",
+        "语音AI",
+        "企业案例",
+        "Codex",
+        "电信"
+      ],
+      "abstract": "OpenAI 客户案例：德国电信借助 OpenAI 模型与 Codex 在电话通话中实现实时 AI 翻译，打破语言壁垒并加速产品创新。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261217-theverge-ai-002",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "OpenAI",
+        "产品设计",
+        "行业访谈",
+        "ChatGPT"
+      ],
+      "abstract": "The Verge 对 OpenAI 产品负责人 Thibault Sottiaux 的访谈报道，核心观点是 AI Agent 需要变得更简单、更可靠，才能真正处理现实世界任务，反映了 OpenAI 对 Agent 产品化路径的判断。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261217-google-ai-blog-003",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "category": "llm",
+      "tags": [
+        "网络安全",
+        "Gemini",
+        "AI 安全",
+        "威胁检测",
+        "Google"
+      ],
+      "abstract": "Google 发布前沿网络安全模型 Gemini Titanium，宣称在网络防御任务上达到最先进性能，面向安全运营与威胁分析场景。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261217-theverge-ai-004",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "代理式购物",
+        "电商",
+        "零售",
+        "行业报道"
+      ],
+      "abstract": "The Verge 报道 AI 代理式购物的现状：体验混乱、被网站拦截，却可能成为零售新入口，剖析其技术障碍与商业机会。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261217-openai-blog-005",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "category": "other",
+      "tags": [
+        "AI安全",
+        "应用安全",
+        "告警分诊",
+        "企业案例",
+        "DevSecOps"
+      ],
+      "abstract": "Brex 在应用安全评审中试用 OpenAI Daybreak，分享如何用 AI 对安全告警做优先级排序、加速早期安全评审的实践经验。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261217-theverge-ai-006",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "category": "agent",
+      "tags": [
+        "AI 智能眼镜",
+        "语音助手",
+        "可穿戴设备",
+        "Meta",
+        "多模态交互"
+      ],
+      "abstract": "Meta 在美国以 Beta 形式向 AI 智能眼镜推送 Muse 语音唤醒功能，用户可说出名字唤醒眼镜，实现购物提醒、提问等免手操作的多模态交互。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-16 08:03:47"
+  "updated_at": "2026-12-17 08:03:05"
 }

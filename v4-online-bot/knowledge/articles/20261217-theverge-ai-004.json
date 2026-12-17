@@ -1,0 +1,22 @@
+{
+  "id": "20261217-theverge-ai-004",
+  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+  "summary": "这是一篇来自 The Verge 的深度报道，探讨“代理式购物”（agentic shopping）的现状与商业影响。文章以 1916 年 Piggly Wiggly 首创自助购物为引子，类比当下 AI 购物代理正在重塑零售体验：用户不再亲自浏览货架，而是让 AI 代理代为搜索、比价、下单。报道指出，这类 AI 购物机器人目前体验仍显“故障频出、混乱”，存在网站反爬与拦截、商品数据不完整、支付与结账流程不兼容等障碍，但同时也可能为商家带来新的流量入口与转化机会。文章从消费者、零售商和平台多方视角分析了代理式购物的技术瓶颈、商业模式争议与未来走向，适合关注 AI Agent 落地、电商与零售数字化、以及 AI 商业化趋势的读者阅读。",
+  "abstract": "The Verge 报道 AI 代理式购物的现状：体验混乱、被网站拦截，却可能成为零售新入口，剖析其技术障碍与商业机会。",
+  "tags": [
+    "AI Agent",
+    "代理式购物",
+    "电商",
+    "零售",
+    "行业报道"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Mia Sato",
+  "published_at": "2026-12-16T07:00:00-05:00",
+  "fetched_at": "2026-12-17T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

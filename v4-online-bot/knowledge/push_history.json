@@ -13,6 +13,7 @@
     "https://arxiv.org/abs/2610.14162",
     "https://arxiv.org/html/2610.05978v1",
     "https://bart.degoe.de/rag-with-a-small-language-model-in-the-browser/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -96,8 +97,10 @@
     "https://news.wsu.edu/news/2026/08/24/researchers-use-ai-to-democratize-3d-printing-of-crucial-metal-alloy/",
     "https://noaifridays.com/",
     "https://openai.com/business/customer-stories/amplitude",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "https://openai.com/business/customer-stories/clay-plugins-openai",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "https://openai.com/business/customer-stories/godaddy",
     "https://openai.com/business/customer-stories/hebbia",
     "https://openai.com/business/customer-stories/holidays-extras-codex",
@@ -322,6 +325,8 @@
     "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
     "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
     "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
     "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
     "https://www.theverge.com/ai-artificial-intelligence/980869/anthropic-claude-watermarks-synthid-text-system",
     "https://www.theverge.com/ai-artificial-intelligence/981283/mozilla-firefox-smart-window-ai-features",
@@ -374,6 +379,7 @@
     "https://www.theverge.com/policy/997516/california-governor-newsom-ai-kill-switch",
     "https://www.theverge.com/policy/997573/virginia-governor-spanberger-data-center-ai-task-force",
     "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
     "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
     "https://www.theverge.com/tech/1002980/google-gemini-4-argon",
     "https://www.theverge.com/tech/1008254/instinct-agent-ai-hands-on-muse-dots",
@@ -413,5 +419,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-16 08:03:47"
+  "updated_at": "2026-12-17 08:03:05"
 }

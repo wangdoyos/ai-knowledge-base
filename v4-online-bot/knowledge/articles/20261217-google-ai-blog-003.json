@@ -1,0 +1,22 @@
+{
+  "id": "20261217-google-ai-blog-003",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "summary": "这是 Google 官方博客发布的一篇技术公告，介绍其前沿网络安全模型 Gemini Titanium。该项目定位为面向网络防御（cyber defense）的专用前沿模型，宣称在网络安全相关任务上达到当前最先进（state-of-the-art）的性能水平。文章围绕“用 Gemini 模型推进前沿网络防御”这一主题，说明该模型如何服务于威胁检测、漏洞分析、安全运营等防御性场景，并强调其能力边界与安全防护设计。作为公司博客内容，它主要面向安全工程师、SOC 分析师、企业安全负责人以及对 AI 安全应用感兴趣的开发者，用于了解 Google 在 AI 驱动网络安全方向的最新进展与产品化思路。由于原始内容为博客公告，技术细节（如模型规模、训练数据、评测基准、部署方式）披露有限，更多是能力宣称与场景说明，适合作为行业动态与选型参考，而非可直接落地的开源实现。",
+  "abstract": "Google 发布前沿网络安全模型 Gemini Titanium，宣称在网络防御任务上达到最先进性能，面向安全运营与威胁分析场景。",
+  "tags": [
+    "网络安全",
+    "Gemini",
+    "AI 安全",
+    "威胁检测",
+    "Google"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "<name>Raluca Ada Popa</name><title>Distinguished Research Scientist, Google DeepMind</title><department/><company/>",
+  "published_at": "2026-12-16T16:00:00+00:00",
+  "fetched_at": "2026-12-17T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}
