@@ -22,6 +22,7 @@
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
     "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people/",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
@@ -37,6 +38,7 @@
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/",
     "https://blog.google/innovation-and-ai/technology/safety-security/fairwind-program/",
     "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
@@ -327,6 +329,8 @@
     "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
     "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
     "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
     "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
     "https://www.theverge.com/ai-artificial-intelligence/980869/anthropic-claude-watermarks-synthid-text-system",
     "https://www.theverge.com/ai-artificial-intelligence/981283/mozilla-firefox-smart-window-ai-features",
@@ -374,6 +378,7 @@
     "https://www.theverge.com/news/994566/microsoft-humanist-ai-code-of-conduct",
     "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
     "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+    "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
     "https://www.theverge.com/podcast/982434/ai-math-openai-astra-existential-crisis",
     "https://www.theverge.com/policy/990267/microsoft-openai-new-york-times-authors-lawsuit",
     "https://www.theverge.com/policy/997516/california-governor-newsom-ai-kill-switch",
@@ -381,6 +386,7 @@
     "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
     "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
     "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
     "https://www.theverge.com/tech/1002980/google-gemini-4-argon",
     "https://www.theverge.com/tech/1008254/instinct-agent-ai-hands-on-muse-dots",
     "https://www.theverge.com/tech/1012374/bluesky-ai-attie-small-social-games-apps",
@@ -419,5 +425,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-17 08:03:05"
+  "updated_at": "2026-12-18 08:02:59"
 }

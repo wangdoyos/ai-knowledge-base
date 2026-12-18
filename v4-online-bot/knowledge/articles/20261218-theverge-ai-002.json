@@ -1,0 +1,22 @@
+{
+  "id": "20261218-theverge-ai-002",
+  "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+  "summary": "这是一篇来自 The Verge 的深度报道，聚焦 AI Agent 获得用户账户访问权限后引发的责任归属问题。文章指出，花旗银行、美国银行、摩根大通等金融机构近期纷纷在用户协议中新增条款，明确警告客户：若将账户权限授予 AI Agent，由此产生的损失银行概不负责。随着用户开始把购物、支付、理财等生活场景交给 Agent 代理执行，现有法律与金融监管框架尚未界定 Agent 行为出错时究竟由用户、Agent 开发者还是平台承担责任。报道梳理了银行免责条款的扩张趋势、消费者面临的风险敞口，以及监管与法律层面的空白，适合关注 AI Agent 落地、金融科技合规与消费者权益的从业者和研究者阅读。",
+  "abstract": "AI Agent 开始接管用户的银行账户与支付操作，但银行已通过免责条款把风险转嫁给用户，而法律尚未明确 Agent 出错时谁该负责。",
+  "tags": [
+    "AI Agent",
+    "金融科技",
+    "责任归属",
+    "消费者保护",
+    "合规"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Mia Sato",
+  "published_at": "2026-12-17T08:30:00-05:00",
+  "fetched_at": "2026-12-18T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

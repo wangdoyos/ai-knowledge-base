@@ -7265,7 +7265,109 @@
       "abstract": "Meta 在美国以 Beta 形式向 AI 智能眼镜推送 Muse 语音唤醒功能，用户可说出名字唤醒眼镜，实现购物提醒、提问等免手操作的多模态交互。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261218-google-ai-blog-001",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "category": "rag",
+      "tags": [
+        "EmbeddingGemma",
+        "生物医学",
+        "多模态嵌入",
+        "RAG",
+        "私有化部署"
+      ],
+      "abstract": "Google 发布面向生物医学的 EmbeddingGemma 嵌入模型，支持文本、图像与单细胞数据的多模态私有化检索与分类，助力医疗科研场景的本地 RAG 与语义搜索。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261218-theverge-ai-002",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "金融科技",
+        "责任归属",
+        "消费者保护",
+        "合规"
+      ],
+      "abstract": "AI Agent 开始接管用户的银行账户与支付操作，但银行已通过免责条款把风险转嫁给用户，而法律尚未明确 Agent 出错时谁该负责。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261218-google-ai-blog-003",
+      "title": "What artists taught us about creative tools in 2026",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "category": "other",
+      "tags": [
+        "AI创意工具",
+        "生成式AI",
+        "人机协作",
+        "产品设计",
+        "行业洞察"
+      ],
+      "abstract": "Google 博客总结 2026 年与电影、音乐、设计、策展等创意从业者的交流，提炼出 AI 创意工具的四点关键启示：协作而非替代、可控可调、版权透明、降低门槛。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261218-theverge-ai-004",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "category": "llm",
+      "tags": [
+        "GPT-6.3 Astra",
+        "隐私安全",
+        "模型能力",
+        "AI 滥用",
+        "科技报道"
+      ],
+      "abstract": "The Verge 报道 OpenAI 新旗舰模型 GPT-6.3 Astra 因“读唇、猜 PIN、还原碎纸”等病毒式演示被戏称为监控机器，折射出前沿模型在隐私推断上的能力与争议。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261218-theverge-ai-005",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "category": "other",
+      "tags": [
+        "AI安全",
+        "隐私保护",
+        "端到端加密",
+        "后量子加密",
+        "AI治理"
+      ],
+      "abstract": "Signal 基金会主席 Meredith Whittaker 在播客中警告，AI 的监控与内容分析能力可能在两年内瓦解私密通信的隐私保障，并讨论后量子加密与 AI 数据攫取带来的治理挑战。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261218-theverge-ai-006",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "category": "other",
+      "tags": [
+        "Claude",
+        "语音输入",
+        "桌面应用",
+        "AI 助手",
+        "产品动态"
+      ],
+      "abstract": "Anthropic 为 Claude 桌面端推出 Quick Write 测试版，支持在 Windows、Mac、Linux 上通过语音口述，让 Claude 直接向其它应用和网站的输入框写入文本，无需复制粘贴。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-17 08:03:05"
+  "updated_at": "2026-12-18 08:02:59"
 }

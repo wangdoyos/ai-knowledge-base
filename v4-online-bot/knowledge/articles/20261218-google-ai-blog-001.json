@@ -1,0 +1,22 @@
+{
+  "id": "20261218-google-ai-blog-001",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "summary": "这是 Google 官方博客发布的技术介绍，宣布推出面向生物医学领域的 EmbeddingGemma 嵌入模型。该模型基于 Gemma 系列，专为生物医学场景优化，支持对文本、图像和单细胞数据进行统一的多模态嵌入，从而在本地或私有环境中构建语义搜索、检索增强生成（RAG）和分类系统。核心特性包括：多模态统一表示能力，可跨模态检索（如用文本查询图像或单细胞数据）；强调隐私与本地部署，适合处理敏感的医疗与科研数据；面向生物医学语料（文献、临床文本、影像、单细胞测序）进行适配。该内容适合生物信息学研究者、医疗 AI 开发者、需要私有化部署的医疗健康机构，以及构建生物医学 RAG 与知识检索系统的工程师参考。",
+  "abstract": "Google 发布面向生物医学的 EmbeddingGemma 嵌入模型，支持文本、图像与单细胞数据的多模态私有化检索与分类，助力医疗科研场景的本地 RAG 与语义搜索。",
+  "tags": [
+    "EmbeddingGemma",
+    "生物医学",
+    "多模态嵌入",
+    "RAG",
+    "私有化部署"
+  ],
+  "category": "rag",
+  "language": "en",
+  "author": "<name>Pranav Palleti</name><title>Research Product Manager</title><department>Google DeepMind</department><company/>",
+  "published_at": "2026-12-17T17:00:00+00:00",
+  "fetched_at": "2026-12-18T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

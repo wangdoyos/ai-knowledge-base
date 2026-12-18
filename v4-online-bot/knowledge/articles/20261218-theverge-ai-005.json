@@ -1,0 +1,22 @@
+{
+  "id": "20261218-theverge-ai-005",
+  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+  "summary": "这是一篇 The Verge 播客访谈报道，受访者是 Signal 基金会主席 Meredith Whittaker，她同时是 AI Now Institute 的联合创始人兼首席顾问。访谈围绕 AI 与加密通信的交叉风险展开：Whittaker 警告称，AI 能力（尤其是大规模内容分析、行为推断与自动化监控）可能在两年内侵蚀端到端加密的隐私保障，使私密通信名存实亡。讨论还涉及后量子加密迁移、AI 公司对数据的大规模攫取、监管与商业压力对加密标准的冲击，以及 Signal 作为非营利组织在维护隐私基础设施方面的角色。内容适合关注 AI 安全、隐私保护、密码学与政策治理的读者，属于观点与趋势分析而非技术实现文档。",
+  "abstract": "Signal 基金会主席 Meredith Whittaker 在播客中警告，AI 的监控与内容分析能力可能在两年内瓦解私密通信的隐私保障，并讨论后量子加密与 AI 数据攫取带来的治理挑战。",
+  "tags": [
+    "AI安全",
+    "隐私保护",
+    "端到端加密",
+    "后量子加密",
+    "AI治理"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Nilay Patel",
+  "published_at": "2026-12-17T10:00:00-05:00",
+  "fetched_at": "2026-12-18T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

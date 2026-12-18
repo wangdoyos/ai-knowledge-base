@@ -1,0 +1,22 @@
+{
+  "id": "20261218-theverge-ai-006",
+  "title": "You can use Claude to dictate text in other apps and websites now",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+  "summary": "这是一篇来自 The Verge 的科技新闻报道，介绍 Anthropic 在 Claude 桌面应用中推出的 Quick Write 测试版功能。该功能允许用户在 Windows、Mac 和 Linux 上通过语音口述，让 Claude 直接在其它应用和网站的文本框中输入文字，而无需先在 Claude 应用内完成听写再复制粘贴。用户只需在 Claude 设置中开启 Quick Write，然后点击任意文本输入框即可触发。文章的核心价值在于说明 AI 助手正从独立对话窗口走向系统级输入能力，把语音转文字与 AI 文本生成嵌入日常办公和网页操作流程，减少跨应用切换成本。适合关注 AI 产品动态、语音输入与桌面端 AI 集成方案的开发者、产品经理和普通用户阅读。",
+  "abstract": "Anthropic 为 Claude 桌面端推出 Quick Write 测试版，支持在 Windows、Mac、Linux 上通过语音口述，让 Claude 直接向其它应用和网站的输入框写入文本，无需复制粘贴。",
+  "tags": [
+    "Claude",
+    "语音输入",
+    "桌面应用",
+    "AI 助手",
+    "产品动态"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Stevie Bonifield",
+  "published_at": "2026-12-17T13:12:25-05:00",
+  "fetched_at": "2026-12-18T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
