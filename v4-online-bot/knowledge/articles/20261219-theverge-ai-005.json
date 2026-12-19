@@ -1,0 +1,22 @@
+{
+  "id": "20261219-theverge-ai-005",
+  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+  "summary": "这是一篇来自 The Verge 的科技新闻报道，介绍 Anthropic 宣布其 Claude AI 智能体在生物学领域生成了“数万条”潜在发现（被称为 conjectures，即猜想/假设），并公开邀请人类科学家在真实世界中验证这些假设。为鼓励科学家参与验证，Anthropic 承诺提供最高 1 亿美元的资助（grants）。该报道反映了 AI 智能体从通用对话向科学发现辅助工具延伸的趋势，核心价值在于探索“AI 提出假设 + 人类实验验证”的科研协作模式，适合关注 AI for Science、AI Agent 应用落地以及科研资助机制的读者了解。需要注意的是，这些“发现”目前仍属未经实验证实的猜想，其科学有效性有待人类科学家检验。",
+  "abstract": "Anthropic 称 Claude 智能体已生成数万条生物学潜在发现，现悬赏最高 1 亿美元邀请人类科学家在真实世界中验证这些猜想，探索 AI 辅助科学发现的新范式。",
+  "tags": [
+    "AI for Science",
+    "Claude",
+    "AI Agent",
+    "生物学",
+    "科研资助"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Robert Hart",
+  "published_at": "2026-12-18T08:00:03-05:00",
+  "fetched_at": "2026-12-19T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

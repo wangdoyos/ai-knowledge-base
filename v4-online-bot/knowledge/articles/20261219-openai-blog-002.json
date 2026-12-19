@@ -1,0 +1,21 @@
+{
+  "id": "20261219-openai-blog-002",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+  "summary": "这是 OpenAI 发布的一篇研究博客，主题是衡量人类对“智能体介导的 AI 研究”的监督程度。文章聚焦于 Codex 这类编码智能体在自主设计实验、做出研究决策时的行为，并追踪研究人员能否识别出这些决策。核心问题在于：当 AI 智能体越来越多地参与科研流程（如实验设计、代码实现、结果分析）时，人类是否仍能保持有效的“在环”监督，即能否分辨哪些决策由智能体做出、哪些由人类做出。该工作通过量化人类识别智能体决策的准确率，揭示监督盲区与信任边界，为 AI 辅助科研的可控性、可审计性和责任归属提供实证依据。适合 AI 安全研究者、科研方法论研究者、使用编码智能体开展实验的科研人员，以及关注人机协作治理与 AI 监督机制的从业者阅读。",
+  "abstract": "OpenAI 研究博客：量化人类对 Codex 等智能体在科研实验设计中决策的识别能力，探讨 AI 介导科研中“人类在环”监督的有效性与盲区。",
+  "tags": [
+    "AI 监督",
+    "智能体",
+    "Codex",
+    "AI 科研",
+    "人机协作"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-18T11:30:00+00:00",
+  "fetched_at": "2026-12-19T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

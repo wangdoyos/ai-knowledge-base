@@ -1,0 +1,21 @@
+{
+  "id": "20261219-openai-blog-008",
+  "title": "Market beyond your means",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/market-beyond-your-means",
+  "summary": "这是 OpenAI 官方博客发布的一篇产品介绍，主题是面向营销场景的 ChatGPT 应用。文章介绍了一个新的 Marketing 插件，帮助营销团队把客户调研结果转化为可直接执行的营销物料，包括活动简报（campaign brief）、符合品牌调性的邮件、广告文案以及视频内容。其核心价值在于打通“调研—洞察—创意产出”的链路，减少营销人员在多工具之间切换和重复撰写的工作量，并通过品牌一致性约束提升产出质量。该插件依托 ChatGPT 的对话式交互，适合市场与品牌团队、增长运营人员、内容创作者以及希望用 AI 加速营销内容生产的中小企业。文章属于公司博客性质，侧重功能演示与使用场景说明，而非开源代码或技术实现细节，因此技术深度有限，但对了解 OpenAI 在营销垂直场景的产品化方向具有参考价值。",
+  "abstract": "OpenAI 官方博客介绍 ChatGPT 的新 Marketing 插件，可将客户调研转化为活动简报、品牌化邮件、广告与视频，帮助营销团队加速内容生产。",
+  "tags": [
+    "ChatGPT",
+    "营销自动化",
+    "插件",
+    "内容生成",
+    "OpenAI"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "fetched_at": "2026-12-19T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

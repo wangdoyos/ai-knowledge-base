@@ -1,0 +1,21 @@
+{
+  "id": "20261219-openai-blog-004",
+  "title": "From better models to faster inference with Etched",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/faster-inference-with-etched",
+  "summary": "这是一篇 OpenAI 官方博客文章，介绍 OpenAI 模型在 Etched 专用芯片上的推理加速实践。文章的核心案例是：团队在 28 小时内完成并优化了一个 Kimi-K3 内核（kernel），使其达到预估性能上限的 97%。内容围绕“从更好的模型到更快的推理”这一主题，说明专用推理硬件与模型/内核协同优化如何显著提升推理效率，涉及内核开发流程、性能调优方法以及硬件性能上限的评估方式。该内容适合关注 LLM 推理加速、专用 AI 芯片、算子/内核优化以及软硬件协同设计的工程师和研究者阅读，可作为评估新型推理硬件落地可行性与开发效率的参考。",
+  "abstract": "OpenAI 官方博客分享在 Etched 芯片上加速模型推理的实践：28 小时内完成并优化 Kimi-K3 内核，达到预估性能上限的 97%，展示专用推理硬件与内核协同优化的效率。",
+  "tags": [
+    "推理加速",
+    "专用芯片",
+    "内核优化",
+    "软硬件协同",
+    "LLM 推理"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "fetched_at": "2026-12-19T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

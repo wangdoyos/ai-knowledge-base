@@ -1,0 +1,21 @@
+{
+  "id": "20261219-openai-blog-009",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/perfectted",
+  "summary": "这是一篇 OpenAI 官方客户案例文章，介绍抹茶品牌 PerfectTed 如何将 ChatGPT、Codex 和 OpenAI API 融入日常业务，以释放创意、自动化工作流并赋能团队，从而支撑其全球品牌扩张。文章属于企业博客/客户故事类型，重点展示 AI 在营销内容创作、内部流程自动化、产品与工程开发辅助等场景中的实际落地方式，以及团队如何借助这些工具提升效率、降低重复劳动。内容偏重业务价值与使用经验，而非技术实现细节，适合希望了解 AI 在消费品牌与中小企业中应用路径的创业者、运营与市场负责人、以及评估 OpenAI 产品组合的企业决策者参考。",
+  "abstract": "OpenAI 客户案例：抹茶品牌 PerfectTed 借助 ChatGPT、Codex 与 OpenAI API 释放创意、自动化工作流并赋能团队，支撑全球品牌扩张。",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Codex",
+    "企业案例",
+    "工作流自动化"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "fetched_at": "2026-12-19T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

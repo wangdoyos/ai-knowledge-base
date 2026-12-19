@@ -7367,7 +7367,177 @@
       "abstract": "Anthropic 为 Claude 桌面端推出 Quick Write 测试版，支持在 Windows、Mac、Linux 上通过语音口述，让 Claude 直接向其它应用和网站的输入框写入文本，无需复制粘贴。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261219-openai-blog-001",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "llm",
+      "tags": [
+        "ChatGPT",
+        "UI生成",
+        "响应格式",
+        "渲染架构",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 官方博客详解 ChatGPT Intelligent UI 的架构：以新响应格式、服务端编译器、客户端运行时和平台原生渲染器，让模型输出直接驱动可交互界面。",
+      "quality_score": 4.1,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261219-openai-blog-002",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "agent",
+      "tags": [
+        "AI 监督",
+        "智能体",
+        "Codex",
+        "AI 科研",
+        "人机协作"
+      ],
+      "abstract": "OpenAI 研究博客：量化人类对 Codex 等智能体在科研实验设计中决策的识别能力，探讨 AI 介导科研中“人类在环”监督的有效性与盲区。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261219-openai-blog-003",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "llm",
+      "tags": [
+        "多模态",
+        "实时交互",
+        "全双工",
+        "视频理解",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 发布 GPT-Live-1.2，为 ChatGPT 与 API 带来全双工视频能力，可边看用户共享画面边实时聆听与回应，推动实时多模态交互落地。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261219-openai-blog-004",
+      "title": "From better models to faster inference with Etched",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/faster-inference-with-etched",
+      "category": "llm",
+      "tags": [
+        "推理加速",
+        "专用芯片",
+        "内核优化",
+        "软硬件协同",
+        "LLM 推理"
+      ],
+      "abstract": "OpenAI 官方博客分享在 Etched 芯片上加速模型推理的实践：28 小时内完成并优化 Kimi-K3 内核，达到预估性能上限的 97%，展示专用推理硬件与内核协同优化的效率。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261219-theverge-ai-005",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "category": "agent",
+      "tags": [
+        "AI for Science",
+        "Claude",
+        "AI Agent",
+        "生物学",
+        "科研资助"
+      ],
+      "abstract": "Anthropic 称 Claude 智能体已生成数万条生物学潜在发现，现悬赏最高 1 亿美元邀请人类科学家在真实世界中验证这些猜想，探索 AI 辅助科学发现的新范式。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261219-openai-blog-006",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/qodo",
+      "category": "llm",
+      "tags": [
+        "代码审查",
+        "LLM应用",
+        "成本优化",
+        "OpenAI",
+        "客户案例"
+      ],
+      "abstract": "OpenAI 客户案例：Qodo 借助 GPT-5.6 与 GPT-6 将代码审查提速 1.5 倍、token 消耗降低 50%，用户采纳的缺陷发现比例提升 20%。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261219-google-ai-blog-007",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "category": "agent",
+      "tags": [
+        "Google",
+        "Agent",
+        "年度回顾",
+        "大模型",
+        "行业趋势"
+      ],
+      "abstract": "Google 官方 2026 年度回顾，盘点其在智能体时代的研究突破与产品落地，展示 AI 如何重塑工作、创作与问题解决方式。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261219-openai-blog-008",
+      "title": "Market beyond your means",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/market-beyond-your-means",
+      "category": "other",
+      "tags": [
+        "ChatGPT",
+        "营销自动化",
+        "插件",
+        "内容生成",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 官方博客介绍 ChatGPT 的新 Marketing 插件，可将客户调研转化为活动简报、品牌化邮件、广告与视频，帮助营销团队加速内容生产。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261219-openai-blog-009",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/perfectted",
+      "category": "other",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "企业案例",
+        "工作流自动化"
+      ],
+      "abstract": "OpenAI 客户案例：抹茶品牌 PerfectTed 借助 ChatGPT、Codex 与 OpenAI API 释放创意、自动化工作流并赋能团队，支撑全球品牌扩张。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261219-theverge-ai-010",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "category": "agent",
+      "tags": [
+        "语音控制",
+        "ChatGPT",
+        "桌面应用",
+        "OpenAI",
+        "AI 助手"
+      ],
+      "abstract": "OpenAI 的 Skydive 语音控制模式已从 macOS 扩展至 Windows 版 ChatGPT 桌面应用，并临时向更低价订阅计划开放，标志着 AI 语音操控电脑能力的进一步普及。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-18 08:02:59"
+  "updated_at": "2026-12-19 08:03:09"
 }
