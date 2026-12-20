@@ -7537,7 +7537,24 @@
       "abstract": "OpenAI 的 Skydive 语音控制模式已从 macOS 扩展至 Windows 版 ChatGPT 桌面应用，并临时向更低价订阅计划开放，标志着 AI 语音操控电脑能力的进一步普及。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261220-openai-blog-001",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "category": "agent",
+      "tags": [
+        "企业落地",
+        "财富管理",
+        "Codex",
+        "自动化",
+        "客户案例"
+      ],
+      "abstract": "OpenAI 客户案例：小型财富管理公司 Abundance Wealth Counselors 用 ChatGPT、Codex 与自研 dots 工具自动化文书、构建定制工具并提前发现问题，展示小团队低成本落地 AI 的路径。",
+      "quality_score": 3.5,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-19 08:03:09"
+  "updated_at": "2026-12-20 08:03:04"
 }
