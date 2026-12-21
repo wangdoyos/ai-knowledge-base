@@ -1,0 +1,22 @@
+{
+  "id": "20261221-theverge-ai-001",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "summary": "这是一篇来自 The Verge 的科技新闻报道，内容为 OpenAI 宣称已解决数学界著名的千禧年大奖难题之一——一个困扰顶尖数学家数十年的开放问题。文章指出，若该成果得到验证，将成为 AI 在数学领域一系列突破性成就中的又一例证，并强调这些进展正在迅速改变数学研究格局，令数学家们难以跟上节奏。报道以较为随意的口吻展开，涉及 AI 在形式化推理、定理证明等方向的能力边界与可信度问题。该内容并非开源代码仓库，而是关于 AI 科研能力的行业资讯，适合关注 AI 前沿进展、AI for Science、数学与形式化推理交叉领域的研究者、工程师和科技从业者阅读，用于了解大模型在高级推理任务上的最新宣称与舆论反应。",
+  "abstract": "The Verge 报道 OpenAI 宣称解决又一数学千禧年难题，若获验证将标志 AI 在高级数学推理上的重大突破，引发对 AI 科研能力与验证机制的讨论。",
+  "tags": [
+    "AI for Science",
+    "数学推理",
+    "千禧年难题",
+    "OpenAI",
+    "行业资讯"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "Robert Hart",
+  "published_at": "2026-12-20T06:59:15-05:00",
+  "fetched_at": "2026-12-21T08:00:03+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

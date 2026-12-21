@@ -7554,7 +7554,24 @@
       "abstract": "OpenAI 客户案例：小型财富管理公司 Abundance Wealth Counselors 用 ChatGPT、Codex 与自研 dots 工具自动化文书、构建定制工具并提前发现问题，展示小团队低成本落地 AI 的路径。",
       "quality_score": 3.5,
       "status": "reviewed"
+    },
+    {
+      "id": "20261221-theverge-ai-001",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "category": "llm",
+      "tags": [
+        "AI for Science",
+        "数学推理",
+        "千禧年难题",
+        "OpenAI",
+        "行业资讯"
+      ],
+      "abstract": "The Verge 报道 OpenAI 宣称解决又一数学千禧年难题，若获验证将标志 AI 在高级数学推理上的重大突破，引发对 AI 科研能力与验证机制的讨论。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-20 08:03:04"
+  "updated_at": "2026-12-21 08:02:45"
 }
