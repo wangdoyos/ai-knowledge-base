@@ -1,0 +1,22 @@
+{
+  "id": "20261222-theverge-ai-003",
+  "title": "Instinct is the first AI agent given access to Amazon listings",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "summary": "该内容报道了 AI 购物助手 Instinct 与亚马逊达成合作，使其 AI Agent 能够将亚马逊商品列表纳入产品推荐。此前亚马逊曾阻止包括 Meta 的 Muse 在内的其他第三方 Agent 在其平台购物，因此 Instinct 成为首个获得亚马逊官方批准的第三方个人 AI 助手购物集成。这一合作对 Instinct 而言是重要突破，也反映出电商平台对第三方 AI Agent 访问其商品数据与交易能力的管控态度。内容适合关注 AI Agent 商业化落地、电商平台开放策略以及 AI 购物助手生态的从业者与观察者参考。",
+  "abstract": "Instinct 成为首个获亚马逊官方批准的第三方 AI 购物助手，其 Agent 可将亚马逊商品纳入推荐，标志着 AI Agent 与电商平台合作的重要突破。",
+  "tags": [
+    "AI Agent",
+    "电商购物",
+    "亚马逊",
+    "第三方集成",
+    "AI 助手"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Jess Weatherbed",
+  "published_at": "2026-12-21T09:00:00-05:00",
+  "fetched_at": "2026-12-22T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

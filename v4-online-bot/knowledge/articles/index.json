@@ -7571,7 +7571,109 @@
       "abstract": "The Verge 报道 OpenAI 宣称解决又一数学千禧年难题，若获验证将标志 AI 在高级数学推理上的重大突破，引发对 AI 科研能力与验证机制的讨论。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261222-openai-blog-001",
+      "title": "The next generation of game development",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/next-generation-game-development",
+      "category": "llm",
+      "tags": [
+        "GPT-Ada",
+        "游戏开发",
+        "代码生成",
+        "AI 辅助创作",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 用 GPT-Ada 在两周内完成两款游戏开发，展示大模型在游戏原型设计、代码生成与创意协作中的实际应用价值。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261222-openai-blog-002",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "llm",
+      "tags": [
+        "网络安全",
+        "漏洞研究",
+        "逆向工程",
+        "OpenAI",
+        "专用模型"
+      ],
+      "abstract": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，聚焦漏洞研究与二进制逆向工程，并通过 Daybreak Red 提供早期访问，标志着大模型向垂直安全场景的深度特化。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261222-theverge-ai-003",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "category": "agent",
+      "tags": [
+        "AI Agent",
+        "电商购物",
+        "亚马逊",
+        "第三方集成",
+        "AI 助手"
+      ],
+      "abstract": "Instinct 成为首个获亚马逊官方批准的第三方 AI 购物助手，其 Agent 可将亚马逊商品纳入推荐，标志着 AI Agent 与电商平台合作的重要突破。",
+      "quality_score": 3.9,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261222-openai-blog-004",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/gpt-ada-physics",
+      "category": "llm",
+      "tags": [
+        "AI for Science",
+        "大模型应用",
+        "理论物理",
+        "科研辅助",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 博客介绍物理学家借助 GPT-Ada 建模加速膨胀宇宙、推进标准模型实时模拟，展示大模型在理论物理科研中的辅助价值。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261222-google-ai-blog-005",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "category": "llm",
+      "tags": [
+        "提示词",
+        "Gemini",
+        "Google AI",
+        "生产力工具",
+        "AI 使用技巧"
+      ],
+      "abstract": "Google 官方整理的 70 条 2026 年 AI 实用技巧与提示词，覆盖 Gemini、AI Mode、Google Photos 等产品，帮助用户更高效地使用生成式 AI 完成写作、搜索、图片处理与知识整理。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261222-theverge-ai-006",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "category": "llm",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "模型发布",
+        "AI治理",
+        "使用政策"
+      ],
+      "abstract": "The Verge 报道 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并收紧使用政策，禁止模型协助更多类型的 AI 研究，引发关于研究自由与商业限制的争议。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-21 08:02:45"
+  "updated_at": "2026-12-22 08:02:46"
 }

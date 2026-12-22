@@ -1,0 +1,22 @@
+{
+  "id": "20261222-google-ai-blog-005",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "summary": "这是 Google 官方博客发布的一篇 AI 使用技巧合集，汇总了 2026 年最实用的 70 条提示词与操作建议，覆盖 Gemini、Gemini Notebook、Search 中的 AI Mode、Google Photos 等 Google 旗下 AI 产品。内容以实用为导向，帮助普通用户和进阶用户更高效地使用生成式 AI：包括如何写出更清晰的提示词、如何让 AI 辅助写作与总结、如何用 AI 处理图片与搜索信息、如何组织个人知识笔记等。文章不涉及底层模型原理或开发接口，而是面向日常生产力场景的提示词范例与功能说明，适合希望快速上手 Google AI 生态、提升日常工作效率的普通用户、内容创作者和办公人群参考。",
+  "abstract": "Google 官方整理的 70 条 2026 年 AI 实用技巧与提示词，覆盖 Gemini、AI Mode、Google Photos 等产品，帮助用户更高效地使用生成式 AI 完成写作、搜索、图片处理与知识整理。",
+  "tags": [
+    "提示词",
+    "Gemini",
+    "Google AI",
+    "生产力工具",
+    "AI 使用技巧"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "<name>Molly McHugh-Johnson</name><title>Contributor</title><department/><company/>",
+  "published_at": "2026-12-21T16:00:00+00:00",
+  "fetched_at": "2026-12-22T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

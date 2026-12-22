@@ -1,0 +1,22 @@
+{
+  "id": "20261222-theverge-ai-006",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "summary": "这是一篇来自 The Verge 的科技媒体报道，而非开源代码仓库。文章报道 Anthropic 发布两款新模型 Claude Opus 5.6 与 Claude Sonnet 5.6，官方定位为“面向日常编程与专业工作的更智能模型”。报道的核心看点并非模型能力本身，而是 Anthropic 在发布前数日宣布的使用政策收紧：其模型被禁止协助更多类型的 AI 研究，包括可能涉及模型蒸馏、竞品训练数据生成等用途。文章讨论了这一限制引发的争议——研究者认为它可能阻碍学术与开源社区的 AI 安全研究，也质疑商业公司单方面划定“合法研究”边界的合理性。内容适合关注大模型产业动态、AI 治理与使用条款、以及模型能力与开放度权衡的读者。由于是新闻评论性质，文中不含可复现的技术实现或代码。",
+  "abstract": "The Verge 报道 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并收紧使用政策，禁止模型协助更多类型的 AI 研究，引发关于研究自由与商业限制的争议。",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "模型发布",
+    "AI治理",
+    "使用政策"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "Hayden Field",
+  "published_at": "2026-12-21T14:00:00-05:00",
+  "fetched_at": "2026-12-22T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

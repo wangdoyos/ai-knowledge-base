@@ -1,0 +1,21 @@
+{
+  "id": "20261222-openai-blog-002",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "summary": "这是 OpenAI 官方博客文章，介绍其面向网络安全领域的新模型 GPT-6.2 Cyber，以及配套的 Daybreak 计划中的 cyber-critical 模型系列。文章核心内容是：GPT-6.2 Cyber 是 OpenAI 最新的网络安全专用模型，重点面向漏洞研究（vulnerability research）与二进制逆向工程（binary reverse engineering）两类高难度安全任务，并通过 Daybreak Red 提供早期访问（early access）。该发布体现了 OpenAI 将通用大模型能力向垂直安全场景特化的路线：通过针对代码审计、二进制分析、漏洞挖掘等任务进行专门优化，帮助安全研究人员提升分析效率、降低人工逆向成本。文章同时提及 cyber-critical 模型在 Daybreak 体系中的定位，暗示存在分级或分场景的模型供给策略。适合人群包括安全研究员、渗透测试与红队工程师、漏洞挖掘与应急响应团队，以及关注 AI 在攻防安全领域应用的企业安全负责人。需要注意的是，该内容为厂商发布公告，具体能力指标、访问门槛与合规限制需以官方文档为准。",
+  "abstract": "OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，聚焦漏洞研究与二进制逆向工程，并通过 Daybreak Red 提供早期访问，标志着大模型向垂直安全场景的深度特化。",
+  "tags": [
+    "网络安全",
+    "漏洞研究",
+    "逆向工程",
+    "OpenAI",
+    "专用模型"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-12-21T00:00:00+00:00",
+  "fetched_at": "2026-12-22T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}

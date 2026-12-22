@@ -26,6 +26,7 @@
     "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week/",
     "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/",
@@ -167,6 +168,7 @@
     "https://openai.com/index/gpt-6-astra",
     "https://openai.com/index/gpt-6-astra-next-generation-work",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "https://openai.com/index/gpt-ada-physics",
     "https://openai.com/index/greptile-code-review-codex-astra",
     "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
     "https://openai.com/index/hex-gpt-6-astra",
@@ -190,6 +192,7 @@
     "https://openai.com/index/introducing-dots",
     "https://openai.com/index/introducing-gpt-6-1-sol",
     "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
     "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://openai.com/index/introducing-gpt-6-cyber",
     "https://openai.com/index/introducing-gpt-6-sol-and-luna",
@@ -216,6 +219,7 @@
     "https://openai.com/index/meet-skydive",
     "https://openai.com/index/model-misalignment-reporting-framework",
     "https://openai.com/index/new-policy-ideas-for-the-intelligence-age",
+    "https://openai.com/index/next-generation-game-development",
     "https://openai.com/index/nvidia/chatgpt-work",
     "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
     "https://openai.com/index/openai-aws-reinvent-2026",
@@ -343,6 +347,7 @@
     "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
     "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
     "https://www.theverge.com/ai-artificial-intelligence/980869/anthropic-claude-watermarks-synthid-text-system",
     "https://www.theverge.com/ai-artificial-intelligence/981283/mozilla-firefox-smart-window-ai-features",
@@ -416,6 +421,7 @@
     "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
     "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
     "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
     "https://www.theverge.com/tech/981269/google-home-gemini-pet-memory-nest-camera-review",
     "https://www.theverge.com/tech/982270/meta-ai-mac-app",
     "https://www.theverge.com/tech/982628/slack-code-vibe-coding-channels-launch",
@@ -437,5 +443,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-21 08:02:45"
+  "updated_at": "2026-12-22 08:02:46"
 }

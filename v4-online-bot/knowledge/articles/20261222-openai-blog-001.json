@@ -1,0 +1,21 @@
+{
+  "id": "20261222-openai-blog-001",
+  "title": "The next generation of game development",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/next-generation-game-development",
+  "summary": "这是 OpenAI 官方博客文章，介绍其使用 GPT-Ada 模型在两周内完成两款游戏开发：与电影制作人合作改编 CRITTERZ，以及从零构建 Bite Size Town。文章展示了生成式 AI 在游戏开发流程中的应用，包括代码生成、玩法设计、美术与叙事辅助等环节，说明大模型如何降低游戏原型开发门槛、缩短迭代周期。内容适合游戏开发者、独立创作者、AI 应用研究者以及对 LLM 在创意产业落地感兴趣的读者，可作为评估 AI 辅助游戏开发可行性与工作流的参考案例。",
+  "abstract": "OpenAI 用 GPT-Ada 在两周内完成两款游戏开发，展示大模型在游戏原型设计、代码生成与创意协作中的实际应用价值。",
+  "tags": [
+    "GPT-Ada",
+    "游戏开发",
+    "代码生成",
+    "AI 辅助创作",
+    "OpenAI"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-12-21T05:44:00+00:00",
+  "fetched_at": "2026-12-22T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}
