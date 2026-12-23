@@ -1,0 +1,21 @@
+{
+  "id": "20261223-openai-blog-002",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "summary": "这是一篇 OpenAI 官方客户案例博客，介绍金融 AI 平台 Hebbia 如何借助 GPT-6.3 Astra 提升交易团队的工作效率。Hebbia 面向投行、私募、并购等交易场景，帮助团队从海量文档中提取、汇总和分析数据，减少人工拼接数字的时间，把精力集中在判断与决策上。案例称，使用 GPT-6.3 Astra 后，Hebbia 在完成同等分析任务时步骤数减少约 40%，即用更少的推理与检索步骤得到正确答案。文章重点展示了模型能力（长文档理解、多步推理、工具调用）与垂直行业工作流的结合方式，适合关注 LLM 在金融、法律等专业服务领域落地的产品经理、AI 工程师和企业决策者参考。",
+  "abstract": "OpenAI 客户案例：金融 AI 平台 Hebbia 借助 GPT-6.3 Astra，让交易团队用少 40% 的步骤得到正确答案，把时间从拼凑数字转向判断数字含义。",
+  "tags": [
+    "LLM应用",
+    "金融科技",
+    "客户案例",
+    "文档分析",
+    "Agent工作流"
+  ],
+  "category": "llm",
+  "language": "en",
+  "published_at": "2026-12-21T00:00:00+00:00",
+  "fetched_at": "2026-12-23T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

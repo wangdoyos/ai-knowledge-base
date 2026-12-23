@@ -108,6 +108,7 @@
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "https://openai.com/business/customer-stories/godaddy",
     "https://openai.com/business/customer-stories/hebbia",
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "https://openai.com/business/customer-stories/holidays-extras-codex",
     "https://openai.com/business/customer-stories/ifood",
     "https://openai.com/business/customer-stories/intentful-dots",
@@ -144,6 +145,7 @@
     "https://openai.com/index/chatgpt-ads-expands-across-europe",
     "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources",
     "https://openai.com/index/chatgpt-expanding-world-of-work",
+    "https://openai.com/index/chatgpt-financial-services-updates",
     "https://openai.com/index/chatgpt-for-teens",
     "https://openai.com/index/coderabbit-codex-daybreak",
     "https://openai.com/index/codex-quantum-computing-experiments",
@@ -224,6 +226,7 @@
     "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
     "https://openai.com/index/openai-aws-reinvent-2026",
     "https://openai.com/index/openai-models-google-cloud",
+    "https://openai.com/index/openai-safety-cases-update",
     "https://openai.com/index/oracle",
     "https://openai.com/index/pacing-model-development-cyber-capabilities",
     "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
@@ -269,6 +272,7 @@
     "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials",
     "https://openai.com/index/v7",
     "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://openai.com/index/voyager",
     "https://openai.com/index/vulnerability-response-with-ai",
     "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
     "https://p0ly.com/ml_strummer.html",
@@ -422,6 +426,7 @@
     "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
     "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
     "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
     "https://www.theverge.com/tech/981269/google-home-gemini-pet-memory-nest-camera-review",
     "https://www.theverge.com/tech/982270/meta-ai-mac-app",
     "https://www.theverge.com/tech/982628/slack-code-vibe-coding-channels-launch",
@@ -443,5 +448,5 @@
     "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
     "https://www.youtube.com/watch?v=GlYgs6v2YfU"
   ],
-  "updated_at": "2026-12-22 08:02:46"
+  "updated_at": "2026-12-23 08:03:42"
 }

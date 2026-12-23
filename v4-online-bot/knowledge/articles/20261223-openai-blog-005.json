@@ -1,0 +1,21 @@
+{
+  "id": "20261223-openai-blog-005",
+  "title": "Introducing OpenAI Voyager",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/voyager",
+  "summary": "OpenAI Voyager 是 OpenAI 官方发布的一项新计划，面向企业与研究机构开放，旨在让合作方提前获取 AI 能力的下一次重大跃升，用于攻克长期存在的难题并实现此前被认为不可能的结果。该计划的核心价值在于“前沿能力访问”：通过让公司、科研团队更早接触尚未广泛开放的新一代模型与工具，缩短从研究到落地的周期，推动在科学发现、工程优化、复杂决策等领域的突破性应用。内容属于公司博客公告，主要说明计划定位、目标受众与预期收益，而非提供可下载的代码或技术实现细节。适合关注前沿 AI 能力开放节奏的企业技术负责人、AI 研究团队、创新实验室以及希望借助最新模型能力构建差异化产品的开发者参考。",
+  "abstract": "OpenAI Voyager 是 OpenAI 面向企业与研究机构推出的前沿 AI 能力访问计划，让合作方提前使用下一代 AI 能力，解决长期难题并实现此前不可能的结果。",
+  "tags": [
+    "OpenAI",
+    "前沿AI能力",
+    "企业合作",
+    "研究计划",
+    "AI应用"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-21T14:00:00+00:00",
+  "fetched_at": "2026-12-23T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

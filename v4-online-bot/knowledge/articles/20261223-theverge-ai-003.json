@@ -1,0 +1,22 @@
+{
+  "id": "20261223-theverge-ai-003",
+  "title": "Meta Muses can now talk to each other",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "summary": "这是一篇来自 The Verge 的科技报道，介绍 Meta 为其 Muse 智能体推出的新能力：Muse Network。该功能允许用户个人的 Muse 与家人、朋友和同事的 Muse 建立连接，在共享目标下于后台相互通信与协作，交换信息以保持双方同步。报道的核心价值在于展示消费级 AI 智能体从“单人助手”向“多智能体社交网络”演进的趋势，涉及智能体间通信、共享空间与协作协调等关键议题。适合关注 AI Agent 产品形态、多智能体协作机制以及大厂 AI 生态布局的读者阅读。由于内容为新闻报道而非开源代码仓库，技术实现细节有限，主要提供产品动态与行业趋势信息。",
+  "abstract": "Meta 为 Muse 智能体推出 Muse Network，让个人 Muse 可与亲友同事的 Muse 互联，在后台协同并交换信息，标志着消费级 AI 智能体向多智能体社交协作网络演进。",
+  "tags": [
+    "Meta",
+    "AI Agent",
+    "多智能体协作",
+    "智能体网络",
+    "产品动态"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Jess Weatherbed",
+  "published_at": "2026-12-22T05:41:22-05:00",
+  "fetched_at": "2026-12-23T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}

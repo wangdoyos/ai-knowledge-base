@@ -7673,7 +7673,92 @@
       "abstract": "The Verge 报道 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并收紧使用政策，禁止模型协助更多类型的 AI 研究，引发关于研究自由与商业限制的争议。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261223-openai-blog-001",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
+      "category": "other",
+      "tags": [
+        "AI安全",
+        "安全案例",
+        "模型对齐",
+        "训练治理",
+        "风险管理"
+      ],
+      "abstract": "OpenAI 官方博客更新其安全案例（safety cases）方法：用结构化论证与证据评估对齐、遏制与监控风险，并据此决定训练何时启动或暂停，为前沿模型风险管理提供可操作范式。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261223-openai-blog-002",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "category": "llm",
+      "tags": [
+        "LLM应用",
+        "金融科技",
+        "客户案例",
+        "文档分析",
+        "Agent工作流"
+      ],
+      "abstract": "OpenAI 客户案例：金融 AI 平台 Hebbia 借助 GPT-6.3 Astra，让交易团队用少 40% 的步骤得到正确答案，把时间从拼凑数字转向判断数字含义。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261223-theverge-ai-003",
+      "title": "Meta Muses can now talk to each other",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "category": "agent",
+      "tags": [
+        "Meta",
+        "AI Agent",
+        "多智能体协作",
+        "智能体网络",
+        "产品动态"
+      ],
+      "abstract": "Meta 为 Muse 智能体推出 Muse Network，让个人 Muse 可与亲友同事的 Muse 互联，在后台协同并交换信息，标志着消费级 AI 智能体向多智能体社交协作网络演进。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261223-openai-blog-004",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "category": "other",
+      "tags": [
+        "金融科技",
+        "ChatGPT",
+        "GPT-6.3 Astra",
+        "金融搜索",
+        "产品公告"
+      ],
+      "abstract": "OpenAI 发布面向金融服务行业的 ChatGPT 更新，基于 GPT-6.3 Astra 强化金融推理、金融搜索、公司筛选与数据覆盖，服务投研与金融分析场景。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261223-openai-blog-005",
+      "title": "Introducing OpenAI Voyager",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/voyager",
+      "category": "other",
+      "tags": [
+        "OpenAI",
+        "前沿AI能力",
+        "企业合作",
+        "研究计划",
+        "AI应用"
+      ],
+      "abstract": "OpenAI Voyager 是 OpenAI 面向企业与研究机构推出的前沿 AI 能力访问计划，让合作方提前使用下一代 AI 能力，解决长期难题并实现此前不可能的结果。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-22 08:02:46"
+  "updated_at": "2026-12-23 08:03:41"
 }
