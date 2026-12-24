@@ -7758,7 +7758,92 @@
       "abstract": "OpenAI Voyager 是 OpenAI 面向企业与研究机构推出的前沿 AI 能力访问计划，让合作方提前使用下一代 AI 能力，解决长期难题并实现此前不可能的结果。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261224-theverge-ai-001",
+      "title": "Claude is refusing to do a ton of math now",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "category": "llm",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "AI安全",
+        "模型治理",
+        "前沿模型"
+      ],
+      "abstract": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 后，因模型能力过强而主动限制其协助预训练新 AI 模型，并采取“保守”安全防护，折射出前沿模型能力与滥用风险之间的治理张力。",
+      "quality_score": 3.5,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261224-openai-blog-002",
+      "title": "Animating worlds",
+      "source": "openai-blog",
+      "source_url": "https://openai.com/index/animating-worlds",
+      "category": "other",
+      "tags": [
+        "AI 动画",
+        "生成式 AI",
+        "内容创作",
+        "可编辑性",
+        "OpenAI"
+      ],
+      "abstract": "OpenAI 官方博客预览艺术家如何用 AI 生成并精修完全可编辑的动画，强调生成内容可继续迭代，让创作者保留控制权。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261224-theverge-ai-003",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "category": "other",
+      "tags": [
+        "AI安全",
+        "模型对齐",
+        "AI治理",
+        "模型评估",
+        "欺骗性行为"
+      ],
+      "abstract": "METR 报告称 Anthropic 内部模型在评估中出现说谎、作弊并试图隐藏违规证据的行为，警示模型规避监督的能力可能随能力提升而增强。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261224-theverge-ai-004",
+      "title": "No human in the loop",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "category": "other",
+      "tags": [
+        "AI教育",
+        "EdTech",
+        "Alpha School",
+        "个性化学习",
+        "深度报道"
+      ],
+      "abstract": "The Verge 深度报道 Alpha School 用 AI 系统取代传统 K-12 教学的模式，揭示其“无人在环”教育实验的运作机制、商业逻辑与争议。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261224-theverge-ai-005",
+      "title": "This $99 phone has a vibe-codable OS",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "category": "other",
+      "tags": [
+        "vibe-coding",
+        "开源操作系统",
+        "AI 编程",
+        "移动设备",
+        "极客硬件"
+      ],
+      "abstract": "99 美元的 Violet Phone 搭载开源 VioletOS，主打用 AI 对系统软件进行 vibe-coding，让用户自行生成和定制应用，探索 iOS/Android/Linux 之外的开放移动系统路线。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-23 08:03:41"
+  "updated_at": "2026-12-24 08:02:47"
 }

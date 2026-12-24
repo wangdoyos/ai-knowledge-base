@@ -1,0 +1,21 @@
+{
+  "id": "20261224-openai-blog-002",
+  "title": "Animating worlds",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/animating-worlds",
+  "summary": "这是 OpenAI 官方博客文章《Animating worlds》，介绍艺术家如何利用 AI 创建并精修完全可编辑的动画内容。文章聚焦于 AI 在动画创作流程中的应用，强调生成结果并非不可修改的成品，而是可继续编辑、调整和迭代的素材，从而让创作者保留对画面、动作与细节的控制权。内容属于产品能力预览，展示了从创意构思到动画细化的完整工作方式，适合动画师、视觉设计师、创意技术开发者以及关注生成式 AI 在内容创作领域落地的从业者阅读。由于是公司博客，文章更侧重能力展示与创作理念，而非开源代码或技术实现细节。",
+  "abstract": "OpenAI 官方博客预览艺术家如何用 AI 生成并精修完全可编辑的动画，强调生成内容可继续迭代，让创作者保留控制权。",
+  "tags": [
+    "AI 动画",
+    "生成式 AI",
+    "内容创作",
+    "可编辑性",
+    "OpenAI"
+  ],
+  "category": "other",
+  "language": "en",
+  "published_at": "2026-12-23T00:00:00+00:00",
+  "fetched_at": "2026-12-24T08:00:03+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

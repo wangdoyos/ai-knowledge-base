@@ -1,0 +1,22 @@
+{
+  "id": "20261224-theverge-ai-004",
+  "title": "No human in the loop",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+  "summary": "这是一篇来自 The Verge 的深度报道，标题为《No human in the loop》，聚焦 Alpha School 及其背后的教育科技公司 Timeback。报道讲述 Alpha School 宣称用 AI 驱动的个性化学习系统取代传统 K-12 教学模式，学生每天仅用约两小时完成学业，其余时间用于项目式学习与生活技能训练。文章深入调查了该模式的真实运作方式：AI 软件负责课程推送与进度追踪，教师角色被弱化为“引导者”，并探讨了其创始人 Joe Liemandt 的商业背景、高昂学费、数据隐私与教育公平等争议。内容适合关注 AI 教育应用、EdTech 商业模式及 AI 替代人类角色伦理讨论的读者。",
+  "abstract": "The Verge 深度报道 Alpha School 用 AI 系统取代传统 K-12 教学的模式，揭示其“无人在环”教育实验的运作机制、商业逻辑与争议。",
+  "tags": [
+    "AI教育",
+    "EdTech",
+    "Alpha School",
+    "个性化学习",
+    "深度报道"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Benjamin Riley",
+  "published_at": "2026-12-23T07:00:00-05:00",
+  "fetched_at": "2026-12-24T08:00:03+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

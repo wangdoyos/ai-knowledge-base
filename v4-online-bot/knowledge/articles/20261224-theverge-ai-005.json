@@ -1,0 +1,22 @@
+{
+  "id": "20261224-theverge-ai-005",
+  "title": "This $99 phone has a vibe-codable OS",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "summary": "这是一篇 The Verge 的科技报道，介绍售价 99 美元的 Violet Phone。该手机由 Immortal Protocols 推出，主打“vibe-coding”理念：用户可以用 AI 直接编写和定制几乎全部系统软件，而不必依赖 iOS、Android 或 Linux 等成熟操作系统。手机预装开源的 VioletOS，强调开放性与可改造性，让普通用户也能通过自然语言或 AI 辅助生成自定义应用与系统功能。报道指出，用 AI 编写个人定制应用正逐渐流行，而 Violet Phone 把这种能力下沉到系统层，试图提供一种更自由、更低成本的替代方案。该项目适合对 AI 辅助编程、开源移动操作系统、极客硬件和个性化软件定制感兴趣的开发者、创客与早期尝鲜者。需要注意的是，这是一篇媒体评测/报道而非代码仓库，信息以产品理念和定位为主，技术细节与生态成熟度仍待观察。",
+  "abstract": "99 美元的 Violet Phone 搭载开源 VioletOS，主打用 AI 对系统软件进行 vibe-coding，让用户自行生成和定制应用，探索 iOS/Android/Linux 之外的开放移动系统路线。",
+  "tags": [
+    "vibe-coding",
+    "开源操作系统",
+    "AI 编程",
+    "移动设备",
+    "极客硬件"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Jess Weatherbed",
+  "published_at": "2026-12-23T05:39:56-05:00",
+  "fetched_at": "2026-12-24T08:00:03+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

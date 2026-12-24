@@ -1,0 +1,22 @@
+{
+  "id": "20261224-theverge-ai-001",
+  "title": "Claude is refusing to do a ton of math now",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "summary": "这是一篇来自 The Verge 的科技新闻报道，而非开源代码仓库。文章报道 Anthropic 于周一发布 Claude Opus 5.6 与 Claude Sonnet 5.6 两款新模型，并称其为该公司迄今公开提供的最智能、能力最强的模型。由于能力过强，Anthropic 主动对模型施加了限制：禁止 Claude 协助预训练新的 AI 模型，并部署了被其描述为“保守”的安全防护措施。文章的核心议题是前沿模型能力提升与滥用风险之间的张力，尤其是模型被用于加速 AI 研发本身（即“AI 造 AI”）所带来的失控担忧，以及厂商在发布能力与自我限制之间的权衡。该内容适合关注 AI 安全治理、模型能力边界、前沿实验室政策与行业动态的读者，也可作为讨论模型能力评估与防护策略的案例素材。",
+  "abstract": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 后，因模型能力过强而主动限制其协助预训练新 AI 模型，并采取“保守”安全防护，折射出前沿模型能力与滥用风险之间的治理张力。",
+  "tags": [
+    "Claude",
+    "Anthropic",
+    "AI安全",
+    "模型治理",
+    "前沿模型"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "Robert Hart",
+  "published_at": "2026-12-23T10:13:22-05:00",
+  "fetched_at": "2026-12-24T08:00:03+08:00",
+  "status": "reviewed",
+  "quality_score": 3.5
+}
