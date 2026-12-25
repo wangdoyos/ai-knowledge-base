@@ -1,0 +1,22 @@
+{
+  "id": "20261225-theverge-ai-002",
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "summary": "这是一篇来自 The Verge 的科技报道，介绍 Rabbit 为其早期 AI 硬件产品 R1 推出 OS3 软件大更新，官方称之为该设备的“重生”。OS3 被定位为“agentic operating system”（智能体操作系统），此前已于 9 月在 macOS、Windows 和 Linux 平台上线，如今正式登陆 R1 硬件。报道聚焦于 R1 这款曾因体验不佳而饱受批评的专用 AI 设备，通过软件层面的重构来改善其可用性，体现了 AI 硬件厂商以智能体操作系统为核心、通过持续软件迭代弥补硬件短板的产品策略。内容适合关注 AI 硬件、智能体操作系统及消费级 AI 设备演进方向的读者参考。",
+  "abstract": "Rabbit 为早期 AI 硬件 R1 推送 OS3 更新，将其定位为“智能体操作系统”，试图以软件重构实现设备“重生”。",
+  "tags": [
+    "AI硬件",
+    "智能体操作系统",
+    "Rabbit R1",
+    "OS3",
+    "消费级AI"
+  ],
+  "category": "agent",
+  "language": "en",
+  "author": "Dominic Preston",
+  "published_at": "2026-12-24T13:00:00-05:00",
+  "fetched_at": "2026-12-25T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

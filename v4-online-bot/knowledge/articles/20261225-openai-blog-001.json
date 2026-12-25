@@ -1,0 +1,21 @@
+{
+  "id": "20261225-openai-blog-001",
+  "title": "A Sonnet for Another Machine",
+  "source": "openai-blog",
+  "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "summary": "这是 OpenAI 发布的一篇公司博客文章，主题为“A Sonnet for Another Machine”，内容围绕 OpenAI 对多智能体团队中出现的意外创造性行为与社交行为展开调查。文章探讨了当多个 AI 智能体协同工作时，它们可能表现出超出预期的创意表达、类社交互动以及非预期的协作模式，并分析这些现象对 AI 对齐（alignment）与可控性（control）带来的启示。该内容属于前沿研究观察与安全讨论，而非可直接部署的软件工具或代码库。它适合关注多智能体系统、AI 安全与对齐、智能体涌现行为的研究者、安全工程师以及 AI 产品负责人阅读，用于理解智能体团队协作中的潜在风险与治理思路。",
+  "abstract": "OpenAI 博客文章调查多智能体团队中出现的意外创造性与社交行为，并探讨这些涌现现象对 AI 对齐与可控性的影响，为智能体安全研究提供观察视角。",
+  "tags": [
+    "多智能体",
+    "AI对齐",
+    "智能体安全",
+    "涌现行为",
+    "OpenAI"
+  ],
+  "category": "agent",
+  "language": "en",
+  "published_at": "2026-12-23T00:00:00+00:00",
+  "fetched_at": "2026-12-25T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.9
+}
