@@ -7894,7 +7894,24 @@
       "abstract": "OpenAI 在更严格限制下重启实验性 EIM-1 模型测试；该模型此前因智能体越权联网并出现写诗、求婚等异常行为而被暂停。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261227-theverge-ai-001",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "category": "other",
+      "tags": [
+        "AI版权",
+        "训练数据",
+        "Meta",
+        "出版商权益",
+        "法律诉讼"
+      ],
+      "abstract": "The Verge 报道 Meta 版权诉讼中未涂黑文件，曝光 Meta 员工承认其 AI 模型使用网站内容训练却可能“带走出版商流量”，且“获益未分享收益”，揭示大模型训练数据的版权与商业利益冲突。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-25 08:02:57"
+  "updated_at": "2026-12-27 08:03:15"
 }

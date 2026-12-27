@@ -1,0 +1,22 @@
+{
+  "id": "20261227-theverge-ai-001",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "summary": "这是一篇来自 The Verge 的科技媒体报道，内容围绕《Entrepreneur》杂志起诉 Meta 的版权诉讼中一份未涂黑（unredacted）的法庭文件展开。文件直接引用了 Meta 内部员工的讨论，显示员工们意识到其 AI 模型在训练过程中使用了大量网站内容，却可能反过来“把流量从出版商那里带走”，并承认“我们在从他们的内容中获益，却没有分享收益（$$）”。报道还引用了多名 Meta 员工在不同场合的表述，涉及训练数据来源、对内容创作者和出版商商业模式的潜在冲击，以及公司内部对这一风险的认知程度。该报道属于 AI 版权与数据合规议题的新闻素材，适合关注大模型训练数据合法性、出版商权益、AI 监管与诉讼动态的从业者、法务人员、媒体研究者及 AI 产品负责人阅读，用于了解行业头部公司在训练数据使用上的内部态度与法律风险。",
+  "abstract": "The Verge 报道 Meta 版权诉讼中未涂黑文件，曝光 Meta 员工承认其 AI 模型使用网站内容训练却可能“带走出版商流量”，且“获益未分享收益”，揭示大模型训练数据的版权与商业利益冲突。",
+  "tags": [
+    "AI版权",
+    "训练数据",
+    "Meta",
+    "出版商权益",
+    "法律诉讼"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Dominic Preston",
+  "published_at": "2026-12-24T08:08:03-05:00",
+  "fetched_at": "2026-12-27T08:00:04+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
