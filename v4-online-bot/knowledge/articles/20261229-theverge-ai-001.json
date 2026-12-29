@@ -1,0 +1,22 @@
+{
+  "id": "20261229-theverge-ai-001",
+  "title": "The year AI broke our faith in the written world",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "summary": "这是一篇来自 The Verge 的科技评论文章，聚焦 2026 年 AI 写作对出版、文学与媒体生态的冲击。文章指出 AI 生成文本已渗透到同人网站、主流报纸评论版、小型文学期刊和知名杂志，出版商开始撤回被可信指控使用 AI 的作者作品，文学奖项也可能颁给了由大语言模型生成或辅助创作的故事。文章以 Pangram 等 AI 文本检测工具为切入点，讨论检测技术的能力与局限、作者身份与原创性认定的困境，以及读者对“书面世界”信任的崩塌。它适合关注 AI 内容治理、出版行业、学术诚信与媒体伦理的从业者和研究者阅读，帮助理解 AI 写作检测在真实场景中的争议与边界。",
+  "abstract": "The Verge 深度报道 AI 写作如何渗透出版与文学界，并借 Pangram 等检测工具探讨原创性认定与信任危机。",
+  "tags": [
+    "AI写作",
+    "内容检测",
+    "出版行业",
+    "媒体伦理",
+    "大语言模型"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Gaby Del Valle",
+  "published_at": "2026-12-28T07:30:00-05:00",
+  "fetched_at": "2026-12-29T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
