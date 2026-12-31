@@ -1,0 +1,22 @@
+{
+  "id": "20261231-google-ai-blog-001",
+  "title": "The latest AI news we announced in December 2026",
+  "source": "google-ai-blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "summary": "这是 Google 官方博客发布的 2026 年 12 月 AI 更新汇总文章，集中梳理了 Google 在该月推出的各项 AI 产品、模型与研究进展。内容通常涵盖 Gemini 系列模型的能力升级、搜索与 Workspace 等产品中的 AI 功能落地、开发者工具与 API 更新，以及面向企业、科研和普通用户的应用案例。文章以时间线或主题分类的方式呈现，便于读者快速了解 Google 在生成式 AI、多模态、Agent 能力、AI 基础设施等方面的最新动态。它不提供代码或技术实现细节，而是作为官方信息入口，帮助开发者、产品经理、技术决策者和 AI 爱好者跟踪 Google AI 生态的演进方向，判断哪些新能力可以接入自己的业务或研究。适合需要定期了解行业头部厂商 AI 进展、寻找可落地功能与集成机会的读者。",
+  "abstract": "Google 官方发布的 2026 年 12 月 AI 更新汇总，集中介绍 Gemini 模型、AI 产品功能与开发者工具的最新进展，适合快速跟踪 Google AI 生态动态。",
+  "tags": [
+    "Google",
+    "AI 新闻",
+    "Gemini",
+    "产品更新",
+    "行业动态"
+  ],
+  "category": "llm",
+  "language": "en",
+  "author": "<name>News from Google Team</name><title/><department/><company/>",
+  "published_at": "2026-12-29T15:00:00+00:00",
+  "fetched_at": "2026-12-31T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}

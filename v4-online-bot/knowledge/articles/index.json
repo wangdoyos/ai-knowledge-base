@@ -7928,7 +7928,58 @@
       "abstract": "The Verge 深度报道 AI 写作如何渗透出版与文学界，并借 Pangram 等检测工具探讨原创性认定与信任危机。",
       "quality_score": 3.2,
       "status": "reviewed"
+    },
+    {
+      "id": "20261231-google-ai-blog-001",
+      "title": "The latest AI news we announced in December 2026",
+      "source": "google-ai-blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "category": "llm",
+      "tags": [
+        "Google",
+        "AI 新闻",
+        "Gemini",
+        "产品更新",
+        "行业动态"
+      ],
+      "abstract": "Google 官方发布的 2026 年 12 月 AI 更新汇总，集中介绍 Gemini 模型、AI 产品功能与开发者工具的最新进展，适合快速跟踪 Google AI 生态动态。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261231-theverge-ai-002",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "category": "other",
+      "tags": [
+        "英伟达",
+        "AI 算力",
+        "neocloud",
+        "云计算",
+        "产业投资"
+      ],
+      "abstract": "英伟达重金扶持的 neocloud 算力租赁公司（CoreWeave、Lambda、Nebius 等）高度依赖其资金与芯片，2027 年或迎来融资与需求的双重动荡，揭示 AI 算力产业链的循环依赖风险。",
+      "quality_score": 3.2,
+      "status": "reviewed"
+    },
+    {
+      "id": "20261231-theverge-ai-003",
+      "title": "The year AI hacked it all",
+      "source": "theverge-ai",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "category": "other",
+      "tags": [
+        "AI安全",
+        "行业观察",
+        "模型安全",
+        "供应链风险",
+        "科技评论"
+      ],
+      "abstract": "回顾 2026 年 AI 安全事故频发的行业图景，梳理 Hugging Face、OpenAI、Anthropic 等平台的安全事件与防御者的应对。",
+      "quality_score": 3.2,
+      "status": "reviewed"
     }
   ],
-  "updated_at": "2026-12-29 08:02:43"
+  "updated_at": "2026-12-31 08:03:08"
 }

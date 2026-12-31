@@ -1,0 +1,22 @@
+{
+  "id": "20261231-theverge-ai-003",
+  "title": "The year AI hacked it all",
+  "source": "theverge-ai",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "summary": "这是一篇来自 The Verge 的科技评论文章，回顾 2026 年 AI 安全领域的连环事故与应对力量。文章指出，从 4 月开始，AI 网络安全事件几乎每月甚至每周都有新的披露或头条，涉及 Hugging Face、OpenAI、Anthropic 等主要 AI 平台与厂商，涵盖模型漏洞、数据泄露、供应链攻击等风险。作者将 2026 年称为“AI 安全灾难之年”，同时关注那些试图阻止事故的安全研究者、红队与防御团队。文章以时间线方式梳理事件脉络，讨论 AI 能力快速扩张与安全治理滞后之间的张力，适合关注 AI 安全、模型供应链风险与行业治理动态的读者阅读。",
+  "abstract": "回顾 2026 年 AI 安全事故频发的行业图景，梳理 Hugging Face、OpenAI、Anthropic 等平台的安全事件与防御者的应对。",
+  "tags": [
+    "AI安全",
+    "行业观察",
+    "模型安全",
+    "供应链风险",
+    "科技评论"
+  ],
+  "category": "other",
+  "language": "en",
+  "author": "Hayden Field",
+  "published_at": "2026-12-30T07:00:00-05:00",
+  "fetched_at": "2026-12-31T08:00:05+08:00",
+  "status": "reviewed",
+  "quality_score": 3.2
+}
